@@ -1,0 +1,1218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OMNISCIENCE · Ultra Lotto 6/58</title>
+<!--EMBED-->
+<!--TOKEN-->
+<style>
+:root {
+  color-scheme: light;
+  --page: #f9f9f9; --surface: #ffffff; --ink: #191919; --ink-2: #666666;
+  --grid: #e7e7e7; --axis: #c2c2c2; --border: rgba(11,11,11,0.10);
+  --series-1: #257de0; --pos: #257de0; --neg: #ec4647; --mid: #efefef;
+  --band: rgba(25,25,25,0.06); --hover: rgba(11,11,11,0.05);
+  --good: #0aac23; --warning: #fbb315; --good-text: #006c10;
+  --ball-ink-dark: #ffffff; --ball-ink-light: #191919;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) {
+    color-scheme: dark;
+    --page: #0b0b0b; --surface: #191919; --ink: #efefef; --ink-2: #9c9c9c;
+    --grid: #303030; --axis: #474747; --border: rgba(255,255,255,0.10);
+    --series-1: #338ced; --pos: #338ced; --neg: #eb6263; --mid: #383838;
+    --band: rgba(255,255,255,0.07); --hover: rgba(255,255,255,0.06);
+    --good-text: #53c556; --ball-ink-light: #efefef;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #0b0b0b; --surface: #191919; --ink: #efefef; --ink-2: #9c9c9c;
+  --grid: #303030; --axis: #474747; --border: rgba(255,255,255,0.10);
+  --series-1: #338ced; --pos: #338ced; --neg: #eb6263; --mid: #383838;
+  --band: rgba(255,255,255,0.07); --hover: rgba(255,255,255,0.06);
+  --good-text: #53c556; --ball-ink-light: #efefef;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink);
+  font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+header.top { position: sticky; top: 0; z-index: 5; background: var(--surface); border-bottom: 1px solid var(--border);
+  display: flex; align-items: center; gap: 16px; padding: 10px 24px; flex-wrap: wrap; }
+header.top h1 { font-size: 16px; margin: 0; font-weight: 650; letter-spacing: .02em; }
+header.top .sub { color: var(--ink-2); font-size: 13px; }
+.spacer { flex: 1; }
+select, button { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--border);
+  border-radius: 8px; padding: 6px 10px; }
+button { cursor: pointer; }
+button:hover, select:hover { background: var(--hover); }
+button:focus-visible, select:focus-visible, [tabindex]:focus-visible { outline: 2px solid var(--series-1); outline-offset: 2px; }
+main { max-width: 1280px; margin: 0 auto; padding: 20px 24px 48px; display: grid; gap: 16px;
+  grid-template-columns: repeat(12, 1fr); }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; min-width: 0; }
+.card h2 { font-size: 15px; margin: 0 0 2px; font-weight: 650; }
+.card .desc { color: var(--ink-2); font-size: 13px; margin: 0 0 14px; }
+.card-head { display: flex; align-items: flex-start; gap: 12px; }
+.card-head > div:first-child { flex: 1; }
+.span-12 { grid-column: span 12; } .span-8 { grid-column: span 8; } .span-7 { grid-column: span 7; }
+.span-6 { grid-column: span 6; } .span-5 { grid-column: span 5; } .span-4 { grid-column: span 4; }
+@media (max-width: 980px) { .span-8, .span-7, .span-6, .span-5, .span-4 { grid-column: span 12; } }
+.verdict { display: flex; gap: 14px; align-items: flex-start; }
+.verdict .icon { flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center;
+  font-weight: 700; font-size: 15px; color: #fff; background: var(--ink-2); }
+.verdict .icon.signal { background: var(--good); }
+.verdict h2 { margin-bottom: 4px; }
+.verdict p { margin: 0 0 6px; color: var(--ink); }
+.verdict p.muted { color: var(--ink-2); font-size: 13px; }
+.tiles { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
+@media (max-width: 980px) { .tiles { grid-template-columns: repeat(2, 1fr); } }
+.tile .label { color: var(--ink-2); font-size: 13px; }
+.tile .value { font-size: 26px; font-weight: 600; margin-top: 2px; }
+.tile .note { color: var(--ink-2); font-size: 12px; margin-top: 2px; }
+.balls { display: flex; gap: 10px; flex-wrap: wrap; margin: 6px 0 12px; }
+.ball { width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; font-weight: 650;
+  font-size: 19px; font-variant-numeric: tabular-nums; background: var(--series-1); color: #fff;
+  box-shadow: 0 0 0 2px var(--surface), 0 0 0 3px var(--border); }
+.ball.sm { width: 30px; height: 30px; font-size: 13px; box-shadow: none; background: var(--mid); color: var(--ink); }
+.ball.xs { width: 26px; height: 26px; font-size: 12px; }
+.kv { display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; font-size: 13px; }
+.kv dt { color: var(--ink-2); } .kv dd { margin: 0; font-variant-numeric: tabular-nums; }
+.board { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 8px; }
+.cell { aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center; font-weight: 600;
+  font-variant-numeric: tabular-nums; cursor: default; position: relative; user-select: none;
+  transition: transform .08s; font-size: 15px; }
+.cell:hover, .cell:focus-visible { transform: scale(1.08); }
+.cell .rk { position: absolute; top: -4px; right: -4px; min-width: 18px; height: 18px; border-radius: 9px;
+  background: var(--ink); color: var(--surface); font-size: 10px; display: grid; place-items: center; padding: 0 4px;
+  box-shadow: 0 0 0 2px var(--surface); }
+.seg { display: inline-flex; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+.seg button { border: 0; border-radius: 0; padding: 5px 10px; font-size: 13px; }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--surface); }
+.scale { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--ink-2); margin-top: 12px; }
+.scale .bar { flex: 1; max-width: 260px; height: 10px; border-radius: 5px;
+  background: linear-gradient(90deg, var(--neg), var(--mid), var(--pos)); }
+.legend { display: flex; gap: 16px; font-size: 12px; color: var(--ink-2); margin: 0 0 6px; flex-wrap: wrap; }
+.legend span::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 2px;
+  margin-right: 6px; vertical-align: -1px; background: var(--c); }
+.legend span.line::before { height: 2px; vertical-align: 3px; width: 14px; }
+.legend span.wash::before { background: var(--band); outline: 1px solid var(--grid); }
+svg { display: block; width: 100%; height: auto; overflow: visible; }
+svg text { fill: var(--ink-2); font-size: 11px; font-variant-numeric: tabular-nums; }
+.hit { fill: transparent; cursor: default; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th { text-align: left; color: var(--ink-2); font-weight: 500; padding: 6px 8px; border-bottom: 1px solid var(--grid);
+  white-space: nowrap; }
+td { padding: 6px 8px; border-bottom: 1px solid var(--grid); font-variant-numeric: tabular-nums; }
+td.num, th.num { text-align: right; }
+tr:last-child td { border-bottom: 0; }
+.scroll { max-height: 420px; overflow: auto; }
+.status-dot { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.status-dot i { width: 16px; height: 16px; border-radius: 50%; display: grid; place-items: center; font-style: normal;
+  font-size: 10px; font-weight: 700; color: #fff; background: var(--ink-2); }
+.status-dot i.warn { background: var(--warning); color: #0b0b0b; }
+.status-dot i.ok { background: var(--good); }
+.pill { display: inline-block; font-size: 11px; padding: 1px 8px; border-radius: 10px; border: 1px solid var(--border);
+  color: var(--ink-2); }
+.linkbtn { background: none; border: 0; color: var(--ink-2); text-decoration: underline; padding: 0; font-size: 12px; }
+.note { color: var(--ink-2); font-size: 12px; }
+#tip { position: fixed; pointer-events: none; z-index: 20; background: var(--surface); color: var(--ink);
+  border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; font-size: 12px; min-width: 150px;
+  box-shadow: 0 6px 24px rgba(0,0,0,.14); display: none; max-width: 300px; }
+#tip .tv { font-size: 15px; font-weight: 650; }
+#tip .tr { display: flex; justify-content: space-between; gap: 12px; color: var(--ink-2); }
+#tip .tr b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+#tip .tt { font-weight: 600; margin-bottom: 4px; }
+.err { color: var(--neg); }
+.loading main { opacity: .55; transition: opacity .2s; }
+.tabs { display: inline-flex; gap: 4px; margin-left: 12px; }
+.tabs button { border: 0; background: none; padding: 6px 12px; border-radius: 8px; color: var(--ink-2); font-weight: 500; }
+.tabs button[aria-selected="true"] { background: var(--hover); color: var(--ink); font-weight: 650; }
+#control { max-width: 1280px; margin: 0 auto; padding: 20px 24px 48px; display: grid; gap: 16px; grid-template-columns: repeat(12, 1fr); }
+#control[hidden], #app[hidden], .tabs[hidden] { display: none; }
+#app.empty > section:not(#verdict-card) { display: none; }
+.welcome h2 { font-size: 18px; } .welcome p { max-width: 760px; }
+.form { display: grid; gap: 10px; }
+.field { display: grid; gap: 4px; font-size: 13px; }
+.flabel { color: var(--ink-2); font-size: 12px; }
+input[type=number], input[type=date], input:not([type]), input[type=text], input[type=file] { font: inherit; color: var(--ink);
+  background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 6px 8px; width: 100%; min-width: 0; }
+.row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.row3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
+.check { display: flex; gap: 8px; align-items: center; font-size: 13px; color: var(--ink-2); margin: 6px 0; }
+.actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 8px; }
+.actions.tight { margin: 0; gap: 6px; flex-wrap: nowrap; }
+.actions.tight button { padding: 3px 9px; font-size: 12px; }
+button.primary { background: var(--series-1); border-color: var(--series-1); color: #fff; }
+button.primary:hover { filter: brightness(1.08); background: var(--series-1); }
+button:disabled { opacity: .5; cursor: progress; }
+details.sub { margin-top: 12px; border-top: 1px solid var(--grid); padding-top: 10px; }
+details.sub summary { cursor: pointer; font-weight: 600; font-size: 13px; margin-bottom: 8px; }
+.mono { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: 12px; }
+.prog { display: flex; align-items: center; gap: 3px; }
+.prog span { width: 18px; height: 6px; border-radius: 3px; background: var(--mid); }
+.prog span.on { background: var(--series-1); }
+.prog small { margin-left: 6px; color: var(--ink-2); white-space: nowrap; }
+tr.sel td { background: var(--hover); }
+pre.log { background: var(--page); border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; max-height: 340px;
+  overflow: auto; font: 12px/1.45 ui-monospace, "Cascadia Mono", Consolas, monospace; white-space: pre-wrap; margin: 6px 0 0; }
+.status-dot i.run { background: var(--series-1); }
+.status-dot i.muted { background: var(--ink-2); }
+.callout { margin: 12px 0 8px; }
+.toasts { position: fixed; right: 16px; bottom: 16px; display: grid; gap: 8px; z-index: 30; max-width: 380px; }
+.toast { display: flex; gap: 10px; align-items: flex-start; background: var(--surface); color: var(--ink); border: 1px solid var(--border);
+  border-radius: 10px; padding: 10px 12px; box-shadow: 0 6px 24px rgba(0,0,0,.16); font-size: 13px; }
+.toast i { flex: none; width: 18px; height: 18px; border-radius: 50%; display: grid; place-items: center; font-style: normal;
+  font-size: 11px; font-weight: 700; color: #fff; background: var(--ink-2); }
+.toast i.ok { background: var(--good); } .toast i.err { background: var(--neg); }
+@media (max-width: 700px) { .row3, .row2 { grid-template-columns: 1fr; } }
+footer { max-width: 1280px; margin: 0 auto; padding: 0 24px 32px; color: var(--ink-2); font-size: 12px; }
+</style>
+</head>
+<body>
+<header class="top">
+  <div>
+    <h1>OMNISCIENCE</h1>
+    <div class="sub">Philippine Ultra Lotto 6/58 · research &amp; prediction dashboard</div>
+  </div>
+  <nav class="tabs" role="tablist" aria-label="Sections">
+    <button type="button" role="tab" data-tab="results" aria-selected="true">Results</button>
+    <button type="button" role="tab" data-tab="control" aria-selected="false">Control centre</button>
+  </nav>
+  <div class="spacer"></div>
+  <label class="sub" for="exp">Experiment</label>
+  <select id="exp" aria-label="Experiment"></select>
+  <button id="refresh" type="button" title="Reload data">Refresh</button>
+  <button id="theme" type="button" aria-label="Toggle light/dark theme">Theme</button>
+</header>
+
+<main id="app">
+  <section class="card span-12" id="verdict-card" aria-live="polite"></section>
+  <section class="span-12 tiles" id="tiles"></section>
+
+  <section class="card span-5" id="next-card">
+    <h2>Next draw · candidate set</h2>
+    <p class="desc" id="next-desc"></p>
+    <div class="balls" id="next-balls"></div>
+    <dl class="kv" id="next-kv"></dl>
+    <p class="note" id="next-basis"></p>
+  </section>
+
+  <section class="card span-7" id="board-card">
+    <div class="card-head">
+      <div>
+        <h2>Number board</h2>
+        <p class="desc" id="board-desc">Hover or focus a number for its full profile. Badges mark the ranked top 6.</p>
+      </div>
+      <div class="seg" role="group" aria-label="Colour numbers by">
+        <button type="button" data-mode="rank" aria-pressed="true">Ranking score</button>
+        <button type="button" data-mode="freq" aria-pressed="false">Historical frequency</button>
+      </div>
+    </div>
+    <div class="board" id="board" role="list"></div>
+    <div class="scale"><span id="scale-lo"></span><div class="bar" aria-hidden="true"></div><span id="scale-hi"></span>
+      <span id="scale-label"></span></div>
+  </section>
+
+  <section class="card span-12">
+    <div class="card-head">
+      <div>
+        <h2>Ranked candidate combinations</h2>
+        <p class="desc">Combination probabilities come from the coherent joint law over 6-number sets (drawing without
+          replacement). Under a fair draw every combination is 1 in 40,475,358.</p>
+      </div>
+    </div>
+    <div class="scroll"><table id="combos"></table></div>
+  </section>
+
+  <section class="card span-12">
+    <div class="card-head">
+      <div>
+        <h2>Historical frequency of each number</h2>
+        <p class="desc" id="freq-desc"></p>
+      </div>
+      <button class="linkbtn" type="button" data-table="freq">Show table</button>
+    </div>
+    <div class="legend"><span style="--c: var(--series-1)">Times drawn</span>
+      <span class="line" style="--c: var(--ink-2)">Expected under a fair draw</span>
+      <span class="wash">95% range expected by chance</span></div>
+    <div id="freq-chart"></div>
+    <div id="freq-table" class="scroll" hidden></div>
+  </section>
+
+  <section class="card span-7">
+    <div class="card-head">
+      <div>
+        <h2>Model validation · holdout draws</h2>
+        <p class="desc" id="models-desc">Out-of-sample log-likelihood gain per draw versus the fair-draw baseline, with
+          95% block-bootstrap intervals. Right of zero = better than random.</p>
+      </div>
+      <button class="linkbtn" type="button" data-table="models">Show table</button>
+    </div>
+    <div class="legend"><span style="--c: var(--pos)">Better than fair baseline</span>
+      <span style="--c: var(--neg)">Worse than fair baseline</span></div>
+    <div id="models-chart"></div>
+    <div id="models-table" class="scroll" hidden></div>
+  </section>
+
+  <section class="card span-5">
+    <h2>Reliability checks</h2>
+    <p class="desc">Selection-aware and power checks from the deep / extended modes.</p>
+    <div id="robust"></div>
+  </section>
+
+  <section class="card span-7">
+    <h2>Randomness tests</h2>
+    <p class="desc" id="tests-desc"></p>
+    <div class="scroll"><table id="tests"></table></div>
+  </section>
+
+  <section class="card span-5">
+    <h2>Recent official draws</h2>
+    <p class="desc">From the local SQLite store, in the order PCSO reported them.</p>
+    <div class="scroll"><table id="draws"></table></div>
+  </section>
+
+  <section class="card span-6">
+    <h2>Ensemble</h2>
+    <p class="desc" id="ens-desc"></p>
+    <table id="ens"></table>
+  </section>
+
+  <section class="card span-6">
+    <h2>System status</h2>
+    <p class="desc">Data store, schedule and long-running experiments.</p>
+    <dl class="kv" id="status"></dl>
+    <div id="running" style="margin-top:12px"></div>
+  </section>
+</main>
+<main id="control" hidden>
+  <section class="card span-12">
+    <div class="card-head">
+      <div>
+        <h2>Analysis runs</h2>
+        <p class="desc">Every analysis started from here or the command line. Interrupted runs (PC restart, crash,
+          stop) can be resumed: finished stages and finished model backtests are reused.</p>
+      </div>
+      <button type="button" id="runs-refresh">Refresh</button>
+    </div>
+    <div class="scroll"><table id="runs"></table></div>
+  </section>
+
+  <section class="card span-6">
+    <h2>Start a new analysis</h2>
+    <p class="desc">Runs in the background; you can close this page and come back later.</p>
+    <form id="run-form" class="form" autocomplete="off">
+      <div class="field"><span class="flabel">Dataset</span>
+        <div class="seg" role="radiogroup" aria-label="Dataset">
+          <button type="button" data-ds="official" aria-pressed="true">Official PCSO draws</button>
+          <button type="button" data-ds="synthetic" aria-pressed="false">Synthetic test data</button>
+        </div></div>
+      <label class="field"><span class="flabel">Mode</span><select id="f-mode"></select></label>
+      <p class="note" id="f-mode-desc"></p>
+      <div class="row2">
+        <label class="field"><span class="flabel">Seed</span><input id="f-seed" type="number" min="0" step="1"></label>
+        <label class="field"><span class="flabel">Parallel workers</span><input id="f-jobs" type="number" min="1" step="1"></label>
+      </div>
+      <div id="syn-fields" hidden>
+        <div class="row3">
+          <label class="field"><span class="flabel">Synthetic kind</span><select id="f-syn">
+            <option value="uniform">Fair draws</option><option value="biased">Biased numbers</option>
+            <option value="carryover">Carry-over between draws</option></select></label>
+          <label class="field"><span class="flabel">Draws</span><input id="f-draws" type="number" min="300" max="20000" value="1500"></label>
+          <label class="field"><span class="flabel">Strength</span><input id="f-strength" type="number" min="0.01" max="2" step="0.01" value="0.2"></label>
+        </div>
+        <p class="note">Synthetic data checks the method: a fair dataset must show no signal, a planted one must be found.
+          It never enters the official store or the model registry.</p>
+      </div>
+      <label class="check"><input type="checkbox" id="f-parallel"> Run alongside an analysis that is already running</label>
+      <div class="actions"><button type="submit" class="primary">Start analysis</button></div>
+    </form>
+  </section>
+
+  <section class="card span-6">
+    <h2>Official results &amp; data</h2>
+    <p class="desc" id="data-desc"></p>
+    <dl class="kv" id="data-kv"></dl>
+    <div class="actions" style="margin-top:12px">
+      <button type="button" class="primary" id="btn-sync">Check for new results</button>
+      <button type="button" id="btn-validate">Validate data</button>
+    </div>
+    <details class="sub">
+      <summary>Download an archive range</summary>
+      <div class="row2">
+        <label class="field"><span class="flabel">From</span><input type="date" id="fetch-start"></label>
+        <label class="field"><span class="flabel">To</span><input type="date" id="fetch-end"></label>
+      </div>
+      <div class="actions"><button type="button" id="btn-fetch">Download from PCSO</button></div>
+      <p class="note">Already-stored draws are skipped; different values open a discrepancy instead of overwriting.</p>
+    </details>
+    <details class="sub">
+      <summary>Reconcile with official records</summary>
+      <div class="row2">
+        <label class="field"><span class="flabel">From</span><input type="date" id="rec-start"></label>
+        <label class="field"><span class="flabel">To</span><input type="date" id="rec-end"></label>
+      </div>
+      <label class="check"><input type="checkbox" id="rec-apply"> Apply official values to mismatching records (audited)</label>
+      <div class="actions"><button type="button" id="btn-reconcile">Reconcile</button></div>
+    </details>
+    <div id="validate-out"></div>
+  </section>
+
+  <section class="card span-6">
+    <h2>Import data</h2>
+    <p class="desc">Use when automatic download is blocked, or to add an archive file.</p>
+    <div class="seg" role="radiogroup" aria-label="Import type" style="margin-bottom:12px">
+      <button type="button" data-imp="pcso_html" aria-pressed="true">Saved PCSO results page</button>
+      <button type="button" data-imp="file" aria-pressed="false">CSV / Excel / JSON file</button>
+    </div>
+    <p class="note" id="imp-help"></p>
+    <label class="field"><span class="flabel">File</span><input type="file" id="imp-file"></label>
+    <div id="imp-map" hidden>
+      <div class="row3">
+        <label class="field"><span class="flabel">Date column</span><input id="imp-date" placeholder="auto"></label>
+        <label class="field"><span class="flabel">Numbers column</span><input id="imp-nums" placeholder="auto (n1…n6)"></label>
+        <label class="field"><span class="flabel">Separator</span><input id="imp-delim" placeholder="e.g. -"></label>
+      </div>
+    </div>
+    <div class="actions"><button type="button" class="primary" id="btn-import">Import</button></div>
+    <div id="imp-out"></div>
+  </section>
+
+  <section class="card span-6">
+    <h2>Discrepancies &amp; corrections</h2>
+    <p class="desc">Records where a source disagreed with the stored value. Stored values never change silently.</p>
+    <div class="scroll" style="max-height:220px"><table id="disc"></table></div>
+    <details class="sub">
+      <summary>Manual correction</summary>
+      <div class="row3">
+        <label class="field"><span class="flabel">Draw date</span><input type="date" id="cor-date"></label>
+        <label class="field" style="grid-column: span 2"><span class="flabel">Correct numbers</span><input id="cor-nums" placeholder="e.g. 08-15-23-34-45-56"></label>
+      </div>
+      <label class="field"><span class="flabel">Reason (written to the audit log)</span><input id="cor-reason" placeholder="e.g. checked against PCSO bulletin"></label>
+      <div class="actions"><button type="button" id="btn-correct">Apply correction</button></div>
+    </details>
+  </section>
+
+  <section class="card span-12">
+    <div class="card-head">
+      <div>
+        <h2>Background jobs</h2>
+        <p class="desc">Everything started from this page. Select a job to follow its log.</p>
+      </div>
+    </div>
+    <div class="scroll" style="max-height:260px"><table id="jobs"></table></div>
+    <div id="log-box" hidden>
+      <div class="card-head" style="margin-top:12px"><div><strong id="log-title"></strong></div>
+        <button type="button" class="linkbtn" id="log-close">Close log</button></div>
+      <pre id="log" class="log" tabindex="0"></pre>
+    </div>
+  </section>
+
+  <section class="card span-12" id="backup-card">
+    <h2>Backup &amp; restore · moving to another PC</h2>
+    <p class="desc">A backup is one zip with the database (draws, verification, audit log, discrepancies), raw PCSO pages,
+      model registry, reports and predictions. On the new PC: run setup, open the dashboard, restore the zip here.</p>
+    <div class="row2">
+      <div>
+        <div style="font-weight:600;margin-bottom:6px">Create a backup</div>
+        <label class="check"><input type="checkbox" id="bk-exp" checked> Include analysis run states (needed to resume runs on the other PC)</label>
+        <div class="actions"><button type="button" class="primary" id="btn-backup">Download backup</button></div>
+      </div>
+      <div>
+        <div style="font-weight:600;margin-bottom:6px">Restore a backup</div>
+        <label class="field"><span class="flabel">Backup file (.zip)</span><input type="file" id="rs-file" accept=".zip"></label>
+        <label class="check"><input type="checkbox" id="rs-config"> Also restore configuration files</label>
+        <div class="actions"><button type="button" id="btn-restore">Restore</button></div>
+        <p class="note">Nothing is deleted: files that would be replaced are kept in the <span class="mono">backups</span> folder.</p>
+      </div>
+    </div>
+    <div id="rs-out"></div>
+  </section>
+
+  <section class="card span-6">
+    <h2>Automatic updates</h2>
+    <p class="desc">Windows scheduled task that fetches results and re-predicts after each Tue/Fri/Sun draw.</p>
+    <dl class="kv" id="task-kv"></dl>
+    <p class="note" id="task-note"></p>
+  </section>
+
+  <section class="card span-6">
+    <h2>Export &amp; dashboard</h2>
+    <p class="desc">Save the results shown on the Results tab as one offline HTML file, or stop this dashboard.</p>
+    <div class="actions">
+      <button type="button" id="btn-export">Download offline dashboard</button>
+      <button type="button" id="btn-shutdown">Stop dashboard server</button>
+    </div>
+    <p class="note">Background jobs and analyses keep running when the dashboard is stopped.</p>
+  </section>
+</main>
+<footer>
+  Lottery draws are designed to be random. Nothing on this page guarantees or reliably forecasts any outcome; a
+  fair Ultra Lotto 6/58 draw gives every combination a 1 in 40,475,358 chance. Probabilities shown are validated
+  estimates; exploratory scores are labelled as such. Play responsibly.
+</footer>
+<div id="tip" role="tooltip"></div>
+
+<script>
+"use strict";
+(() => {
+const $ = (s, r = document) => r.querySelector(s);
+const el = (tag, attrs = {}, ...kids) => {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (k === "class") n.className = v; else if (k === "style") n.setAttribute("style", v);
+    else if (k.startsWith("on")) n.addEventListener(k.slice(2), v); else if (v !== undefined && v !== null) n.setAttribute(k, v);
+  }
+  for (const k of kids) if (k !== null && k !== undefined) n.append(k instanceof Node ? k : document.createTextNode(String(k)));
+  return n;
+};
+const SVGNS = "http://www.w3.org/2000/svg";
+const sv = (tag, attrs = {}) => { const n = document.createElementNS(SVGNS, tag);
+  for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v); return n; };
+const fmt = (x, d = 4) => (x === null || x === undefined || Number.isNaN(x)) ? "—" : Number(x).toFixed(d);
+const pct = (x, d = 1) => (x === null || x === undefined) ? "—" : (100 * x).toFixed(d) + "%";
+const sgn = (x, d = 4) => (x === null || x === undefined) ? "—" : (x >= 0 ? "+" : "−") + Math.abs(x).toFixed(d);
+const pfmt = p => p === null || p === undefined ? "—" : (p < 0.001 ? p.toExponential(1) : p.toFixed(3));
+const oneIn = p => p > 0 ? "1 in " + Math.round(1 / p).toLocaleString() : "—";
+const two = n => String(n).padStart(2, "0");
+
+const embedded = (() => { const s = document.getElementById("embedded-data"); return s ? JSON.parse(s.textContent) : null; })();
+const api = async (path) => {
+  if (embedded) {
+    if (path.startsWith("/api/experiments")) return embedded.experiments;
+    if (path.startsWith("/api/results")) return embedded.results;
+    if (path.startsWith("/api/draws")) return embedded.draws;
+    if (path.startsWith("/api/status")) return embedded.status;
+  }
+  const r = await fetch(path, { cache: "no-store" });
+  const j = await r.json();
+  if (!r.ok) throw new Error(j.error || r.statusText);
+  return j;
+};
+
+// ---------------------------------------------------------------- theme
+const themeBtn = $("#theme");
+const applyTheme = t => { if (t) document.documentElement.dataset.theme = t; else delete document.documentElement.dataset.theme; };
+applyTheme(localStorage.getItem("omni-theme"));
+themeBtn.addEventListener("click", () => {
+  const dark = getComputedStyle(document.documentElement).colorScheme.includes("dark");
+  const t = dark ? "light" : "dark"; localStorage.setItem("omni-theme", t); applyTheme(t); renderAll();
+});
+const isDark = () => getComputedStyle(document.documentElement).colorScheme.includes("dark");
+
+// ---------------------------------------------------------------- tooltip
+const tip = $("#tip");
+function showTip(evtOrEl, title, value, rows) {
+  tip.replaceChildren();
+  if (title) tip.append(el("div", { class: "tt" }, title));
+  if (value) tip.append(el("div", { class: "tv" }, value));
+  for (const [k, v] of rows || []) tip.append(el("div", { class: "tr" }, el("span", {}, k), el("b", {}, v)));
+  tip.style.display = "block";
+  let x, y;
+  if (evtOrEl.clientX !== undefined) { x = evtOrEl.clientX; y = evtOrEl.clientY; }
+  else { const b = evtOrEl.getBoundingClientRect(); x = b.right; y = b.top; }
+  const w = tip.offsetWidth, h = tip.offsetHeight;
+  tip.style.left = Math.min(window.innerWidth - w - 8, x + 14) + "px";
+  tip.style.top = Math.max(8, Math.min(window.innerHeight - h - 8, y + 14)) + "px";
+}
+const hideTip = () => { tip.style.display = "none"; };
+function bindTip(node, content) {
+  node.addEventListener("pointermove", e => { const c = content(); showTip(e, ...c); });
+  node.addEventListener("pointerleave", hideTip);
+  node.addEventListener("focus", () => { const c = content(); showTip(node, ...c); });
+  node.addEventListener("blur", hideTip);
+}
+
+// ---------------------------------------------------------------- state
+let R = null, DRAWS = [], STATUS = null, boardMode = "rank";
+
+// ---------------------------------------------------------------- sections
+function renderVerdict() {
+  const v = R.verdict, m = R.meta, card = $("#verdict-card");
+  card.replaceChildren();
+  const sig = v.has_signal;
+  card.append(el("div", { class: "verdict" },
+    el("div", { class: "icon" + (sig ? " signal" : ""), "aria-hidden": "true" }, sig ? "✓" : "i"),
+    el("div", {},
+      el("h2", {}, sig ? "Validated predictive signal found" : "No validated predictive signal"),
+      el("p", {}, v.prediction),
+      el("p", { class: "muted" }, v.data),
+      el("p", { class: "muted" }, `Experiment ${m.experiment_id} · mode ${m.mode} · dataset ${m.dataset_label} · cutoff ${m.dataset_cutoff} · seed ${m.seed} · generated ${m.generated_at.replace("T", " ").replace("+00:00", " UTC")}`))));
+}
+
+function renderTiles() {
+  const a = R.analysis.summary, models = Object.entries(R.models).filter(([n]) => n !== "uniform");
+  const credible = R.verdict.credible_models.length;
+  const e = R.ensemble.holdout_metrics;
+  const tiles = [
+    ["Draws analysed", (R.data.n_draws || 0).toLocaleString(), `${R.data.first_date || "?"} → ${R.data.last_date || "?"}`],
+    ["Possible combinations", R.meta.n_combinations.toLocaleString(), "C(58, 6), each equally likely if fair"],
+    ["Randomness tests flagged", `${a.significant_fdr.length} / ${a.n_tests}`, "after false-discovery-rate correction"],
+    ["Models beating fair draw", `${credible} / ${models.length}`, "holdout, Holm-corrected"],
+    ["Ensemble holdout gain", sgn(e.loglik_gain_per_draw, 4), "nats per draw vs uniform"],
+  ];
+  $("#tiles").replaceChildren(...tiles.map(([l, v, n]) => el("div", { class: "card tile" },
+    el("div", { class: "label" }, l), el("div", { class: "value" }, v), el("div", { class: "note" }, n))));
+}
+
+function renderNext() {
+  const p = R.prediction, c = p.combinations[0];
+  $("#next-desc").textContent = `Target: the first draw after ${p.dataset_cutoff}. Prediction made ${p.generated_at.replace("T", " ").replace("+00:00", " UTC")}.`;
+  const balls = $("#next-balls"); balls.replaceChildren();
+  if (!c) return;
+  for (const n of c.numbers) balls.append(el("div", { class: "ball", role: "img", "aria-label": `Number ${n}` }, two(n)));
+  const kv = $("#next-kv"); kv.replaceChildren();
+  const rows = [
+    ["Validated probability", `${oneIn(c.probability)} (${c.probability.toExponential(3)})`],
+    ["Fair-draw probability", `${oneIn(c.uniform_probability)}`],
+    ["Validated lift", `${fmt(c.lift_vs_uniform, 4)}×`],
+    ["Exploratory lift", c.exploratory_lift ? `${fmt(c.exploratory_lift, 3)}× (not validated)` : "—"],
+  ];
+  const md = p.match_distribution_top_combination;
+  if (md) rows.push(["P(3 or more matches)", `${pct(md.fair_p_3plus, 3)} fair (exact) · ${pct(md.model_p_3plus, 3)} model (Monte Carlo estimate)`]);
+  for (const [k, v] of rows) kv.append(el("dt", {}, k), el("dd", {}, v));
+  $("#next-basis").textContent = "Ranking basis: " + p.ranking_basis + ".";
+}
+
+function liftColor(lift, scaleMax) {
+  const d = lift - 1, t = Math.min(1, Math.abs(d) / (scaleMax || 1e-9));
+  const pole = d >= 0 ? "var(--pos)" : "var(--neg)";
+  return { fill: `color-mix(in oklab, ${pole} ${Math.round(t * 100)}%, var(--mid))`, t };
+}
+
+function renderBoard() {
+  const p = R.prediction, base = 6 / 58;
+  const per = Object.fromEntries(R.analysis.per_number.map(x => [x.number, x]));
+  const rankOf = Object.fromEntries(p.numbers.map((x, i) => [x.number, i + 1]));
+  const useExpl = p.ensemble_is_uniform;
+  const val = x => boardMode === "rank" ? (useExpl ? x.exploratory_lift : x.lift_vs_uniform)
+                                        : per[x.number].frequency / base;
+  const byNum = [...p.numbers].sort((a, b) => a.number - b.number);
+  const scaleMax = Math.max(0.005, ...byNum.map(x => Math.abs(val(x) - 1)));
+  const board = $("#board"); board.replaceChildren();
+  for (const x of byNum) {
+    const v = val(x), { fill, t } = liftColor(v, scaleMax), pn = per[x.number], rk = rankOf[x.number];
+    const ink = isDark() ? "var(--ball-ink-light)" : (t > 0.55 ? "var(--ball-ink-dark)" : "var(--ball-ink-light)");
+    const cell = el("div", { class: "cell", role: "listitem", tabindex: "0", style: `background:${fill};color:${ink}`,
+      "aria-label": `Number ${x.number}, rank ${rk}, ${boardMode === "rank" ? "score" : "frequency"} ${v.toFixed(3)} times fair` },
+      two(x.number), rk <= 6 ? el("span", { class: "rk", "aria-hidden": "true" }, rk) : null);
+    bindTip(cell, () => [`Number ${two(x.number)} · rank ${rk} of 58`, `P = ${fmt(x.probability, 5)}`, [
+      ["Fair probability", fmt(base, 5)],
+      ["Validated lift", fmt(x.lift_vs_uniform, 4) + "×"],
+      ["Exploratory lift", fmt(x.exploratory_lift, 4) + "×"],
+      ["Times drawn", `${pn.count} (expected ${(base * R.data.n_draws).toFixed(0)})`],
+      ["Binomial p (2-sided)", pfmt(pn.binom_p_two_sided)],
+      ["Recent frequency (50 draws)", fmt(x.recent_frequency, 3)],
+      ["P(· given last draw)", fmt(x.conditional_probability_given_last_draw, 4)],
+      ["Draws since last seen", pn.draws_since_seen ?? "—"],
+      ["95% CI long-run rate", `${fmt(x.long_run_rate_ci95[0], 3)}–${fmt(x.long_run_rate_ci95[1], 3)}`],
+    ]]);
+    board.append(cell);
+  }
+  $("#scale-lo").textContent = `−${(scaleMax * 100).toFixed(1)}%`;
+  $("#scale-hi").textContent = `+${(scaleMax * 100).toFixed(1)}%`;
+  $("#scale-label").textContent = boardMode === "rank"
+    ? (useExpl ? "exploratory score vs fair (not validated)" : "validated probability vs fair")
+    : "historical frequency vs fair expectation";
+}
+
+function renderCombos() {
+  const t = $("#combos"); t.replaceChildren();
+  t.append(el("thead", {}, el("tr", {}, el("th", {}, "#"), el("th", {}, "Combination"),
+    el("th", { class: "num" }, "Validated probability"), el("th", { class: "num" }, "Fair probability"),
+    el("th", { class: "num" }, "Validated lift"), el("th", { class: "num" }, "Exploratory lift"))));
+  const tb = el("tbody");
+  R.prediction.combinations.forEach((c, i) => {
+    const balls = el("div", { class: "balls", style: "margin:0;gap:6px" }, ...c.numbers.map(n => el("span", { class: "ball sm" }, two(n))));
+    tb.append(el("tr", {}, el("td", {}, i + 1), el("td", {}, balls),
+      el("td", { class: "num" }, oneIn(c.probability)), el("td", { class: "num" }, oneIn(c.uniform_probability)),
+      el("td", { class: "num" }, fmt(c.lift_vs_uniform, 4) + "×"),
+      el("td", { class: "num" }, c.exploratory_lift ? fmt(c.exploratory_lift, 3) + "×" : "—")));
+  });
+  t.append(tb);
+}
+
+// ---- column chart: historical counts with expected line and chance band
+function renderFreq() {
+  const per = [...R.analysis.per_number].sort((a, b) => a.number - b.number);
+  const T = R.data.n_draws, base = 6 / 58, E = T * base, sd = Math.sqrt(T * base * (1 - base));
+  const lo = E - 1.96 * sd, hi = E + 1.96 * sd;
+  const most = per.reduce((a, b) => b.count > a.count ? b : a), least = per.reduce((a, b) => b.count < a.count ? b : a);
+  $("#freq-desc").textContent = `${T.toLocaleString()} draws. Expected ${E.toFixed(1)} appearances per number; ` +
+    `most drawn ${two(most.number)} (${most.count}), least drawn ${two(least.number)} (${least.count}). ` +
+    `About 3 of 58 numbers fall outside the 95% band by chance alone.`;
+  const W = 1180, H = 260, m = { l: 40, r: 8, t: 10, b: 26 };
+  const ymax = Math.ceil(Math.max(hi, ...per.map(x => x.count)) / 20) * 20, ymin = 0;
+  const y = v => m.t + (H - m.t - m.b) * (1 - (v - ymin) / (ymax - ymin));
+  const band = (W - m.l - m.r) / per.length, bw = Math.min(24, band - 4);
+  const svg = sv("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Times each number has been drawn" });
+  for (let v = 0; v <= ymax; v += ymax / 4) {
+    svg.append(sv("line", { x1: m.l, x2: W - m.r, y1: y(v), y2: y(v), stroke: "var(--grid)", "stroke-width": 1 }));
+    const t = sv("text", { x: m.l - 6, y: y(v) + 4, "text-anchor": "end" }); t.textContent = Math.round(v); svg.append(t);
+  }
+  svg.append(sv("rect", { x: m.l, width: W - m.l - m.r, y: y(hi), height: y(lo) - y(hi), fill: "var(--band)" }));
+  per.forEach((p, i) => {
+    const cx = m.l + band * (i + 0.5), top = y(p.count), h = y(0) - top, x0 = cx - bw / 2, r = Math.min(4, bw / 2, h);
+    const d = `M${x0},${y(0)} V${top + r} Q${x0},${top} ${x0 + r},${top} H${x0 + bw - r} Q${x0 + bw},${top} ${x0 + bw},${top + r} V${y(0)} Z`;
+    const bar = sv("path", { d, fill: "var(--series-1)" });
+    const hit = sv("rect", { class: "hit", x: cx - band / 2, width: band, y: m.t, height: H - m.t - m.b, tabindex: 0 });
+    hit.addEventListener("pointerenter", () => bar.setAttribute("opacity", "0.75"));
+    hit.addEventListener("pointerleave", () => bar.removeAttribute("opacity"));
+    bindTip(hit, () => [`Number ${two(p.number)}`, `${p.count} draws`, [
+      ["Expected", E.toFixed(1)], ["z-score", sgn(p.z, 2)], ["Binomial p", pfmt(p.binom_p_two_sided)],
+      ["Recent (50 draws)", p.recent_count]]]);
+    svg.append(bar, hit);
+    if (i % 1 === 0) { const t = sv("text", { x: cx, y: H - 8, "text-anchor": "middle" }); t.textContent = p.number;
+      if (per.length > 40 && i % 2 === 1) t.setAttribute("dy", "0"); svg.append(t); }
+  });
+  svg.append(sv("line", { x1: m.l, x2: W - m.r, y1: y(E), y2: y(E), stroke: "var(--ink-2)", "stroke-width": 2 }));
+  svg.append(sv("line", { x1: m.l, x2: W - m.r, y1: y(0), y2: y(0), stroke: "var(--axis)", "stroke-width": 1 }));
+  const lab = sv("text", { x: W - m.r, y: y(E) - 6, "text-anchor": "end" }); lab.textContent = `expected ${E.toFixed(1)}`; svg.append(lab);
+  $("#freq-chart").replaceChildren(svg);
+  const tbl = el("table", {}, el("thead", {}, el("tr", {}, ...["Number", "Count", "Expected", "z", "Binomial p", "Recent 50"].map((h, i) => el("th", { class: i ? "num" : "" }, h)))));
+  const tb = el("tbody"); per.forEach(p => tb.append(el("tr", {}, el("td", {}, two(p.number)), el("td", { class: "num" }, p.count),
+    el("td", { class: "num" }, E.toFixed(1)), el("td", { class: "num" }, sgn(p.z, 2)), el("td", { class: "num" }, pfmt(p.binom_p_two_sided)),
+    el("td", { class: "num" }, p.recent_count)))); tbl.append(tb);
+  $("#freq-table").replaceChildren(tbl);
+}
+
+function niceStep(raw) {
+  const p = Math.pow(10, Math.floor(Math.log10(raw))), f = raw / p;
+  return (f < 1.5 ? 1 : f < 3 ? 2 : f < 7 ? 5 : 10) * p;
+}
+
+// ---- horizontal diverging bars: model holdout gain with CI whiskers
+function renderModels() {
+  const rows = Object.entries(R.models).filter(([n]) => n !== "uniform").map(([n, m]) => ({
+    name: n, gain: m.holdout_metrics.loglik_gain_per_draw, ci: m.gain_ci95, holm: m.dm_p_holm,
+    tune: m.tuning_metrics.loglik_gain_per_draw, hits: m.holdout_metrics.topk_hits_mean,
+    hitsE: m.holdout_metrics.topk_hits_expected, fam: m.description.assumptions,
+    w: R.ensemble.final_weights[n] }));
+  rows.push({ name: "ENSEMBLE", gain: R.ensemble.holdout_metrics.loglik_gain_per_draw, ci: R.ensemble.gain_ci95,
+    holm: null, tune: null, hits: R.ensemble.holdout_metrics.topk_hits_mean, hitsE: R.ensemble.holdout_metrics.topk_hits_expected,
+    fam: "fixed-share Bayesian model averaging, anchored on the fair-draw model" });
+  rows.sort((a, b) => b.gain - a.gain);
+  const W = 720, rowH = 26, m = { l: 118, r: 20, t: 8, b: 24 }, H = m.t + m.b + rowH * rows.length;
+  // domain fitted to the data (always containing 0), so one outlier does not flatten the rest
+  let lo = Math.min(0, ...rows.map(r => Math.min(r.ci[0], r.gain))), hi = Math.max(0, ...rows.map(r => Math.max(r.ci[1], r.gain)));
+  const span = Math.max(hi - lo, 0.002); lo -= span * 0.04; hi += span * 0.04;
+  const x = v => m.l + (W - m.l - m.r) * (v - lo) / (hi - lo);
+  const svg = sv("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Model holdout gain versus fair baseline" });
+  const step = niceStep((hi - lo) / 5), ticks = [];
+  for (let v = Math.ceil(lo / step) * step; v <= hi + 1e-12; v += step) ticks.push(Math.abs(v) < step / 1e6 ? 0 : v);
+  if (!ticks.includes(0)) ticks.push(0);
+  for (const tv of ticks) {
+    svg.append(sv("line", { x1: x(tv), x2: x(tv), y1: m.t, y2: H - m.b, stroke: tv === 0 ? "var(--axis)" : "var(--grid)", "stroke-width": 1 }));
+    const t = sv("text", { x: x(tv), y: H - 8, "text-anchor": "middle" }); const dec = Math.max(0, -Math.floor(Math.log10(step)));
+    t.textContent = (tv === 0 ? "0" : sgn(tv, dec)); svg.append(t);
+  }
+  rows.forEach((r, i) => {
+    const cy = m.t + rowH * (i + 0.5), x0 = x(0), x1 = x(r.gain), bh = 12;
+    const lab = sv("text", { x: m.l - 10, y: cy + 4, "text-anchor": "end" }); lab.textContent = r.name;
+    if (r.name === "ENSEMBLE") lab.setAttribute("font-weight", "700");
+    svg.append(lab);
+    const w = Math.abs(x1 - x0), rr = Math.min(4, w / 2), left = Math.min(x0, x1);
+    let d;
+    if (w < 0.5) d = `M${x0 - 0.5},${cy - bh / 2} h1 v${bh} h-1 Z`;
+    else if (r.gain >= 0) d = `M${left},${cy - bh / 2} H${left + w - rr} Q${left + w},${cy - bh / 2} ${left + w},${cy - bh / 2 + rr} V${cy + bh / 2 - rr} Q${left + w},${cy + bh / 2} ${left + w - rr},${cy + bh / 2} H${left} Z`;
+    else d = `M${left + w},${cy - bh / 2} H${left + rr} Q${left},${cy - bh / 2} ${left},${cy - bh / 2 + rr} V${cy + bh / 2 - rr} Q${left},${cy + bh / 2} ${left + rr},${cy + bh / 2} H${left + w} Z`;
+    const bar = sv("path", { d, fill: r.gain >= 0 ? "var(--pos)" : "var(--neg)" });
+    const wl = sv("line", { x1: x(r.ci[0]), x2: x(r.ci[1]), y1: cy, y2: cy, stroke: "var(--ink)", "stroke-width": 1.5 });
+    const c0 = sv("line", { x1: x(r.ci[0]), x2: x(r.ci[0]), y1: cy - 5, y2: cy + 5, stroke: "var(--ink)", "stroke-width": 1.5 });
+    const c1 = sv("line", { x1: x(r.ci[1]), x2: x(r.ci[1]), y1: cy - 5, y2: cy + 5, stroke: "var(--ink)", "stroke-width": 1.5 });
+    const hit = sv("rect", { class: "hit", x: 0, width: W, y: cy - rowH / 2, height: rowH, tabindex: 0 });
+    hit.addEventListener("pointerenter", () => bar.setAttribute("opacity", "0.75"));
+    hit.addEventListener("pointerleave", () => bar.removeAttribute("opacity"));
+    bindTip(hit, () => [r.name, `${sgn(r.gain, 5)} nats/draw`, [
+      ["95% CI", `${sgn(r.ci[0], 4)} to ${sgn(r.ci[1], 4)}`], ["Tuning-segment gain", sgn(r.tune, 4)],
+      ["Holm-corrected p", r.holm === null || r.holm === undefined ? "—" : pfmt(r.holm)],
+      ["Top-6 hits / draw", `${fmt(r.hits, 3)} (random ${fmt(r.hitsE, 3)})`],
+      ["Ensemble weight", r.w === undefined ? "excluded" : pct(r.w, 1)], ["Hypothesis", r.fam]]]);
+    svg.append(bar, wl, c0, c1, hit);
+  });
+  $("#models-chart").replaceChildren(svg);
+  const tbl = el("table", {}, el("thead", {}, el("tr", {}, ...["Model", "Holdout gain", "95% CI", "Holm p", "Top-6 hits", "Weight"].map((h, i) => el("th", { class: i ? "num" : "" }, h)))));
+  const tb = el("tbody"); rows.forEach(r => tb.append(el("tr", {}, el("td", {}, r.name), el("td", { class: "num" }, sgn(r.gain, 5)),
+    el("td", { class: "num" }, `${sgn(r.ci[0], 4)} … ${sgn(r.ci[1], 4)}`), el("td", { class: "num" }, r.holm == null ? "—" : pfmt(r.holm)),
+    el("td", { class: "num" }, `${fmt(r.hits, 3)} / ${fmt(r.hitsE, 3)}`), el("td", { class: "num" }, r.w === undefined ? (r.name === "ENSEMBLE" ? "—" : "excluded") : pct(r.w, 1)))));
+  tbl.append(tb); $("#models-table").replaceChildren(tbl);
+}
+
+function renderRobust() {
+  const rob = R.robustness || {}, box = $("#robust"); box.replaceChildren();
+  const add = (title, ...kids) => box.append(el("div", { style: "margin-bottom:14px" }, el("div", { style: "font-weight:600;margin-bottom:4px" }, title), ...kids));
+  const f = rob.fair_lottery_simulation;
+  if (f) {
+    const kv = el("dl", { class: "kv" });
+    [["Simulated fair lotteries", f.trials], ["Ensemble gain (observed)", sgn(f.ensemble_observed_gain, 5)],
+     ["Fair-lottery 95th percentile", sgn(f.ensemble_null_q95, 5)], ["p-value (ensemble)", pfmt(f.ensemble_p_value)],
+     ["p-value (best single model)", pfmt(f.best_single_p_value)]].forEach(([k, v]) => kv.append(el("dt", {}, k), el("dd", {}, v)));
+    add("Fair-lottery simulation", kv, el("p", { class: "note" }, "The whole pipeline rerun on simulated fair draws of the same size. A real signal must beat these."));
+  } else add("Fair-lottery simulation", el("p", { class: "note" }, "Not run in this mode (use deep or extended)."));
+  if (rob.power_analysis) {
+    const W = 380, rowH = 22, H = rowH * rob.power_analysis.length + 4, lx = 150;
+    const svg = sv("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Detection power by bias size" });
+    rob.power_analysis.forEach((r, i) => {
+      const cy = rowH * i + rowH / 2, w = (W - lx - 46) * r.detection_rate;
+      const t = sv("text", { x: lx - 8, y: cy + 4, "text-anchor": "end" }); t.textContent = `5 numbers at ${(1 + r.bias_strength).toFixed(2)}×`;
+      const track = sv("rect", { x: lx, y: cy - 5, width: W - lx - 46, height: 10, rx: 5, fill: "var(--mid)" });
+      const fill = sv("rect", { x: lx, y: cy - 5, width: Math.max(0, w), height: 10, rx: 5, fill: "var(--series-1)" });
+      const v = sv("text", { x: W - 40, y: cy + 4 }); v.textContent = pct(r.detection_rate, 0);
+      svg.append(t, track, fill, v);
+    });
+    add("Statistical power", svg, el("p", { class: "note" }, "How often a bias of that size would be detected with this many draws. Undetectable biases are also unexploitable."));
+  }
+  if (rob.time_shuffle_permutation) {
+    const kv = el("dl", { class: "kv" });
+    for (const [n, x] of Object.entries(rob.time_shuffle_permutation)) kv.append(el("dt", {}, n), el("dd", {}, `p = ${pfmt(x.p_value)} (${x.trials} shuffles)`));
+    add("Time-shuffle permutation", kv);
+  } else if (rob.time_shuffle_permutation_note) add("Time-shuffle permutation", el("p", { class: "note" }, rob.time_shuffle_permutation_note));
+  if (rob.seed_stability) {
+    const kv = el("dl", { class: "kv" });
+    for (const [n, x] of Object.entries(rob.seed_stability)) kv.append(el("dt", {}, n), el("dd", {}, `${sgn(x.gain_mean, 4)} ± ${fmt(x.gain_sd, 4)} over ${x.seeds} seeds`));
+    add("Seed stability", kv);
+  }
+  const pr = R.promotion || {};
+  add("Model promotion", el("p", { class: "note", style: "margin:0" }, `${pr.promoted ? "Promoted" : "Not promoted"} — ${pr.reason || ""}`));
+}
+
+function renderTests() {
+  const tests = [...R.analysis.tests].sort((a, b) => a.p_value - b.p_value), alpha = R.analysis.summary.alpha;
+  $("#tests-desc").textContent = `${tests.length} tests against Monte Carlo fair-draw nulls; ${R.analysis.summary.significant_raw.length} below p = ${alpha} before correction (≈${R.analysis.summary.expected_false_positives_raw.toFixed(1)} expected by chance), ${R.analysis.summary.significant_fdr.length} after FDR correction.`;
+  const t = $("#tests"); t.replaceChildren();
+  t.append(el("thead", {}, el("tr", {}, el("th", {}, "Test"), el("th", {}, "Category"), el("th", { class: "num" }, "p (raw)"),
+    el("th", { class: "num" }, "p (FDR)"), el("th", {}, "Result"))));
+  const tb = el("tbody");
+  for (const x of tests) {
+    const sig = x.p_adjusted < alpha;
+    const row = el("tr", { tabindex: "0" }, el("td", {}, x.name), el("td", {}, el("span", { class: "pill" }, x.category)),
+      el("td", { class: "num" }, pfmt(x.p_value)), el("td", { class: "num" }, pfmt(x.p_adjusted)),
+      el("td", {}, el("span", { class: "status-dot" }, el("i", { class: sig ? "warn" : "ok", "aria-hidden": "true" }, sig ? "!" : "✓"),
+        sig ? "departure from fair" : "consistent with fair")));
+    bindTip(row, () => [x.name, `p = ${pfmt(x.p_value)}`, [["Statistic", fmt(x.statistic, 4)], ["Null", x.method],
+      ["p method", (x.detail && x.detail.p_method) || "monte_carlo"], ["What it tests", x.description]]]);
+    tb.append(row);
+  }
+  t.append(tb);
+}
+
+function renderDraws() {
+  const t = $("#draws"); t.replaceChildren();
+  if (!DRAWS.length) { t.append(el("tbody", {}, el("tr", {}, el("td", {}, "No draws in the store yet.")))); return; }
+  t.append(el("thead", {}, el("tr", {}, el("th", {}, "Date"), el("th", {}, "Numbers (draw order)"), el("th", { class: "num" }, "Jackpot (PHP)"), el("th", { class: "num" }, "Winners"))));
+  const tb = el("tbody");
+  for (const d of DRAWS) tb.append(el("tr", {}, el("td", {}, d.date, d.verified ? el("span", { class: "note", title: "verified against official PCSO record" }, " ✓") : null),
+    el("td", {}, el("div", { class: "balls", style: "margin:0;gap:4px;flex-wrap:nowrap" }, ...d.numbers.map(n => el("span", { class: "ball sm xs" }, two(n))))),
+    el("td", { class: "num" }, d.jackpot || "—"), el("td", { class: "num" }, d.winners ?? "—")));
+  t.append(tb);
+}
+
+function renderEnsemble() {
+  const e = R.ensemble;
+  $("#ens-desc").textContent = `${e.method}. Eligible experts: ${e.eligible.join(", ")}. Excluded (no gain on the tuning segment): ${e.excluded.join(", ") || "none"}. Calibration error on holdout: ${fmt(e.calibration_holdout.ece, 5)}.`;
+  const t = $("#ens"); t.replaceChildren();
+  t.append(el("thead", {}, el("tr", {}, el("th", {}, "Expert"), el("th", { class: "num" }, "Weight for next draw"))));
+  const tb = el("tbody");
+  Object.entries(e.final_weights).sort((a, b) => b[1] - a[1]).forEach(([n, w]) => tb.append(el("tr", {}, el("td", {}, n), el("td", { class: "num" }, pct(w, 2)))));
+  t.append(tb);
+}
+
+function renderStatus() {
+  const s = STATUS || {}, kv = $("#status"); kv.replaceChildren();
+  const nd = s.next_draw ? new Date(s.next_draw) : null;
+  [["Draws in store", s.draws ?? "—"], ["Last draw", s.last_draw ?? "—"], ["Verified against PCSO", s.verified ?? "—"],
+   ["Open discrepancies", s.open_discrepancies ?? "—"], ["Next scheduled draw", nd ? nd.toLocaleString() : "—"],
+   ["Data source", embedded ? "embedded snapshot (static export)" : "live from local server"]]
+    .forEach(([k, v]) => kv.append(el("dt", {}, k), el("dd", {}, v)));
+  const box = $("#running"); box.replaceChildren();
+  const run = s.unfinished_experiments || [];
+  if (!run.length) { box.append(el("p", { class: "note" }, "No experiments in progress.")); return; }
+  box.append(el("div", { style: "font-weight:600;margin-bottom:4px" }, "Unfinished experiments"));
+  const t = el("table", {}, el("thead", {}, el("tr", {}, el("th", {}, "Experiment"), el("th", {}, "Stages done"), el("th", {}, "Last update"))));
+  const tb = el("tbody");
+  run.forEach(r => tb.append(el("tr", {}, el("td", {}, r.id), el("td", {}, r.completed_stages.join(", ") || "starting"),
+    el("td", {}, new Date(r.last_update).toLocaleString()))));
+  t.append(tb); box.append(t, el("p", { class: "note" }, "Interrupted runs resume with: python -m omniscience run --mode <mode> --resume <experiment>"));
+}
+
+function renderAll() {
+  if (!R) return;
+  renderVerdict(); renderTiles(); renderNext(); renderBoard(); renderCombos(); renderFreq(); renderModels();
+  renderRobust(); renderTests(); renderDraws(); renderEnsemble(); renderStatus();
+}
+
+// ---------------------------------------------------------------- wiring
+document.querySelectorAll(".seg button").forEach(b => b.addEventListener("click", () => {
+  boardMode = b.dataset.mode;
+  document.querySelectorAll(".seg button").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+  renderBoard();
+}));
+document.querySelectorAll("[data-table]").forEach(b => b.addEventListener("click", () => {
+  const tbl = $("#" + b.dataset.table + "-table"), chart = $("#" + b.dataset.table + "-chart");
+  const show = tbl.hidden; tbl.hidden = !show; chart.hidden = show; b.textContent = show ? "Show chart" : "Show table";
+}));
+
+async function loadExperiment(id) {
+  document.body.classList.add("loading");
+  try {
+    const [r, d, s] = await Promise.all([api("/api/results" + (id ? "?id=" + encodeURIComponent(id) : "")),
+      api("/api/draws?limit=20"), api("/api/status")]);
+    R = r; DRAWS = d; STATUS = s; renderAll();
+    $("#exp").value = R.meta.experiment_id;
+    $("#app").classList.remove("empty");
+  } catch (e) {
+    await renderGetStarted(e);
+  } finally { document.body.classList.remove("loading"); }
+}
+
+async function renderGetStarted(err) {
+  $("#app").classList.add("empty");
+  let st = {}; try { st = await api("/api/status"); } catch (e2) { /* server unreachable */ }
+  const card = $("#verdict-card"), controls = typeof CONTROL !== "undefined" && CONTROL;
+  const empty = st.store_empty !== false;
+  const box = el("div", { class: "welcome" },
+    el("h2", {}, empty ? "Welcome — this PC has no data yet" : "No analysis results yet"),
+    el("p", {}, empty
+      ? "Download the official Ultra Lotto 6/58 archive from PCSO (2016 to today, about 1,600 draws; a few minutes) and run a first standard analysis. Or, if you used OMNISCIENCE on another PC, restore its backup to bring over the database, audit history, reports and predictions."
+      : `The local database has ${st.draws} draws (latest ${st.last_draw}). Run a first analysis to produce predictions and reports.`));
+  if (controls) {
+    const a = el("div", { class: "actions" });
+    a.append(el("button", { type: "button", class: "primary", onclick: e => act(e.currentTarget,
+      () => post("/api/jobs/start", { kind: "first_run", n_jobs: Math.min(4, navigator.hardwareConcurrency || 2) }),
+      "Started — follow progress in the Control centre").then(r => { if (r) { logJob = r.id; showTab("control"); } }) },
+      empty ? "Download official archive & run first analysis" : "Run first analysis"));
+    if (empty) a.append(el("button", { type: "button", onclick: () => { showTab("control");
+      setTimeout(() => $("#backup-card").scrollIntoView({ behavior: "smooth" }), 100); } }, "Restore a backup from another PC"));
+    box.append(a);
+  } else {
+    box.append(el("p", { class: "note" }, "Open the dashboard with 'Start OMNISCIENCE Dashboard.bat' to download data or start an analysis."));
+  }
+  if (err && !String(err.message || err).includes("no completed experiments")) box.append(el("p", { class: "err" }, String(err.message || err)));
+  card.replaceChildren(box);
+}
+
+async function init() {
+  try {
+    const exps = await api("/api/experiments"), sel = $("#exp");
+    sel.replaceChildren(...exps.map(e => el("option", { value: e.id },
+      `${e.cutoff} · ${e.mode} · ${e.dataset_label}${e.has_signal ? " · SIGNAL" : ""} · ${e.generated_at.slice(0, 16).replace("T", " ")}`)));
+    if (embedded) sel.disabled = true;
+    sel.onchange = () => loadExperiment(sel.value);
+  } catch (e) { /* surfaced by loadExperiment */ }
+  await loadExperiment(null);
+}
+// ================================================================ control centre
+const TOKEN = (document.querySelector('meta[name="omni-token"]') || {}).content || "";
+const CONTROL = !embedded && !!TOKEN;
+let CFG = null, dataset = "official", impKind = "pcso_html", logJob = null, pollTimer = null, lastJobStatus = {};
+const MODE_TIME = { quick: "seconds", standard: "about a minute", deep: "about 10–20 minutes",
+  extended: "many hours (checkpointed, resumable)", live: "about a minute" };
+const STAGES = ["analysis", "tuning", "robustness", "finished"];
+
+async function post(path, body, raw) {
+  const opts = { method: "POST", headers: { "X-Omni-Token": TOKEN } };
+  if (raw) { opts.body = raw.body; opts.headers["Content-Type"] = "application/octet-stream"; opts.headers["X-Filename"] = raw.name; }
+  else { opts.body = JSON.stringify(body || {}); opts.headers["Content-Type"] = "application/json"; }
+  const r = await fetch(path, opts);
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(j.error || r.statusText);
+  return j;
+}
+
+const toasts = el("div", { class: "toasts", "aria-live": "polite" });
+document.body.append(toasts);
+function toast(msg, kind = "info") {
+  const t = el("div", { class: "toast" }, el("i", { class: kind, "aria-hidden": "true" }, kind === "err" ? "!" : kind === "ok" ? "✓" : "i"), el("span", {}, msg));
+  toasts.append(t); setTimeout(() => t.remove(), kind === "err" ? 9000 : 5000);
+}
+async function act(btn, fn, okMsg) {
+  if (btn) btn.disabled = true;
+  try { const r = await fn(); if (okMsg) toast(typeof okMsg === "function" ? okMsg(r) : okMsg, "ok"); return r; }
+  catch (e) { toast(String(e.message || e), "err"); }
+  finally { if (btn) btn.disabled = false; }
+}
+const ago = iso => { if (!iso) return "—"; const s = (Date.now() - new Date(iso)) / 1000;
+  if (s < 60) return Math.round(s) + "s ago"; if (s < 3600) return Math.round(s / 60) + " min ago";
+  if (s < 86400) return (s / 3600).toFixed(1) + " h ago"; return new Date(iso).toLocaleString(); };
+const dur = (a, b) => { if (!a) return "—"; const s = ((b ? new Date(b) : Date.now()) - new Date(a)) / 1000;
+  return s < 90 ? Math.round(s) + " s" : s < 5400 ? Math.round(s / 60) + " min" : (s / 3600).toFixed(1) + " h"; };
+const STATUS_STYLE = { running: ["run", "●", "running"], queued: ["run", "…", "queued"], finished: ["ok", "✓", "finished"],
+  succeeded: ["ok", "✓", "succeeded"], failed: ["warn", "!", "failed"], interrupted: ["warn", "!", "interrupted"],
+  stopped: ["muted", "■", "stopped"] };
+const statusCell = s => { const [c, ic, txt] = STATUS_STYLE[s] || ["muted", "?", s];
+  return el("span", { class: "status-dot" }, el("i", { class: c, "aria-hidden": "true" }, ic), txt); };
+
+// ---- tabs
+function showTab(name) {
+  $("#app").hidden = name !== "results"; $("#control").hidden = name !== "control";
+  document.querySelectorAll(".tabs button").forEach(b => b.setAttribute("aria-selected", String(b.dataset.tab === name)));
+  location.hash = name === "control" ? "#control" : "";
+  if (name === "control") { refreshControl(); startPolling(); } else stopPolling();
+}
+function startPolling() { stopPolling(); pollTimer = setInterval(pollTick, 3000); }
+function stopPolling() { if (pollTimer) clearInterval(pollTimer); pollTimer = null; }
+async function pollTick() { await Promise.all([renderRuns(), renderJobs(), logJob ? renderLog() : null]); }
+
+// ---- runs
+async function renderRuns() {
+  let runs; try { runs = await api("/api/runs"); } catch (e) { return; }
+  const t = $("#runs"); t.replaceChildren();
+  t.append(el("thead", {}, el("tr", {}, ...["Experiment", "Mode", "Dataset", "Status", "Progress", "Last activity", ""].map(h => el("th", {}, h)))));
+  const tb = el("tbody");
+  if (!runs.length) tb.append(el("tr", {}, el("td", { colspan: 7, class: "note" }, "No analyses yet — start one below.")));
+  for (const r of runs) {
+    const done = r.completed_stages.filter(s => STAGES.includes(s));
+    const prog = el("div", { class: "prog", title: done.join(", ") || "starting" },
+      ...STAGES.map(s => el("span", { class: done.includes(s) ? "on" : "" })),
+      el("small", {}, r.status === "finished" ? "complete" : (done.length ? "after " + done[done.length - 1] : "starting")));
+    const actions = el("div", { class: "actions tight" });
+    if (r.has_results) actions.append(el("button", { type: "button", onclick: () => { showTab("results"); loadExperiment(r.id); } }, "View results"));
+    if (r.resumable) actions.append(el("button", { type: "button", class: "primary", onclick: e => act(e.currentTarget,
+      () => post("/api/jobs/start", { kind: "resume", experiment_id: r.id, n_jobs: $("#f-jobs").value || undefined }),
+      "Resuming " + r.id).then(pollTick) }, "Resume"));
+    else if (r.status === "interrupted") actions.append(el("span", { class: "note" }, "synthetic — start a new run"));
+    if (r.status === "running") actions.append(el("button", { type: "button", onclick: e => {
+      if (!confirm(`Stop ${r.id}?\n\nIt can be resumed later; finished stages are kept.`)) return;
+      act(e.currentTarget, () => post("/api/runs/stop", { id: r.id }), "Stopped " + r.id).then(pollTick); } }, "Stop"));
+    tb.append(el("tr", {}, el("td", { class: "mono" }, r.id), el("td", {}, r.mode || "—"),
+      el("td", {}, r.dataset_label || "official"), el("td", {}, statusCell(r.status)), el("td", {}, prog),
+      el("td", {}, ago(r.last_update)), el("td", {}, actions)));
+  }
+  t.append(tb);
+}
+
+// ---- jobs
+async function renderJobs() {
+  let jobs; try { jobs = await api("/api/jobs"); } catch (e) { return; }
+  let refreshResults = false;
+  for (const j of jobs) {
+    const prev = lastJobStatus[j.id];
+    if (prev && prev !== j.status && !["queued", "running"].includes(j.status)) {
+      toast(`${j.label}: ${j.status}`, j.status === "succeeded" ? "ok" : "err");
+      if (["run", "resume", "synthetic"].includes(j.kind) && j.status === "succeeded") refreshResults = true;
+      if (["sync", "fetch", "reconcile"].includes(j.kind)) renderDataStatus();
+    }
+    lastJobStatus[j.id] = j.status;
+  }
+  if (refreshResults) refreshExperimentList();
+  const t = $("#jobs"); t.replaceChildren();
+  t.append(el("thead", {}, el("tr", {}, ...["Job", "Status", "Started", "Duration", ""].map(h => el("th", {}, h)))));
+  const tb = el("tbody");
+  if (!jobs.length) tb.append(el("tr", {}, el("td", { colspan: 5, class: "note" }, "No jobs yet.")));
+  for (const j of jobs) {
+    const a = el("div", { class: "actions tight" }, el("button", { type: "button", onclick: () => { logJob = j.id; renderLog(); } }, "Log"));
+    if (["queued", "running"].includes(j.status)) a.append(el("button", { type: "button", onclick: e => {
+      if (!confirm(`Stop "${j.label}"?`)) return; act(e.currentTarget, () => post("/api/jobs/stop", { id: j.id }), "Stop requested").then(pollTick); } }, "Stop"));
+    if (j.experiment_id && j.status === "succeeded") a.append(el("button", { type: "button", onclick: () => { showTab("results"); loadExperiment(j.experiment_id); } }, "View results"));
+    tb.append(el("tr", { class: logJob === j.id ? "sel" : "" }, el("td", {}, j.label), el("td", {}, statusCell(j.status)),
+      el("td", {}, ago(j.started_at || j.created_at)), el("td", {}, dur(j.started_at || j.created_at, j.finished_at)), el("td", {}, a)));
+  }
+  t.append(tb);
+}
+async function renderLog() {
+  if (!logJob) { $("#log-box").hidden = true; return; }
+  try {
+    const r = await api("/api/job-log?id=" + encodeURIComponent(logJob));
+    $("#log-box").hidden = false;
+    $("#log-title").textContent = `${r.job.label} — ${r.job.status}`;
+    const pre = $("#log"), stick = pre.scrollTop + pre.clientHeight >= pre.scrollHeight - 30;
+    pre.textContent = r.log || "(no output yet)";
+    if (stick) pre.scrollTop = pre.scrollHeight;
+  } catch (e) { $("#log-box").hidden = true; logJob = null; }
+}
+$("#log-close").addEventListener("click", () => { logJob = null; $("#log-box").hidden = true; renderJobs(); });
+
+// ---- run form
+function syncModeDesc() {
+  const m = CFG.modes[$("#f-mode").value]; if (!m) return;
+  const rob = [m.null_trials ? `${m.null_trials} fair-lottery simulations` : null, m.permutation_trials ? `${m.permutation_trials} permutations` : null].filter(Boolean).join(", ");
+  $("#f-mode-desc").textContent = `${m.models.length} models · ${m.mc_simulations} Monte Carlo simulations · refit every ${m.refit_every} draws · ` +
+    `${m.tuning ? "hyperparameter tuning" : "no tuning"}${rob ? " · " + rob : ""}. Typical time: ${MODE_TIME[$("#f-mode").value] || "varies"}.`;
+}
+document.querySelectorAll("[data-ds]").forEach(b => b.addEventListener("click", () => {
+  dataset = b.dataset.ds; document.querySelectorAll("[data-ds]").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+  $("#syn-fields").hidden = dataset !== "synthetic";
+}));
+$("#run-form").addEventListener("submit", e => {
+  e.preventDefault();
+  const body = { kind: dataset === "official" ? "run" : "synthetic", mode: $("#f-mode").value, seed: $("#f-seed").value,
+    n_jobs: $("#f-jobs").value, allow_parallel: $("#f-parallel").checked };
+  if (dataset === "synthetic") Object.assign(body, { synthetic_kind: $("#f-syn").value, draws: $("#f-draws").value, strength: $("#f-strength").value });
+  if (body.mode === "extended" && !confirm("Extended mode can run for many hours. It saves progress and can be resumed. Start it?")) return;
+  act(e.submitter, () => post("/api/jobs/start", body), r => `Started: ${r.label}`).then(r => { if (r) { logJob = r.id; pollTick(); } });
+});
+
+// ---- data
+async function renderDataStatus() {
+  try {
+    const s = await api("/api/status"); STATUS = s;
+    const kv = $("#data-kv"); kv.replaceChildren();
+    [["Draws stored", s.draws ?? "—"], ["Latest draw", s.last_draw ?? "—"], ["Verified against PCSO", s.verified ?? "—"],
+     ["Open discrepancies", s.open_discrepancies ?? "—"], ["Next scheduled draw", s.next_draw ? new Date(s.next_draw).toLocaleString() : "—"]]
+      .forEach(([k, v]) => kv.append(el("dt", {}, k), el("dd", {}, v)));
+    $("#data-desc").textContent = `${s.game} results from the official PCSO website, stored locally in SQLite.`;
+  } catch (e) { /* ignore */ }
+}
+$("#btn-sync").addEventListener("click", e => act(e.currentTarget, () => post("/api/jobs/start", { kind: "sync", days: 14 }),
+  "Checking PCSO for new results…").then(r => { if (r) { logJob = r.id; pollTick(); } }));
+$("#btn-fetch").addEventListener("click", e => act(e.currentTarget, () => post("/api/jobs/start",
+  { kind: "fetch", start: $("#fetch-start").value, end: $("#fetch-end").value }), "Download started").then(r => { if (r) { logJob = r.id; pollTick(); } }));
+$("#btn-reconcile").addEventListener("click", e => {
+  const apply = $("#rec-apply").checked;
+  if (apply && !confirm("Records that differ from the official PCSO values will be corrected (each change is logged). Continue?")) return;
+  act(e.currentTarget, () => post("/api/jobs/start", { kind: "reconcile", start: $("#rec-start").value, end: $("#rec-end").value, apply }),
+    "Reconciliation started").then(r => { if (r) { logJob = r.id; pollTick(); } });
+});
+$("#btn-validate").addEventListener("click", e => act(e.currentTarget, async () => {
+  const v = await api("/api/validate"), box = $("#validate-out"); box.replaceChildren();
+  const ok = !v.errors.length;
+  box.append(el("div", { class: "callout" }, el("span", { class: "status-dot" }, el("i", { class: ok ? "ok" : "warn" }, ok ? "✓" : "!"),
+    ok ? "No validation errors" : `${v.errors.length} invalid records excluded from analysis`)));
+  const kv = el("dl", { class: "kv" });
+  [["Records / valid", `${v.total_records} / ${v.valid_records}`], ["Date range", `${v.first_date} → ${v.last_date}`],
+   ["Draws by weekday", Object.entries(v.weekday_profile || {}).filter(([, n]) => n).map(([d, n]) => `${d} ${n}`).join(" · ")],
+   ["Off-schedule draws", v.off_schedule_draws], ["Scheduled dates without a draw", `${v.missing_scheduled_dates_count} (holidays, suspensions)`],
+   ["Integrity check", v.store_integrity && v.store_integrity.ok ? "all record hashes match" : "MISMATCH — records edited outside the app"],
+   ["Issue summary", Object.entries(v.issue_counts || {}).map(([k, n]) => `${k} ${n}`).join(" · ") || "none"]]
+    .forEach(([k, val]) => kv.append(el("dt", {}, k), el("dd", {}, val ?? "—")));
+  box.append(kv);
+  if (v.errors.length) { const t = el("table", {}, el("thead", {}, el("tr", {}, el("th", {}, "Record"), el("th", {}, "Problem"))));
+    const tb = el("tbody"); v.errors.slice(0, 30).forEach(i => tb.append(el("tr", {}, el("td", {}, i.key || "—"), el("td", {}, i.message)))); t.append(tb); box.append(t); }
+}));
+
+// ---- import
+const IMP_HELP = {
+  pcso_html: "Open pcso.gov.ph → Lotto Results, search a date range, then save the page (Ctrl+S, 'Webpage, HTML only') and choose that file here. Only Ultra Lotto 6/58 rows are imported; they are marked as official.",
+  file: "Any file with a date column and either one combination column (e.g. 08-15-23-34-45-56) or six number columns n1…n6. Leave fields blank to auto-detect. Imported rows are not marked as verified." };
+function syncImp() { $("#imp-help").textContent = IMP_HELP[impKind]; $("#imp-map").hidden = impKind !== "file";
+  $("#imp-file").accept = impKind === "pcso_html" ? ".html,.htm" : ".csv,.xlsx,.xls,.json,.sqlite,.db"; }
+document.querySelectorAll("[data-imp]").forEach(b => b.addEventListener("click", () => {
+  impKind = b.dataset.imp; document.querySelectorAll("[data-imp]").forEach(x => x.setAttribute("aria-pressed", String(x === b))); syncImp(); }));
+$("#btn-import").addEventListener("click", e => {
+  const f = $("#imp-file").files[0]; if (!f) { toast("Choose a file first", "err"); return; }
+  const qs = new URLSearchParams({ kind: impKind });
+  if (impKind === "file") { if ($("#imp-date").value) qs.set("date_column", $("#imp-date").value);
+    if ($("#imp-nums").value) qs.set("numbers_column", $("#imp-nums").value);
+    if ($("#imp-delim").value) qs.set("numbers_delimiter", $("#imp-delim").value); }
+  act(e.currentTarget, async () => {
+    const r = await post("/api/import?" + qs.toString(), null, { body: await f.arrayBuffer(), name: f.name });
+    const box = $("#imp-out"); box.replaceChildren();
+    const kv = el("dl", { class: "kv", style: "margin-top:10px" });
+    [["Rows read", r.incoming], ["Added", r.added], ["Already stored", r.duplicates], ["Conflicts (discrepancies opened)", r.conflicts],
+     ["Validation", Object.entries(r.validation || {}).map(([k, n]) => `${k} ${n}`).join(" · ") || "clean"]]
+      .forEach(([k, v]) => kv.append(el("dt", {}, k), el("dd", {}, v ?? "—")));
+    if (r.warning) kv.append(el("dt", {}, "Warning"), el("dd", {}, r.warning));
+    box.append(kv); renderDataStatus(); renderDisc();
+    return r;
+  }, r => `Imported: ${r.added} new draws`);
+});
+
+// ---- discrepancies & corrections
+async function renderDisc() {
+  let d; try { d = await api("/api/discrepancies"); } catch (e) { return; }
+  const t = $("#disc"); t.replaceChildren();
+  if (!d.length) { t.append(el("tbody", {}, el("tr", {}, el("td", { class: "note" }, "No open discrepancies.")))); return; }
+  t.append(el("thead", {}, el("tr", {}, ...["Draw", "Stored", "Source says", "Source", ""].map(h => el("th", {}, h)))));
+  const tb = el("tbody");
+  for (const x of d) {
+    const a = el("div", { class: "actions tight" });
+    if (String(x.incoming_source).startsWith("pcso")) a.append(el("button", { type: "button", class: "primary", onclick: e => {
+      if (!confirm(`Replace stored ${x.stored_numbers} with official ${x.incoming_numbers} for ${x.key}?`)) return;
+      act(e.currentTarget, () => post("/api/discrepancies/accept", { id: x.id }), "Correction applied").then(() => { renderDisc(); renderDataStatus(); }); } }, "Accept official"));
+    a.append(el("button", { type: "button", onclick: e => { const note = prompt("Why is the stored value correct? (saved to the audit log)", "");
+      if (note === null) return; act(e.currentTarget, () => post("/api/discrepancies/dismiss", { id: x.id, note }), "Dismissed").then(renderDisc); } }, "Keep stored"));
+    tb.append(el("tr", {}, el("td", {}, x.key), el("td", { class: "mono" }, x.stored_numbers), el("td", { class: "mono" }, x.incoming_numbers),
+      el("td", {}, x.incoming_source), el("td", {}, a)));
+  }
+  t.append(tb);
+}
+$("#btn-correct").addEventListener("click", e => {
+  const key = $("#cor-date").value, nums = $("#cor-nums").value, reason = $("#cor-reason").value;
+  if (!confirm(`Correct the draw of ${key} to ${nums}? The old value and your reason are kept in the audit log.`)) return;
+  act(e.currentTarget, () => post("/api/correct", { key, numbers: nums, reason }), r => `Corrected ${r.corrected}: ${r.numbers.join("-")}`)
+    .then(r => { if (r) { renderDataStatus(); renderDisc(); } });
+});
+
+// ---- automation, export, shutdown
+async function renderTask() {
+  const kv = $("#task-kv"); kv.replaceChildren();
+  try {
+    const t = await api("/api/task");
+    if (!t.supported) { $("#task-note").textContent = "Scheduled tasks are only available on Windows."; return; }
+    kv.append(el("dt", {}, "Task"), el("dd", {}, statusCell(t.registered ? "succeeded" : "stopped")));
+    kv.lastChild.firstChild.lastChild.textContent = t.registered ? "registered" : "not registered";
+    if (t.registered) for (const k of ["Status", "Next Run Time", "Last Run Time", "Last Result", "Days", "Start Time"])
+      if (t[k]) kv.append(el("dt", {}, k), el("dd", {}, t[k]));
+    $("#task-note").textContent = t.registered
+      ? "Results are fetched and predictions refreshed automatically after each draw while this PC is on."
+      : "Not registered yet. Register it once with scripts\\register_windows_task.ps1 (see README).";
+  } catch (e) { $("#task-note").textContent = "Could not query the task scheduler."; }
+}
+$("#btn-export").addEventListener("click", () => {
+  const id = R ? R.meta.experiment_id : "";
+  const a = el("a", { href: "/api/export" + (id ? "?id=" + encodeURIComponent(id) : ""), download: `omniscience_${id || "latest"}.html` });
+  document.body.append(a); a.click(); a.remove();
+});
+$("#btn-shutdown").addEventListener("click", e => {
+  if (!confirm("Stop the dashboard server? Running analyses and jobs continue in the background.")) return;
+  act(e.currentTarget, () => post("/api/shutdown", {}), "Dashboard stopped — you can close this tab.").then(stopPolling);
+});
+$("#runs-refresh").addEventListener("click", pollTick);
+$("#btn-backup").addEventListener("click", () => {
+  toast("Preparing backup… the download starts when it is ready", "info");
+  const a = el("a", { href: "/api/backup?experiments=" + ($("#bk-exp").checked ? "1" : "0") });
+  document.body.append(a); a.click(); a.remove();
+});
+$("#btn-restore").addEventListener("click", e => {
+  const f = $("#rs-file").files[0]; if (!f) { toast("Choose a backup .zip first", "err"); return; }
+  if (!confirm(`Restore ${f.name}?
+
+The database, reports and registry on this PC will be replaced by the backup's versions. Current files are kept in the 'backups' folder.`)) return;
+  act(e.currentTarget, async () => {
+    const r = await post("/api/restore?config=" + ($("#rs-config").checked ? "1" : "0"), null, { body: await f.arrayBuffer(), name: f.name });
+    const kv = el("dl", { class: "kv", style: "margin-top:10px" });
+    [["Backup created", r.backup.created_at], ["Draws in backup", r.backup.draws], ["Files restored", r.restored_files],
+     ["Previous files kept in", r.preserved_in || "— (nothing replaced)"]].forEach(([k, v]) => kv.append(el("dt", {}, k), el("dd", {}, v)));
+    $("#rs-out").replaceChildren(kv);
+    renderDataStatus(); renderDisc(); pollTick(); refreshExperimentList(); init();
+    return r;
+  }, r => `Restored ${r.restored_files} files from the backup`);
+});
+
+async function refreshExperimentList() {
+  try {
+    const exps = await api("/api/experiments"), sel = $("#exp"), cur = sel.value;
+    sel.replaceChildren(...exps.map(e => el("option", { value: e.id },
+      `${e.cutoff} · ${e.mode} · ${e.dataset_label}${e.has_signal ? " · SIGNAL" : ""} · ${e.generated_at.slice(0, 16).replace("T", " ")}`)));
+    if (cur) sel.value = cur;
+  } catch (e) { /* ignore */ }
+}
+
+async function refreshControl() {
+  if (!CFG) {
+    CFG = await api("/api/config");
+    const sel = $("#f-mode"); sel.replaceChildren(...Object.keys(CFG.modes).map(m => el("option", { value: m }, m)));
+    sel.value = CFG.default_mode; sel.addEventListener("change", syncModeDesc); syncModeDesc();
+    $("#f-seed").value = CFG.default_seed; $("#f-jobs").max = CFG.cpu_count;
+    $("#f-jobs").value = Math.max(CFG.default_n_jobs, Math.min(4, CFG.cpu_count));
+    const today = new Date().toISOString().slice(0, 10);
+    $("#fetch-start").value = CFG.archive_start || ""; $("#fetch-end").value = today; $("#rec-end").value = today;
+    syncImp();
+  }
+  await Promise.all([pollTick(), renderDataStatus(), renderDisc(), renderTask()]);
+}
+
+if (CONTROL) {
+  document.querySelectorAll(".tabs button").forEach(b => b.addEventListener("click", () => showTab(b.dataset.tab)));
+  if (location.hash === "#control") showTab("control");
+} else {
+  $(".tabs").hidden = true;
+}
+
+$("#refresh").addEventListener("click", init);
+if (embedded) $("#refresh").hidden = true;
+init();
+})();
+</script>
+</body>
+</html>

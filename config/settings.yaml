@@ -1,0 +1,70 @@
+# OMNISCIENCE — master settings (Philippine Ultra Lotto 6/58)
+project:
+  name: OMNISCIENCE
+  version: "2.0.0"
+  seed: 658                      # master seed; all randomness is derived from it
+
+model_config: config/model_config.yaml
+
+game:
+  name: "Ultra Lotto 6/58"
+  min_number: 1
+  max_number: 58
+  numbers_per_draw: 6            # exactly six distinct numbers
+  ordered: false                 # prize rules ignore order (draw order is still kept if the source reports it)
+  replacement: false
+  effective_from: null           # set if the game matrix ever changes
+  effective_until: null
+  bonus:
+    enabled: false
+
+schedule:                        # used to decide when to look for new official results
+  weekdays: [TUE, FRI, SUN]
+  draw_time: "21:00"
+  utc_offset_hours: 8            # Philippine Standard Time (no DST)
+  check_delay_minutes: 60
+  retry_minutes: 30
+  max_retries: 12
+
+official_source:                 # official PCSO results page (website parser; not a documented API)
+  url: https://www.pcso.gov.ph/SearchLottoResult.aspx
+  game_pattern: 'ultra\s*lotto\s*6\s*/\s*58'
+  archive_start: "2016-01-01"     # earliest year offered by the PCSO search form
+  years_per_request: 1
+  delay_seconds: 3               # polite pause between requests
+  timeout_seconds: 60
+  user_agent: "omniscience-data-client/1.0"
+  snapshot_dir: data/live
+
+live:                            # optional secondary JSON/CSV API (disabled: no documented PCSO API exists)
+  enabled: false
+  timeout_seconds: 30
+  snapshot_dir: data/live
+  source: null
+
+data:
+  database: data/processed/omniscience.sqlite
+  historical_files: []           # e.g. - {path: data/historical/ultra_658.csv, format: csv, date_column: draw_date,
+                                 #         numbers_column: combination, numbers_delimiter: "-", official: false}
+
+validation:
+  tuning_fraction: 0.4           # share of out-of-sample draws used for tuning; the rest is the untouched holdout
+  significance_level: 0.05
+  bootstrap: 2000
+  block_length: 10
+  calibration_bins: 10
+
+execution:
+  mode: standard
+  n_jobs: 1                      # >1 backtests models in parallel processes
+
+paths:
+  experiments: experiments
+  checkpoints: checkpoints
+  models: models
+  reports: reports
+  predictions: predictions
+  logs: logs
+
+logging:
+  level: INFO

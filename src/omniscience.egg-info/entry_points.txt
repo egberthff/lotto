@@ -1,0 +1,2 @@
+[console_scripts]
+omniscience = omniscience.main:main

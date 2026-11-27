@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+logs/
+checkpoints/
+experiments/
+data/live/
+data/processed/*.sqlite*
+data/synthetic/
+backups/
+.venv.broken-*
+data/imports/

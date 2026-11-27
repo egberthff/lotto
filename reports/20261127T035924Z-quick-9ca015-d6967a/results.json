@@ -1,0 +1,4032 @@
+{
+  "meta": {
+    "project": "OMNISCIENCE",
+    "software_version": "2.0.0",
+    "config_version": "2.0.0",
+    "experiment_id": "20261127T035924Z-quick-9ca015-d6967a",
+    "mode": "quick",
+    "seed": 658,
+    "dataset_label": "SYNTHETIC-biased",
+    "dataset_cutoff": "2024-08-02",
+    "data_fingerprint": "d6967a918f8371c4",
+    "config_fingerprint": "9ca015a4e3df",
+    "game": {
+      "name": "Ultra Lotto 6/58",
+      "min_number": 1,
+      "max_number": 58,
+      "numbers_per_draw": 6,
+      "ordered": false,
+      "replacement": false,
+      "effective_from": null,
+      "effective_until": null,
+      "bonus": {
+        "enabled": false,
+        "count": 1,
+        "same_pool": true,
+        "min_number": null,
+        "max_number": null
+      }
+    },
+    "n_combinations": 40475358,
+    "uniform_combination_probability": 2.4706390490727716e-08,
+    "generated_at": "2026-11-27T03:59:24+00:00",
+    "system": {
+      "python": "3.13.0",
+      "platform": "Windows-10-10.0.19045-SP0",
+      "cpu_count": 12,
+      "memory_total_gb": 7.7
+    }
+  },
+  "data": {
+    "n_draws": 1500,
+    "first_date": "2015-01-04",
+    "last_date": "2024-08-02",
+    "sources": {
+      "synthetic:biased": 1500
+    },
+    "draw_order_available": true,
+    "validation": {
+      "total_records": 1500,
+      "valid_records": 1500,
+      "issue_counts": {},
+      "issues": []
+    },
+    "data_fingerprint": "d6967a918f8371c4"
+  },
+  "analysis": {
+    "per_number": [
+      {
+        "number": 1,
+        "count": 148,
+        "frequency": 0.09866666666666667,
+        "expected_frequency": 0.10344827586206896,
+        "z": -0.6080935600528745,
+        "binom_p_two_sided": 0.5814868158785842,
+        "ci95_low": 0.084602194066906,
+        "ci95_high": 0.11481059260611062,
+        "recent_count": 3,
+        "recent_frequency": 0.06,
+        "draws_since_seen": 5
+      },
+      {
+        "number": 2,
+        "count": 145,
+        "frequency": 0.09666666666666666,
+        "expected_frequency": 0.10344827586206896,
+        "z": -0.8624403856519129,
+        "binom_p_two_sided": 0.4204178207440837,
+        "ci95_low": 0.0827438111607889,
+        "ci95_high": 0.11267932822438798,
+        "recent_count": 7,
+        "recent_frequency": 0.14,
+        "draws_since_seen": 13
+      },
+      {
+        "number": 3,
+        "count": 210,
+        "frequency": 0.14,
+        "expected_frequency": 0.10344827586206896,
+        "z": 4.648407502327254,
+        "binom_p_two_sided": 8.182929766024329e-06,
+        "ci95_low": 0.12337233951828873,
+        "ci95_high": 0.15849307775705393,
+        "recent_count": 8,
+        "recent_frequency": 0.16,
+        "draws_since_seen": 9
+      },
+      {
+        "number": 4,
+        "count": 136,
+        "frequency": 0.09066666666666667,
+        "expected_frequency": 0.10344827586206896,
+        "z": -1.6254808624490285,
+        "binom_p_two_sided": 0.10717211995022519,
+        "ci95_low": 0.07718054080763995,
+        "ci95_high": 0.10627365340604382,
+        "recent_count": 4,
+        "recent_frequency": 0.08,
+        "draws_since_seen": 11
+      },
+      {
+        "number": 5,
+        "count": 150,
+        "frequency": 0.1,
+        "expected_frequency": 0.10344827586206896,
+        "z": -0.4385290096535155,
+        "binom_p_two_sided": 0.7027643764105955,
+        "ci95_low": 0.085842169381043,
+        "ci95_high": 0.11623038187274229,
+        "recent_count": 6,
+        "recent_frequency": 0.12,
+        "draws_since_seen": 2
+      },
+      {
+        "number": 6,
+        "count": 145,
+        "frequency": 0.09666666666666666,
+        "expected_frequency": 0.10344827586206896,
+        "z": -0.8624403856519129,
+        "binom_p_two_sided": 0.4204178207440837,
+        "ci95_low": 0.0827438111607889,
+        "ci95_high": 0.11267932822438798,
+        "recent_count": 5,
+        "recent_frequency": 0.1,
+        "draws_since_seen": 5
+      },
+      {
+        "number": 7,
+        "count": 154,
+        "frequency": 0.10266666666666667,
+        "expected_frequency": 0.10344827586206896,
+        "z": -0.09939990885479756,
+        "binom_p_two_sided": 0.966182148084539,
+        "ci95_low": 0.08832458166250491,
+        "ci95_high": 0.11906749812497645,
+        "recent_count": 6,
+        "recent_frequency": 0.12,
+        "draws_since_seen": 0
+      },
+      {
+        "number": 8,
+        "count": 120,
+        "frequency": 0.08,
+        "expected_frequency": 0.10344827586206896,
+        "z": -2.9819972656439,
+        "binom_p_two_sided": 0.0022588771432738575,
+        "ci95_low": 0.06733853171111774,
+        "ci95_high": 0.0948375226543499,
+        "recent_count": 5,
+        "recent_frequency": 0.1,
+        "draws_since_seen": 9
+      },
+      {
+        "number": 9,
+        "count": 170,
+        "frequency": 0.11333333333333333,
+        "expected_frequency": 0.10344827586206896,
+        "z": 1.2571164943400743,
+        "binom_p_two_sided": 0.2036251512991734,
+        "ci95_low": 0.09828509058049684,
+        "ci95_high": 0.13038509605151624,
+        "recent_count": 5,
+        "recent_frequency": 0.1,
+        "draws_since_seen": 13
+      },
+      {
+        "number": 10,
+        "count": 148,
+        "frequency": 0.09866666666666667,
+        "expected_frequency": 0.10344827586206896,
+        "z": -0.6080935600528745,
+        "binom_p_two_sided": 0.5814868158785842,
+        "ci95_low": 0.084602194066906,
+        "ci95_high": 0.11481059260611062,
+        "recent_count": 3,
+        "recent_frequency": 0.06,
+        "draws_since_seen": 2
+      },
+      {
+        "number": 11,
+        "count": 139,
+        "frequency": 0.09266666666666666,
+        "expected_frequency": 0.10344827586206896,
+        "z": -1.3711340368499898,
+        "binom_p_two_sided": 0.1750613981107305,
+        "ci95_low": 0.07903292817418611,
+        "ci95_high": 0.10841091501690364,
+        "recent_count": 5,
+        "recent_frequency": 0.1,
+        "draws_since_seen": 1
+      },
+      {
+        "number": 12,
+        "count": 143,
+        "frequency": 0.09533333333333334,
+        "expected_frequency": 0.10344827586206896,
+        "z": -1.032004936051272,
+        "binom_p_two_sided": 0.32936919975615675,
+        "ci95_low": 0.08150596513968268,
+        "ci95_high": 0.11125740909558618,
+        "recent_count": 7,
+        "recent_frequency": 0.14,
+        "draws_since_seen": 0
+      },
+      {
+        "number": 13,
+        "count": 142,
+        "frequency": 0.09466666666666666,
+        "expected_frequency": 0.10344827586206896,
+        "z": -1.1167872112509514,
+        "binom_p_two_sided": 0.2890361765660489,
+        "ci95_low": 0.08088737089861757,
+        "ci95_high": 0.11054612067061136,
+        "recent_count": 7,
+        "recent_frequency": 0.14,
+        "draws_since_seen": 0
+      },
+      {
+        "number": 14,
+        "count": 156,
+        "frequency": 0.104,
+        "expected_frequency": 0.10344827586206896,
+        "z": 0.07016464154456142,
+        "binom_p_two_sided": 0.9324312953804021,
+        "ci95_low": 0.08956699039342834,
+        "ci95_high": 0.12048485336303807,
+        "recent_count": 10,
+        "recent_frequency": 0.2,
+        "draws_since_seen": 0
+      },
+      {
+        "number": 15,
+        "count": 152,
+        "frequency": 0.10133333333333333,
+        "expected_frequency": 0.10344827586206896,
+        "z": -0.2689644592541565,
+        "binom_p_two_sided": 0.8321160382703949,
+        "ci95_low": 0.08708297002843195,
+        "ci95_high": 0.11764934559409522,
+        "recent_count": 8,
+        "recent_frequency": 0.16,
+        "draws_since_seen": 0
+      },
+      {
+        "number": 16,
+        "count": 152,
+        "frequency": 0.10133333333333333,
+        "expected_frequency": 0.10344827586206896,
+        "z": -0.2689644592541565,
+        "binom_p_two_sided": 0.8321160382703949,
+        "ci95_low": 0.08708297002843195,
+        "ci95_high": 0.11764934559409522,
+        "recent_count": 7,
+        "recent_frequency": 0.14,
+        "draws_since_seen": 1
+      },
+      {
+        "number": 17,
+        "count": 154,
+        "frequency": 0.10266666666666667,
+        "expected_frequency": 0.10344827586206896,
+        "z": -0.09939990885479756,
+        "binom_p_two_sided": 0.966182148084539,
+        "ci95_low": 0.08832458166250491,
+        "ci95_high": 0.11906749812497645,
+        "recent_count": 3,
+        "recent_frequency": 0.06,
+        "draws_since_seen": 15
+      },
+      {
+        "number": 18,
+        "count": 150,
+        "frequency": 0.1,
+        "expected_frequency": 0.10344827586206896,
+        "z": -0.4385290096535155,
+        "binom_p_two_sided": 0.7027643764105955,
+        "ci95_low": 0.085842169381043,
+        "ci95_high": 0.11623038187274229,
+        "recent_count": 1,
+        "recent_frequency": 0.02,
+        "draws_since_seen": 10
+      },
+      {
+        "number": 19,
+        "count": 157,
+        "frequency": 0.10466666666666667,
+        "expected_frequency": 0.10344827586206896,
+        "z": 0.1549469167442409,
+        "binom_p_two_sided": 0.8653467110413899,
+        "ci95_low": 0.09018848944954234,
+        "ci95_high": 0.12119323622026291,
+        "recent_count": 5,
+        "recent_frequency": 0.1,
+        "draws_since_seen": 9
+      },
+      {
+        "number": 20,
+        "count": 159,
+        "frequency": 0.106,
+        "expected_frequency": 0.10344827586206896,
+        "z": 0.3245114671435999,
+        "binom_p_two_sided": 0.7345045475866641,
+        "ci95_low": 0.0914320687321071,
+        "ci95_high": 0.12260942062653338,
+        "recent_count": 4,
+        "recent_frequency": 0.08,
+        "draws_since_seen": 17
+      },
+      {
+        "number": 21,
+        "count": 155,
+        "frequency": 0.10333333333333333,
+        "expected_frequency": 0.10344827586206896,
+        "z": -0.014617633655118067,
+        "binom_p_two_sided": 1.0,
+        "ci95_low": 0.0889456872416926,
+        "ci95_high": 0.11977627455430451,
+        "recent_count": 5,
+        "recent_frequency": 0.1,
+        "draws_since_seen": 6
+      },
+      {
+        "number": 22,
+        "count": 127,
+        "frequency": 0.08466666666666667,
+        "expected_frequency": 0.10344827586206896,
+        "z": -2.388521339246144,
+        "binom_p_two_sided": 0.015649990360463835,
+        "ci95_low": 0.0716363378166201,
+        "ci95_high": 0.09984890544621206,
+        "recent_count": 2,
+        "recent_frequency": 0.04,
+        "draws_since_seen": 16
+      },
+      {
+        "number": 23,
+        "count": 151,
+        "frequency": 0.10066666666666667,
+        "expected_frequency": 0.10344827586206896,
+        "z": -0.35374673445383603,
+        "binom_p_two_sided": 0.7666283785057451,
+        "ci95_low": 0.08646246744569037,
+        "ci95_high": 0.11693996601844404,
+        "recent_count": 4,
+        "recent_frequency": 0.08,
+        "draws_since_seen": 20
+      },
+      {
+        "number": 24,
+        "count": 174,
+        "frequency": 0.116,
+        "expected_frequency": 0.10344827586206896,
+        "z": 1.5962455951387922,
+        "binom_p_two_sided": 0.11655995601643734,
+        "ci95_low": 0.1007824484799512,
+        "ci95_high": 0.13320726329155924,
+        "recent_count": 6,
+        "recent_frequency": 0.12,
+        "draws_since_seen": 11
+      },
+      {
+        "number": 25,
+        "count": 158,
+        "frequency": 0.10533333333333333,
+        "expected_frequency": 0.10344827586206896,
+        "z": 0.2397291919439204,
+        "binom_p_two_sided": 0.7992199998772964,
+        "ci95_low": 0.09081018276795484,
+        "ci95_high": 0.12190142476895163,
+        "recent_count": 5,
+        "recent_frequency": 0.1,
+        "draws_since_seen": 4
+      },
+      {
+        "number": 26,
+        "count": 223,
+        "frequency": 0.14866666666666667,
+        "expected_frequency": 0.10344827586206896,
+        "z": 5.7505770799230875,
+        "binom_p_two_sided": 5.141856828450614e-08,
+        "ci95_low": 0.13157459272796848,
+        "ci95_high": 0.1675792667598838,
+        "recent_count": 9,
+        "recent_frequency": 0.18,
+        "draws_since_seen": 2
+      },
+      {
+        "number": 27,
+        "count": 157,
+        "frequency": 0.10466666666666667,
+        "expected_frequency": 0.10344827586206896,
+        "z": 0.1549469167442409,
+        "binom_p_two_sided": 0.8653467110413899,
+        "ci95_low": 0.09018848944954234,
+        "ci95_high": 0.12119323622026291,
+        "recent_count": 6,
+        "recent_frequency": 0.12,
+        "draws_since_seen": 6
+      },
+      {
+        "number": 28,
+        "count": 151,
+        "frequency": 0.10066666666666667,
+        "expected_frequency": 0.10344827586206896,
+        "z": -0.35374673445383603,
+        "binom_p_two_sided": 0.7666283785057451,
+        "ci95_low": 0.08646246744569037,
+        "ci95_high": 0.11693996601844404,
+        "recent_count": 4,
+        "recent_frequency": 0.08,
+        "draws_since_seen": 14
+      },
+      {
+        "number": 29,
+        "count": 241,
+        "frequency": 0.16066666666666668,
+        "expected_frequency": 0.10344827586206896,
+        "z": 7.276658033517318,
+        "binom_p_two_sided": 9.255079537436907e-12,
+        "ci95_low": 0.14296589608960705,
+        "ci95_high": 0.180125802039438,
+        "recent_count": 5,
+        "recent_frequency": 0.1,
+        "draws_since_seen": 4
+      },
+      {
+        "number": 30,
+        "count": 145,
+        "frequency": 0.09666666666666666,
+        "expected_frequency": 0.10344827586206896,
+        "z": -0.8624403856519129,
+        "binom_p_two_sided": 0.4204178207440837,
+        "ci95_low": 0.0827438111607889,
+        "ci95_high": 0.11267932822438798,
+        "recent_count": 7,
+        "recent_frequency": 0.14,
+        "draws_since_seen": 6
+      },
+      {
+        "number": 31,
+        "count": 151,
+        "frequency": 0.10066666666666667,
+        "expected_frequency": 0.10344827586206896,
+        "z": -0.35374673445383603,
+        "binom_p_two_sided": 0.7666283785057451,
+        "ci95_low": 0.08646246744569037,
+        "ci95_high": 0.11693996601844404,
+        "recent_count": 7,
+        "recent_frequency": 0.14,
+        "draws_since_seen": 2
+      },
+      {
+        "number": 32,
+        "count": 143,
+        "frequency": 0.09533333333333334,
+        "expected_frequency": 0.10344827586206896,
+        "z": -1.032004936051272,
+        "binom_p_two_sided": 0.32936919975615675,
+        "ci95_low": 0.08150596513968268,
+        "ci95_high": 0.11125740909558618,
+        "recent_count": 1,
+        "recent_frequency": 0.02,
+        "draws_since_seen": 25
+      },
+      {
+        "number": 33,
+        "count": 169,
+        "frequency": 0.11266666666666666,
+        "expected_frequency": 0.10344827586206896,
+        "z": 1.1723342191403947,
+        "binom_p_two_sided": 0.23537717996541346,
+        "ci95_low": 0.09766118543131452,
+        "ci95_high": 0.12967911982630126,
+        "recent_count": 4,
+        "recent_frequency": 0.08,
+        "draws_since_seen": 8
+      },
+      {
+        "number": 34,
+        "count": 136,
+        "frequency": 0.09066666666666667,
+        "expected_frequency": 0.10344827586206896,
+        "z": -1.6254808624490285,
+        "binom_p_two_sided": 0.10717211995022519,
+        "ci95_low": 0.07718054080763995,
+        "ci95_high": 0.10627365340604382,
+        "recent_count": 3,
+        "recent_frequency": 0.06,
+        "draws_since_seen": 10
+      },
+      {
+        "number": 35,
+        "count": 147,
+        "frequency": 0.098,
+        "expected_frequency": 0.10344827586206896,
+        "z": -0.692875835252554,
+        "binom_p_two_sided": 0.5247537014747682,
+        "ci95_low": 0.08398252052322919,
+        "ci95_high": 0.11410038377719633,
+        "recent_count": 4,
+        "recent_frequency": 0.08,
+        "draws_since_seen": 22
+      },
+      {
+        "number": 36,
+        "count": 156,
+        "frequency": 0.104,
+        "expected_frequency": 0.10344827586206896,
+        "z": 0.07016464154456142,
+        "binom_p_two_sided": 0.9324312953804021,
+        "ci95_low": 0.08956699039342834,
+        "ci95_high": 0.12048485336303807,
+        "recent_count": 2,
+        "recent_frequency": 0.04,
+        "draws_since_seen": 17
+      },
+      {
+        "number": 37,
+        "count": 149,
+        "frequency": 0.09933333333333333,
+        "expected_frequency": 0.10344827586206896,
+        "z": -0.523311284853195,
+        "binom_p_two_sided": 0.6409292080594129,
+        "ci95_low": 0.08522207764224082,
+        "ci95_high": 0.11552059134819562,
+        "recent_count": 5,
+        "recent_frequency": 0.1,
+        "draws_since_seen": 6
+      },
+      {
+        "number": 38,
+        "count": 157,
+        "frequency": 0.10466666666666667,
+        "expected_frequency": 0.10344827586206896,
+        "z": 0.1549469167442409,
+        "binom_p_two_sided": 0.8653467110413899,
+        "ci95_low": 0.09018848944954234,
+        "ci95_high": 0.12119323622026291,
+        "recent_count": 6,
+        "recent_frequency": 0.12,
+        "draws_since_seen": 8
+      },
+      {
+        "number": 39,
+        "count": 141,
+        "frequency": 0.094,
+        "expected_frequency": 0.10344827586206896,
+        "z": -1.201569486450631,
+        "binom_p_two_sided": 0.25216944157594345,
+        "ci95_low": 0.08026899858212642,
+        "ci95_high": 0.10983461025862139,
+        "recent_count": 8,
+        "recent_frequency": 0.16,
+        "draws_since_seen": 7
+      },
+      {
+        "number": 40,
+        "count": 150,
+        "frequency": 0.1,
+        "expected_frequency": 0.10344827586206896,
+        "z": -0.4385290096535155,
+        "binom_p_two_sided": 0.7027643764105955,
+        "ci95_low": 0.085842169381043,
+        "ci95_high": 0.11623038187274229,
+        "recent_count": 1,
+        "recent_frequency": 0.02,
+        "draws_since_seen": 17
+      },
+      {
+        "number": 41,
+        "count": 174,
+        "frequency": 0.116,
+        "expected_frequency": 0.10344827586206896,
+        "z": 1.5962455951387922,
+        "binom_p_two_sided": 0.11655995601643734,
+        "ci95_low": 0.1007824484799512,
+        "ci95_high": 0.13320726329155924,
+        "recent_count": 7,
+        "recent_frequency": 0.14,
+        "draws_since_seen": 0
+      },
+      {
+        "number": 42,
+        "count": 132,
+        "frequency": 0.088,
+        "expected_frequency": 0.10344827586206896,
+        "z": -1.9646099632477463,
+        "binom_p_two_sided": 0.05103815289589071,
+        "ci95_low": 0.07471399407419702,
+        "ci95_high": 0.1034206671670583,
+        "recent_count": 2,
+        "recent_frequency": 0.04,
+        "draws_since_seen": 9
+      },
+      {
+        "number": 43,
+        "count": 200,
+        "frequency": 0.13333333333333333,
+        "expected_frequency": 0.10344827586206896,
+        "z": 3.800584750330459,
+        "binom_p_two_sided": 0.00025958866235201096,
+        "ci95_low": 0.11707820556963579,
+        "ci95_high": 0.1514884078061259,
+        "recent_count": 9,
+        "recent_frequency": 0.18,
+        "draws_since_seen": 1
+      },
+      {
+        "number": 44,
+        "count": 132,
+        "frequency": 0.088,
+        "expected_frequency": 0.10344827586206896,
+        "z": -1.9646099632477463,
+        "binom_p_two_sided": 0.05103815289589071,
+        "ci95_low": 0.07471399407419702,
+        "ci95_high": 0.1034206671670583,
+        "recent_count": 5,
+        "recent_frequency": 0.1,
+        "draws_since_seen": 1
+      },
+      {
+        "number": 45,
+        "count": 147,
+        "frequency": 0.098,
+        "expected_frequency": 0.10344827586206896,
+        "z": -0.692875835252554,
+        "binom_p_two_sided": 0.5247537014747682,
+        "ci95_low": 0.08398252052322919,
+        "ci95_high": 0.11410038377719633,
+        "recent_count": 8,
+        "recent_frequency": 0.16,
+        "draws_since_seen": 7
+      },
+      {
+        "number": 46,
+        "count": 149,
+        "frequency": 0.09933333333333333,
+        "expected_frequency": 0.10344827586206896,
+        "z": -0.523311284853195,
+        "binom_p_two_sided": 0.6409292080594129,
+        "ci95_low": 0.08522207764224082,
+        "ci95_high": 0.11552059134819562,
+        "recent_count": 3,
+        "recent_frequency": 0.06,
+        "draws_since_seen": 21
+      },
+      {
+        "number": 47,
+        "count": 157,
+        "frequency": 0.10466666666666667,
+        "expected_frequency": 0.10344827586206896,
+        "z": 0.1549469167442409,
+        "binom_p_two_sided": 0.8653467110413899,
+        "ci95_low": 0.09018848944954234,
+        "ci95_high": 0.12119323622026291,
+        "recent_count": 6,
+        "recent_frequency": 0.12,
+        "draws_since_seen": 7
+      },
+      {
+        "number": 48,
+        "count": 153,
+        "frequency": 0.102,
+        "expected_frequency": 0.10344827586206896,
+        "z": -0.18418218405447703,
+        "binom_p_two_sided": 0.8987885358934966,
+        "ci95_low": 0.0877036753507104,
+        "ci95_high": 0.11835852237926911,
+        "recent_count": 3,
+        "recent_frequency": 0.06,
+        "draws_since_seen": 12
+      },
+      {
+        "number": 49,
+        "count": 155,
+        "frequency": 0.10333333333333333,
+        "expected_frequency": 0.10344827586206896,
+        "z": -0.014617633655118067,
+        "binom_p_two_sided": 1.0,
+        "ci95_low": 0.0889456872416926,
+        "ci95_high": 0.11977627455430451,
+        "recent_count": 7,
+        "recent_frequency": 0.14,
+        "draws_since_seen": 11
+      },
+      {
+        "number": 50,
+        "count": 135,
+        "frequency": 0.09,
+        "expected_frequency": 0.10344827586206896,
+        "z": -1.7102631376487079,
+        "binom_p_two_sided": 0.08987691732970393,
+        "ci95_low": 0.07656354554107063,
+        "ci95_high": 0.10556076554009358,
+        "recent_count": 4,
+        "recent_frequency": 0.08,
+        "draws_since_seen": 14
+      },
+      {
+        "number": 51,
+        "count": 154,
+        "frequency": 0.10266666666666667,
+        "expected_frequency": 0.10344827586206896,
+        "z": -0.09939990885479756,
+        "binom_p_two_sided": 0.966182148084539,
+        "ci95_low": 0.08832458166250491,
+        "ci95_high": 0.11906749812497645,
+        "recent_count": 8,
+        "recent_frequency": 0.16,
+        "draws_since_seen": 3
+      },
+      {
+        "number": 52,
+        "count": 178,
+        "frequency": 0.11866666666666667,
+        "expected_frequency": 0.10344827586206896,
+        "z": 1.9353746959375102,
+        "binom_p_two_sided": 0.056315557245111336,
+        "ci95_low": 0.10328252423150147,
+        "ci95_high": 0.13602671213549544,
+        "recent_count": 7,
+        "recent_frequency": 0.14,
+        "draws_since_seen": 19
+      },
+      {
+        "number": 53,
+        "count": 132,
+        "frequency": 0.088,
+        "expected_frequency": 0.10344827586206896,
+        "z": -1.9646099632477463,
+        "binom_p_two_sided": 0.05103815289589071,
+        "ci95_low": 0.07471399407419702,
+        "ci95_high": 0.1034206671670583,
+        "recent_count": 3,
+        "recent_frequency": 0.06,
+        "draws_since_seen": 23
+      },
+      {
+        "number": 54,
+        "count": 143,
+        "frequency": 0.09533333333333334,
+        "expected_frequency": 0.10344827586206896,
+        "z": -1.032004936051272,
+        "binom_p_two_sided": 0.32936919975615675,
+        "ci95_low": 0.08150596513968268,
+        "ci95_high": 0.11125740909558618,
+        "recent_count": 7,
+        "recent_frequency": 0.14,
+        "draws_since_seen": 1
+      },
+      {
+        "number": 55,
+        "count": 198,
+        "frequency": 0.132,
+        "expected_frequency": 0.10344827586206896,
+        "z": 3.6310201999311,
+        "binom_p_two_sided": 0.00042738723465617957,
+        "ci95_low": 0.11582105628469055,
+        "ci95_high": 0.1500857960528269,
+        "recent_count": 5,
+        "recent_frequency": 0.1,
+        "draws_since_seen": 6
+      },
+      {
+        "number": 56,
+        "count": 161,
+        "frequency": 0.10733333333333334,
+        "expected_frequency": 0.10344827586206896,
+        "z": 0.4940760175429589,
+        "binom_p_two_sided": 0.6109644616448128,
+        "ci95_low": 0.09267641225569859,
+        "ci95_high": 0.12402484061368259,
+        "recent_count": 4,
+        "recent_frequency": 0.08,
+        "draws_since_seen": 1
+      },
+      {
+        "number": 57,
+        "count": 141,
+        "frequency": 0.094,
+        "expected_frequency": 0.10344827586206896,
+        "z": -1.201569486450631,
+        "binom_p_two_sided": 0.25216944157594345,
+        "ci95_low": 0.08026899858212642,
+        "ci95_high": 0.10983461025862139,
+        "recent_count": 5,
+        "recent_frequency": 0.1,
+        "draws_since_seen": 4
+      },
+      {
+        "number": 58,
+        "count": 148,
+        "frequency": 0.09866666666666667,
+        "expected_frequency": 0.10344827586206896,
+        "z": -0.6080935600528745,
+        "binom_p_two_sided": 0.5814868158785842,
+        "ci95_low": 0.084602194066906,
+        "ci95_high": 0.11481059260611062,
+        "recent_count": 4,
+        "recent_frequency": 0.08,
+        "draws_since_seen": 2
+      }
+    ],
+    "tests": [
+      {
+        "name": "frequency_uniformity",
+        "category": "distribution",
+        "statistic": 193.770282051282,
+        "p_value": 0.01,
+        "method": "Monte Carlo (99 fair simulations)",
+        "description": "Chi-square of per-number counts (without-replacement corrected)",
+        "alternative": "greater",
+        "asymptotic_p": 8.499178067498929e-17,
+        "detail": {
+          "null_mean": 57.99352136752137,
+          "null_sd": 11.329056974578437,
+          "null_q95": 77.23236923076921
+        },
+        "p_adjusted": 0.043750000000000004
+      },
+      {
+        "name": "entropy_deficit",
+        "category": "information",
+        "statistic": 0.00911851928343399,
+        "p_value": 0.01,
+        "method": "Monte Carlo (99 fair simulations)",
+        "description": "log N minus Shannon entropy of number frequencies",
+        "alternative": "greater",
+        "asymptotic_p": null,
+        "detail": {
+          "null_mean": 0.0029406298378397942,
+          "null_sd": 0.0005701184896936981,
+          "null_q95": 0.003941604696785816
+        },
+        "p_adjusted": 0.043750000000000004
+      },
+      {
+        "name": "sum_mean",
+        "category": "distribution",
+        "statistic": 0.44498509416459464,
+        "p_value": 0.67,
+        "method": "Monte Carlo (99 fair simulations)",
+        "description": "|z| of the mean draw sum vs exact mean",
+        "alternative": "greater",
+        "asymptotic_p": null,
+        "detail": {
+          "null_mean": 0.8181732667387467,
+          "null_sd": 0.5995888102605306,
+          "null_q95": 1.87203581022108
+        },
+        "p_adjusted": 0.8086206896551725
+      },
+      {
+        "name": "sum_variance",
+        "category": "distribution",
+        "statistic": 0.022029113203881207,
+        "p_value": 0.63,
+        "method": "Monte Carlo (99 fair simulations)",
+        "description": "|log ratio| of draw-sum variance to exact variance",
+        "alternative": "greater",
+        "asymptotic_p": null,
+        "detail": {
+          "null_mean": 0.030864975667391378,
+          "null_sd": 0.019133914350369235,
+          "null_q95": 0.06429487660667596
+        },
+        "p_adjusted": 0.7875
+      },
+      {
+        "name": "sum_distribution_ks",
+        "category": "distribution",
+        "statistic": 0.02096341502402521,
+        "p_value": 0.49,
+        "method": "Monte Carlo (99 fair simulations)",
+        "description": "KS distance of draw sums to the exact sum distribution",
+        "alternative": "greater",
+        "asymptotic_p": null,
+        "detail": {
+          "null_mean": 0.021190728897919616,
+          "null_sd": 0.006116497019882232,
+          "null_q95": 0.032024801431033645
+        },
+        "p_adjusted": 0.6481481481481481
+      },
+      {
+        "name": "repeat_lag1",
+        "category": "temporal",
+        "statistic": 1.471256775540227,
+        "p_value": 0.21,
+        "method": "Monte Carlo (99 fair simulations)",
+        "description": "|z| of numbers repeated from the previous draw (hypergeometric expectation)",
+        "alternative": "greater",
+        "asymptotic_p": null,
+        "detail": {
+          "null_mean": 0.9120117758214776,
+          "null_sd": 0.6125982533013727,
+          "null_q95": 2.0123842675804675
+        },
+        "p_adjusted": 0.43235294117647055
+      },
+      {
+        "name": "repeat_any_lag_1_10",
+        "category": "temporal",
+        "statistic": 2.260556790460925,
+        "p_value": 0.17,
+        "method": "Monte Carlo (99 fair simulations)",
+        "description": "max |z| of overlap at lags 1..10 (delayed dependencies)",
+        "alternative": "greater",
+        "asymptotic_p": null,
+        "detail": {
+          "null_mean": 1.8108109121738722,
+          "null_sd": 0.46037499695269696,
+          "null_q95": 2.663765218019734
+        },
+        "p_adjusted": 0.39666666666666667
+      },
+      {
+        "name": "pair_cooccurrence",
+        "category": "structure",
+        "statistic": 2184.2122666666664,
+        "p_value": 0.01,
+        "method": "Monte Carlo (99 fair simulations)",
+        "description": "Chi-square over all number pairs co-occurring in a draw",
+        "alternative": "greater",
+        "asymptotic_p": null,
+        "detail": {
+          "null_mean": 1636.547208080808,
+          "null_sd": 68.27449026330478,
+          "null_q95": 1761.0736533333334
+        },
+        "p_adjusted": 0.043750000000000004
+      },
+      {
+        "name": "transition_matrix",
+        "category": "temporal",
+        "statistic": 4783.319101623305,
+        "p_value": 0.01,
+        "method": "Monte Carlo (99 fair simulations)",
+        "description": "Chi-square of the N x N lag-1 transition table (Markov dependence)",
+        "alternative": "greater",
+        "asymptotic_p": null,
+        "detail": {
+          "null_mean": 3349.989212411717,
+          "null_sd": 136.46491762779527,
+          "null_q95": 3579.126291601809
+        },
+        "p_adjusted": 0.043750000000000004
+      },
+      {
+        "name": "gap_distribution",
+        "category": "temporal",
+        "statistic": 56.67899123624795,
+        "p_value": 0.08,
+        "method": "Monte Carlo (99 fair simulations)",
+        "description": "Chi-square of reappearance gaps vs geometric law",
+        "alternative": "greater",
+        "asymptotic_p": null,
+        "detail": {
+          "null_mean": 41.14915417572418,
+          "null_sd": 8.894959540828857,
+          "null_q95": 57.99054644129003
+        },
+        "p_adjusted": 0.23333333333333336
+      },
+      {
+        "name": "runs",
+        "category": "temporal",
+        "statistic": 1.0713242694300913,
+        "p_value": 0.39,
+        "method": "Monte Carlo (99 fair simulations)",
+        "description": "Combined Wald\u2013Wolfowitz runs |z| across numbers",
+        "alternative": "greater",
+        "asymptotic_p": null,
+        "detail": {
+          "null_mean": 0.9093458916013543,
+          "null_sd": 0.6204117688859385,
+          "null_q95": 1.9959173568827526
+        },
+        "p_adjusted": 0.6204545454545455
+      },
+      {
+        "name": "spectral_peak",
+        "category": "periodicity",
+        "statistic": 0.012830822098939492,
+        "p_value": 0.92,
+        "method": "Monte Carlo (99 fair simulations)",
+        "description": "Max Fisher g (periodogram peak share) across numbers",
+        "alternative": "greater",
+        "asymptotic_p": null,
+        "detail": {
+          "null_mean": 0.014826475807547116,
+          "null_sd": 0.0016290097140399858,
+          "null_q95": 0.01790748220900058
+        },
+        "p_adjusted": 0.9470588235294118
+      },
+      {
+        "name": "odd_even_split",
+        "category": "number_theory",
+        "statistic": 17.001376177845124,
+        "p_value": 0.03,
+        "method": "Monte Carlo (99 fair simulations)",
+        "description": "Odd-count per draw vs hypergeometric",
+        "alternative": "greater",
+        "asymptotic_p": null,
+        "detail": {
+          "null_mean": 6.064322634992366,
+          "null_sd": 3.7167865751098677,
+          "null_q95": 12.516317486421622
+        },
+        "p_adjusted": 0.10500000000000001
+      },
+      {
+        "name": "low_high_split",
+        "category": "distribution",
+        "statistic": 5.5158269799166355,
+        "p_value": 0.43,
+        "method": "Monte Carlo (99 fair simulations)",
+        "description": "Low-half count per draw vs hypergeometric",
+        "alternative": "greater",
+        "asymptotic_p": null,
+        "detail": {
+          "null_mean": 5.497560572732222,
+          "null_sd": 2.9915557279593763,
+          "null_q95": 11.832725133257556
+        },
+        "p_adjusted": 0.6481481481481481
+      },
+      {
+        "name": "prime_count",
+        "category": "number_theory",
+        "statistic": 16.761294119545028,
+        "p_value": 0.03,
+        "method": "Monte Carlo (99 fair simulations)",
+        "description": "Prime count per draw vs hypergeometric",
+        "alternative": "greater",
+        "asymptotic_p": null,
+        "detail": {
+          "null_mean": 6.373531930042783,
+          "null_sd": 3.609955685065541,
+          "null_q95": 13.092755944064937
+        },
+        "p_adjusted": 0.10500000000000001
+      },
+      {
+        "name": "residue_mod_3",
+        "category": "number_theory",
+        "statistic": 0.4286019230769209,
+        "p_value": 0.84,
+        "method": "Monte Carlo (99 fair simulations)",
+        "description": "Chi-square of residues mod 3 (corrected)",
+        "alternative": "greater",
+        "asymptotic_p": 0.8071054407709232,
+        "detail": {
+          "null_mean": 2.2140254921004927,
+          "null_sd": 2.158152310460925,
+          "null_q95": 6.589274551282044
+        },
+        "p_adjusted": 0.8909090909090909
+      },
+      {
+        "name": "residue_mod_4",
+        "category": "number_theory",
+        "statistic": 11.951853724053718,
+        "p_value": 0.01,
+        "method": "Monte Carlo (99 fair simulations)",
+        "description": "Chi-square of residues mod 4 (corrected)",
+        "alternative": "greater",
+        "asymptotic_p": 0.007549922284668074,
+        "detail": {
+          "null_mean": 3.093427994844663,
+          "null_sd": 2.1806578803220167,
+          "null_q95": 7.119149786324804
+        },
+        "p_adjusted": 0.043750000000000004
+      },
+      {
+        "name": "residue_mod_5",
+        "category": "number_theory",
+        "statistic": 6.363815268065269,
+        "p_value": 0.21,
+        "method": "Monte Carlo (99 fair simulations)",
+        "description": "Chi-square of residues mod 5 (corrected)",
+        "alternative": "greater",
+        "asymptotic_p": 0.17357593323180212,
+        "detail": {
+          "null_mean": 4.07306865076562,
+          "null_sd": 2.5105412563852587,
+          "null_q95": 8.797987276612277
+        },
+        "p_adjusted": 0.43235294117647055
+      },
+      {
+        "name": "residue_mod_7",
+        "category": "number_theory",
+        "statistic": 18.98652813390313,
+        "p_value": 0.01,
+        "method": "Monte Carlo (99 fair simulations)",
+        "description": "Chi-square of residues mod 7 (corrected)",
+        "alternative": "greater",
+        "asymptotic_p": 0.004186445522292059,
+        "detail": {
+          "null_mean": 5.774529576390689,
+          "null_sd": 3.6456960915363337,
+          "null_q95": 13.995798539886021
+        },
+        "p_adjusted": 0.043750000000000004
+      },
+      {
+        "name": "residue_mod_10",
+        "category": "number_theory",
+        "statistic": 35.30009188034189,
+        "p_value": 0.01,
+        "method": "Monte Carlo (99 fair simulations)",
+        "description": "Chi-square of residues mod 10 (corrected)",
+        "alternative": "greater",
+        "asymptotic_p": 5.274048323721832e-05,
+        "detail": {
+          "null_mean": 9.426236924803591,
+          "null_sd": 4.3755500316208105,
+          "null_q95": 15.958720341880335
+        },
+        "p_adjusted": 0.043750000000000004
+      },
+      {
+        "name": "consecutive_numbers",
+        "category": "structure",
+        "statistic": 0.011908045977011561,
+        "p_value": 0.47,
+        "method": "Monte Carlo (99 fair simulations)",
+        "description": "|deviation| of adjacent-number pairs per draw from exact expectation",
+        "alternative": "greater",
+        "asymptotic_p": null,
+        "detail": {
+          "null_mean": 0.013354464182050385,
+          "null_sd": 0.010161441035041987,
+          "null_q95": 0.033425287356321776
+        },
+        "p_adjusted": 0.6481481481481481
+      },
+      {
+        "name": "compressibility",
+        "category": "information",
+        "statistic": 0.55075,
+        "p_value": 0.84,
+        "method": "Monte Carlo (99 fair simulations)",
+        "description": "zlib compression ratio of the draw matrix (lower = more structure)",
+        "alternative": "less",
+        "asymptotic_p": null,
+        "detail": {
+          "null_mean": 0.5495833333333334,
+          "null_sd": 0.0012134094585213974,
+          "null_q95": 0.5476583333333334
+        },
+        "p_adjusted": 0.8909090909090909
+      },
+      {
+        "name": "regime_heterogeneity",
+        "category": "drift",
+        "statistic": 174.63874358974365,
+        "p_value": 0.35,
+        "method": "Monte Carlo (99 fair simulations)",
+        "description": "Between-block frequency heterogeneity across 4 eras",
+        "alternative": "greater",
+        "asymptotic_p": null,
+        "detail": {
+          "null_mean": 168.9148225848226,
+          "null_sd": 18.33548668596082,
+          "null_q95": 198.58746410256404
+        },
+        "p_adjusted": 0.6125
+      },
+      {
+        "name": "sum_cusum",
+        "category": "drift",
+        "statistic": 1.2545283469559183,
+        "p_value": 0.39,
+        "method": "Monte Carlo (99 fair simulations)",
+        "description": "Max standardised CUSUM of draw sums",
+        "alternative": "greater",
+        "asymptotic_p": null,
+        "detail": {
+          "null_mean": 1.22363742511784,
+          "null_sd": 0.5055630281965534,
+          "null_q95": 2.135664757119495
+        },
+        "p_adjusted": 0.6204545454545455
+      },
+      {
+        "name": "positional_uniformity",
+        "category": "positional",
+        "statistic": 486.8666666666667,
+        "p_value": 0.01,
+        "method": "Monte Carlo (99 fair simulations)",
+        "description": "Chi-square of numbers by draw position (draw-order data only)",
+        "alternative": "greater",
+        "asymptotic_p": null,
+        "detail": {
+          "null_mean": 340.36061952861957,
+          "null_sd": 27.70468356442977,
+          "null_q95": 385.7146666666667
+        },
+        "p_adjusted": 0.043750000000000004
+      },
+      {
+        "name": "autocorrelation_lag1[draw_sum]",
+        "category": "nonlinear",
+        "statistic": 0.025006182622438214,
+        "p_value": 0.3,
+        "method": "shuffle surrogates (n=19)",
+        "description": "|lag-1 autocorrelation|",
+        "alternative": "greater",
+        "asymptotic_p": null,
+        "detail": {
+          "surrogate_mean": 0.018708576331748532,
+          "surrogate_sd": 0.015194560411759227
+        },
+        "p_adjusted": 0.5526315789473685
+      },
+      {
+        "name": "permutation_entropy[draw_sum]",
+        "category": "nonlinear",
+        "statistic": 0.9972853569557997,
+        "p_value": 0.5,
+        "method": "shuffle surrogates (n=19)",
+        "description": "Bandt\u2013Pompe permutation entropy, order 4 (lower = ordinal structure)",
+        "alternative": "less",
+        "asymptotic_p": null,
+        "detail": {
+          "surrogate_mean": 0.9974833078126076,
+          "surrogate_sd": 0.0007392467493195835
+        },
+        "p_adjusted": 0.6481481481481481
+      },
+      {
+        "name": "dfa_exponent[draw_sum]",
+        "category": "nonlinear",
+        "statistic": 0.07899467397708088,
+        "p_value": 0.05,
+        "method": "shuffle surrogates (n=19)",
+        "description": "|DFA exponent - 0.5| (long-range correlation)",
+        "alternative": "greater",
+        "asymptotic_p": null,
+        "detail": {
+          "surrogate_mean": 0.02637612773533222,
+          "surrogate_sd": 0.017206322264627136
+        },
+        "p_adjusted": 0.1590909090909091
+      },
+      {
+        "name": "higuchi_fractal_dim[draw_sum]",
+        "category": "nonlinear",
+        "statistic": 0.009811120585811128,
+        "p_value": 0.3,
+        "method": "shuffle surrogates (n=19)",
+        "description": "|Higuchi fractal dimension - 2|",
+        "alternative": "greater",
+        "asymptotic_p": null,
+        "detail": {
+          "surrogate_mean": 0.005909158102897769,
+          "surrogate_sd": 0.004751865803436053
+        },
+        "p_adjusted": 0.5526315789473685
+      },
+      {
+        "name": "symbolic_dynamics[draw_sum]",
+        "category": "nonlinear",
+        "statistic": 5.280665690207275,
+        "p_value": 0.75,
+        "method": "shuffle surrogates (n=19)",
+        "description": "Quartile-symbol transition chi-square",
+        "alternative": "greater",
+        "asymptotic_p": null,
+        "detail": {
+          "surrogate_mean": 7.702651388644173,
+          "surrogate_sd": 3.5713686262897832
+        },
+        "p_adjusted": 0.8467741935483871
+      },
+      {
+        "name": "autocorrelation_lag1[first_drawn]",
+        "category": "nonlinear",
+        "statistic": 0.04023881227050361,
+        "p_value": 0.1,
+        "method": "shuffle surrogates (n=19)",
+        "description": "|lag-1 autocorrelation|",
+        "alternative": "greater",
+        "asymptotic_p": null,
+        "detail": {
+          "surrogate_mean": 0.01450077697592524,
+          "surrogate_sd": 0.01575308629526337
+        },
+        "p_adjusted": 0.25
+      },
+      {
+        "name": "permutation_entropy[first_drawn]",
+        "category": "nonlinear",
+        "statistic": 0.9985928210592059,
+        "p_value": 0.95,
+        "method": "shuffle surrogates (n=19)",
+        "description": "Bandt\u2013Pompe permutation entropy, order 4 (lower = ordinal structure)",
+        "alternative": "less",
+        "asymptotic_p": null,
+        "detail": {
+          "surrogate_mean": 0.9978430246207622,
+          "surrogate_sd": 0.0005694467355669683
+        },
+        "p_adjusted": 0.95
+      },
+      {
+        "name": "dfa_exponent[first_drawn]",
+        "category": "nonlinear",
+        "statistic": 0.01886499902389638,
+        "p_value": 0.5,
+        "method": "shuffle surrogates (n=19)",
+        "description": "|DFA exponent - 0.5| (long-range correlation)",
+        "alternative": "greater",
+        "asymptotic_p": null,
+        "detail": {
+          "surrogate_mean": 0.02458907293830362,
+          "surrogate_sd": 0.01624503742261094
+        },
+        "p_adjusted": 0.6481481481481481
+      },
+      {
+        "name": "higuchi_fractal_dim[first_drawn]",
+        "category": "nonlinear",
+        "statistic": 0.014259325799047762,
+        "p_value": 0.1,
+        "method": "shuffle surrogates (n=19)",
+        "description": "|Higuchi fractal dimension - 2|",
+        "alternative": "greater",
+        "asymptotic_p": null,
+        "detail": {
+          "surrogate_mean": 0.0054095710495088815,
+          "surrogate_sd": 0.004062244020472355
+        },
+        "p_adjusted": 0.25
+      },
+      {
+        "name": "symbolic_dynamics[first_drawn]",
+        "category": "nonlinear",
+        "statistic": 7.037765676707412,
+        "p_value": 0.7,
+        "method": "shuffle surrogates (n=19)",
+        "description": "Quartile-symbol transition chi-square",
+        "alternative": "greater",
+        "asymptotic_p": null,
+        "detail": {
+          "surrogate_mean": 8.563487503681891,
+          "surrogate_sd": 3.669099720751023
+        },
+        "p_adjusted": 0.8166666666666667
+      }
+    ],
+    "summary": {
+      "n_tests": 35,
+      "alpha": 0.05,
+      "significant_raw": [
+        "frequency_uniformity",
+        "entropy_deficit",
+        "pair_cooccurrence",
+        "transition_matrix",
+        "odd_even_split",
+        "prime_count",
+        "residue_mod_4",
+        "residue_mod_7",
+        "residue_mod_10",
+        "positional_uniformity"
+      ],
+      "significant_fdr": [
+        "frequency_uniformity",
+        "entropy_deficit",
+        "pair_cooccurrence",
+        "transition_matrix",
+        "residue_mod_4",
+        "residue_mod_7",
+        "residue_mod_10",
+        "positional_uniformity"
+      ],
+      "expected_false_positives_raw": 1.75
+    },
+    "seconds": 0.9630582332611084
+  },
+  "split": {
+    "T": 1500,
+    "warmup": 150,
+    "tune_end": 690,
+    "tuning_draws": 540,
+    "holdout_draws": 810
+  },
+  "tuning": {
+    "uniform": {
+      "chosen_params": {},
+      "n_trials": 0,
+      "trials": []
+    },
+    "frequency": {
+      "chosen_params": {
+        "alpha": 50
+      },
+      "n_trials": 0,
+      "trials": []
+    },
+    "ewma": {
+      "chosen_params": {
+        "half_life": 100,
+        "alpha": 10
+      },
+      "n_trials": 0,
+      "trials": []
+    },
+    "markov": {
+      "chosen_params": {
+        "lag": 1,
+        "alpha": 200
+      },
+      "n_trials": 0,
+      "trials": []
+    },
+    "gap_hazard": {
+      "chosen_params": {
+        "max_gap": 40,
+        "beta": 300
+      },
+      "n_trials": 0,
+      "trials": []
+    },
+    "analog_knn": {
+      "chosen_params": {
+        "embed": 2,
+        "neighbors": 50,
+        "alpha": 50,
+        "lag_decay": 0.7
+      },
+      "n_trials": 0,
+      "trials": []
+    }
+  },
+  "models": {
+    "uniform": {
+      "description": {
+        "name": "uniform",
+        "family": "uniform",
+        "params": {
+          "shrink": 0.0
+        },
+        "assumptions": "Fair draw: every number has inclusion probability k/N; every combination 1/C(N,k)."
+      },
+      "tuning_metrics": {
+        "n_draws": 540,
+        "log_loss": 0.33259421431189257,
+        "log_loss_uniform": 0.33259421431189257,
+        "loglik_gain_per_draw": -5.421177909873357e-15,
+        "brier": 0.09274673008323425,
+        "brier_uniform": 0.09274673008323425,
+        "topk_hits_mean": 0.587037037037037,
+        "topk_hits_expected": 0.6206896551724138,
+        "topk_hits_z": -1.097555687973145,
+        "mean_rank_percentile": 0.5035412605588043,
+        "calibration_ece": 2.7755575615628914e-17
+      },
+      "holdout_metrics": {
+        "n_draws": 810,
+        "log_loss": 0.33259421431189257,
+        "log_loss_uniform": 0.33259421431189257,
+        "loglik_gain_per_draw": -5.311526253120255e-15,
+        "brier": 0.09274673008323427,
+        "brier_uniform": 0.09274673008323427,
+        "topk_hits_mean": 0.6481481481481481,
+        "topk_hits_expected": 0.6206896551724138,
+        "topk_hits_z": 1.0968065483151128,
+        "mean_rank_percentile": 0.4998267273121074,
+        "calibration_ece": 1.3877787807814457e-17
+      },
+      "dm_vs_uniform": {
+        "stat": -78.78508285799616,
+        "p_value": 1.0,
+        "mean": -5.311526253120255e-15,
+        "se": 6.741791796670263e-17,
+        "n": 810
+      },
+      "gain_ci95": [
+        -5.443108241223977e-15,
+        -5.175558198746409e-15
+      ],
+      "seconds": 0.015429496765136719,
+      "cached": false
+    },
+    "frequency": {
+      "description": {
+        "name": "frequency",
+        "family": "frequency",
+        "params": {
+          "alpha": 50,
+          "shrink": 0.0
+        },
+        "assumptions": "Stationary per-number bias; posterior mean with prior strength alpha toward k/N."
+      },
+      "tuning_metrics": {
+        "n_draws": 540,
+        "log_loss": 0.3327454256244465,
+        "log_loss_uniform": 0.33259421431189257,
+        "loglik_gain_per_draw": -0.008770256128131591,
+        "brier": 0.09276031244284563,
+        "brier_uniform": 0.09274673008323425,
+        "topk_hits_mean": 0.7555555555555555,
+        "topk_hits_expected": 0.6206896551724138,
+        "topk_hits_z": 4.398553345349687,
+        "mean_rank_percentile": 0.47838964695689834,
+        "calibration_ece": 0.008321759518342532
+      },
+      "holdout_metrics": {
+        "n_draws": 810,
+        "log_loss": 0.33238612629784464,
+        "log_loss_uniform": 0.33259421431189257,
+        "loglik_gain_per_draw": 0.012069104814775657,
+        "brier": 0.09269087118462936,
+        "brier_uniform": 0.09274673008323427,
+        "topk_hits_mean": 0.8246913580246914,
+        "topk_hits_expected": 0.6206896551724138,
+        "topk_hits_z": 8.148677487637242,
+        "mean_rank_percentile": 0.4868529348061512,
+        "calibration_ece": 0.008669025496402756
+      },
+      "dm_vs_uniform": {
+        "stat": 1.027500361529441,
+        "p_value": 0.15209245764503476,
+        "mean": 0.012069104814775657,
+        "se": 0.01174608327807371,
+        "n": 810
+      },
+      "gain_ci95": [
+        -0.010581048230278592,
+        0.03543551654262959
+      ],
+      "seconds": 0.07060813903808594,
+      "cached": false,
+      "dm_p_holm": 0.608369830580139
+    },
+    "ewma": {
+      "description": {
+        "name": "ewma",
+        "family": "ewma",
+        "params": {
+          "half_life": 100,
+          "alpha": 10,
+          "shrink": 0.0
+        },
+        "assumptions": "Slowly drifting per-number bias with exponential memory (half-life in draws)."
+      },
+      "tuning_metrics": {
+        "n_draws": 540,
+        "log_loss": 0.33361214031893327,
+        "log_loss_uniform": 0.33259421431189257,
+        "loglik_gain_per_draw": -0.05903970840836419,
+        "brier": 0.09292244131529095,
+        "brier_uniform": 0.09274673008323425,
+        "topk_hits_mean": 0.7314814814814815,
+        "topk_hits_expected": 0.6206896551724138,
+        "topk_hits_z": 3.613394912017854,
+        "mean_rank_percentile": 0.48213125406107865,
+        "calibration_ece": 0.012285669144816207
+      },
+      "holdout_metrics": {
+        "n_draws": 810,
+        "log_loss": 0.3333596600136412,
+        "log_loss_uniform": 0.33259421431189257,
+        "loglik_gain_per_draw": -0.04439585070142813,
+        "brier": 0.09287095224378122,
+        "brier_uniform": 0.09274673008323427,
+        "topk_hits_mean": 0.782716049382716,
+        "topk_hits_expected": 0.6206896551724138,
+        "topk_hits_z": 6.472008872693519,
+        "mean_rank_percentile": 0.4858024691358025,
+        "calibration_ece": 0.013304633857271573
+      },
+      "dm_vs_uniform": {
+        "stat": -2.5829155349593864,
+        "p_value": 0.9951015347595453,
+        "mean": -0.04439585070142813,
+        "se": 0.017188270425624354,
+        "n": 810
+      },
+      "gain_ci95": [
+        -0.07608321125260252,
+        -0.009704925914505697
+      ],
+      "seconds": 0.09038233757019043,
+      "cached": false,
+      "dm_p_holm": 1.0
+    },
+    "markov": {
+      "description": {
+        "name": "markov",
+        "family": "markov",
+        "params": {
+          "lag": 1,
+          "alpha": 200,
+          "shrink": 0.0
+        },
+        "assumptions": "Number-to-number transition dependence at a fixed lag."
+      },
+      "tuning_metrics": {
+        "n_draws": 540,
+        "log_loss": 0.3325100920338705,
+        "log_loss_uniform": 0.33259421431189257,
+        "loglik_gain_per_draw": 0.004879092125277751,
+        "brier": 0.09273023313192559,
+        "brier_uniform": 0.09274673008323425,
+        "topk_hits_mean": 0.6814814814814815,
+        "topk_hits_expected": 0.6206896551724138,
+        "topk_hits_z": 1.9826812427902005,
+        "mean_rank_percentile": 0.49178037686809617,
+        "calibration_ece": 0.0031963246017126744
+      },
+      "holdout_metrics": {
+        "n_draws": 810,
+        "log_loss": 0.33230482393008864,
+        "log_loss_uniform": 0.33259421431189257,
+        "loglik_gain_per_draw": 0.016784642144623392,
+        "brier": 0.09268836317427753,
+        "brier_uniform": 0.09274673008323427,
+        "topk_hits_mean": 0.7975308641975308,
+        "topk_hits_expected": 0.6206896551724138,
+        "topk_hits_z": 7.063774266203068,
+        "mean_rank_percentile": 0.4843946285466753,
+        "calibration_ece": 0.006405347402695811
+      },
+      "dm_vs_uniform": {
+        "stat": 3.0906938332731184,
+        "p_value": 0.0009984471043718486,
+        "mean": 0.016784642144623392,
+        "se": 0.005430703605749281,
+        "n": 810
+      },
+      "gain_ci95": [
+        0.007016144314122911,
+        0.028009519727525075
+      ],
+      "seconds": 0.03605151176452637,
+      "cached": false,
+      "dm_p_holm": 0.004992235521859243
+    },
+    "gap_hazard": {
+      "description": {
+        "name": "gap_hazard",
+        "family": "gap_hazard",
+        "params": {
+          "max_gap": 40,
+          "beta": 300,
+          "shrink": 0.0
+        },
+        "assumptions": "Reappearance probability depends on time since last appearance (renewal process)."
+      },
+      "tuning_metrics": {
+        "n_draws": 540,
+        "log_loss": 0.3327112398885527,
+        "log_loss_uniform": 0.33259421431189257,
+        "loglik_gain_per_draw": -0.00678748344629723,
+        "brier": 0.09276770938438401,
+        "brier_uniform": 0.09274673008323425,
+        "topk_hits_mean": 0.6611111111111111,
+        "topk_hits_expected": 0.6206896551724138,
+        "topk_hits_z": 1.3183164145863417,
+        "mean_rank_percentile": 0.4933181719731427,
+        "calibration_ece": 0.005311357022967598
+      },
+      "holdout_metrics": {
+        "n_draws": 810,
+        "log_loss": 0.33266308850144755,
+        "log_loss_uniform": 0.33259421431189257,
+        "loglik_gain_per_draw": -0.003994702994191769,
+        "brier": 0.09276001623238934,
+        "brier_uniform": 0.09274673008323427,
+        "topk_hits_mean": 0.6197530864197531,
+        "topk_hits_expected": 0.6206896551724138,
+        "topk_hits_z": -0.037410455911523324,
+        "mean_rank_percentile": 0.4922893653887806,
+        "calibration_ece": 0.004649442452129534
+      },
+      "dm_vs_uniform": {
+        "stat": -0.6956054044412605,
+        "p_value": 0.7566620096511107,
+        "mean": -0.003994702994191769,
+        "se": 0.005742771647095643,
+        "n": 810
+      },
+      "gain_ci95": [
+        -0.01494002695473453,
+        0.006419355463835677
+      ],
+      "seconds": 0.025719881057739258,
+      "cached": false,
+      "dm_p_holm": 1.0
+    },
+    "analog_knn": {
+      "description": {
+        "name": "analog_knn",
+        "family": "analog_knn",
+        "params": {
+          "embed": 2,
+          "neighbors": 50,
+          "alpha": 50,
+          "lag_decay": 0.7,
+          "shrink": 0.0
+        },
+        "assumptions": "Low-dimensional deterministic dynamics: similar recent histories precede similar draws."
+      },
+      "tuning_metrics": {
+        "n_draws": 540,
+        "log_loss": 0.33460757393779883,
+        "log_loss_uniform": 0.33259421431189257,
+        "loglik_gain_per_draw": -0.11677485830256713,
+        "brier": 0.09312947945567446,
+        "brier_uniform": 0.09274673008323425,
+        "topk_hits_mean": 0.6074074074074074,
+        "topk_hits_expected": 0.6206896551724138,
+        "topk_hits_z": -0.43319085976928623,
+        "mean_rank_percentile": 0.4909844054580897,
+        "calibration_ece": 0.014277227286739783
+      },
+      "holdout_metrics": {
+        "n_draws": 810,
+        "log_loss": 0.33455441477873643,
+        "log_loss_uniform": 0.33259421431189257,
+        "loglik_gain_per_draw": -0.11369162707695038,
+        "brier": 0.09308780214618106,
+        "brier_uniform": 0.09274673008323427,
+        "topk_hits_mean": 0.6950617283950618,
+        "topk_hits_expected": 0.6206896551724138,
+        "topk_hits_z": 2.9707302944286855,
+        "mean_rank_percentile": 0.4914230019493177,
+        "calibration_ece": 0.015198411649858344
+      },
+      "dm_vs_uniform": {
+        "stat": -5.764176774926171,
+        "p_value": 0.9999999958971313,
+        "mean": -0.11369162707695038,
+        "se": 0.019723827272526105,
+        "n": 810
+      },
+      "gain_ci95": [
+        -0.15036347531091296,
+        -0.07349865236216768
+      ],
+      "seconds": 0.12136650085449219,
+      "cached": false,
+      "dm_p_holm": 1.0
+    }
+  },
+  "ensemble": {
+    "method": "fixed-share Bayesian model averaging",
+    "params": {
+      "learning_rate": 1.0,
+      "share": 0.01,
+      "uniform_prior": 0.5,
+      "min_tuning_gain": 0.0
+    },
+    "eligible": [
+      "uniform",
+      "markov"
+    ],
+    "excluded": [
+      "frequency",
+      "ewma",
+      "gap_hazard",
+      "analog_knn"
+    ],
+    "final_weights": {
+      "uniform": 0.3206926590633889,
+      "markov": 0.6793073409366112
+    },
+    "holdout_metrics": {
+      "n_draws": 810,
+      "log_loss": 0.33235836329519536,
+      "log_loss_uniform": 0.33259421431189257,
+      "loglik_gain_per_draw": 0.013679358968433385,
+      "brier": 0.09270016783049968,
+      "brier_uniform": 0.09274673008323427,
+      "topk_hits_mean": 0.7975308641975308,
+      "topk_hits_expected": 0.6206896551724138,
+      "topk_hits_z": 7.063774266203068,
+      "mean_rank_percentile": 0.4843946285466753,
+      "calibration_ece": 0.00625440501966354
+    },
+    "dm_vs_uniform": {
+      "stat": 3.2891726442327807,
+      "p_value": 0.0005024118392476296,
+      "mean": 0.013679358968433385,
+      "se": 0.004158905733458141,
+      "n": 810
+    },
+    "gain_ci95": [
+      0.006401374783306948,
+      0.022647831678191385
+    ],
+    "calibration_holdout": {
+      "ece": 0.00625440501966354,
+      "bins": [
+        {
+          "p_lo": 0.08784487588996014,
+          "p_hi": 0.09789776018230763,
+          "p_mean": 0.09614276955133545,
+          "y_rate": 0.10557684120902512,
+          "n": 4698
+        },
+        {
+          "p_lo": 0.09789776018230763,
+          "p_hi": 0.09952013992768771,
+          "p_mean": 0.09876360324999277,
+          "y_rate": 0.09535972754363559,
+          "n": 4698
+        },
+        {
+          "p_lo": 0.09952013992768771,
+          "p_hi": 0.10071381557120039,
+          "p_mean": 0.10013585110287802,
+          "y_rate": 0.10451255853554704,
+          "n": 4698
+        },
+        {
+          "p_lo": 0.10071381557120039,
+          "p_hi": 0.10172542702399788,
+          "p_mean": 0.10122599330542488,
+          "y_rate": 0.0983397190293742,
+          "n": 4698
+        },
+        {
+          "p_lo": 0.10172542702399788,
+          "p_hi": 0.10274011807983995,
+          "p_mean": 0.10223325516652057,
+          "y_rate": 0.09727543635589612,
+          "n": 4698
+        },
+        {
+          "p_lo": 0.10274011807983995,
+          "p_hi": 0.10378913764093932,
+          "p_mean": 0.1032507398898621,
+          "y_rate": 0.09578544061302682,
+          "n": 4698
+        },
+        {
+          "p_lo": 0.10378913764093932,
+          "p_hi": 0.10499339096480238,
+          "p_mean": 0.10437325283848513,
+          "y_rate": 0.10451255853554704,
+          "n": 4698
+        },
+        {
+          "p_lo": 0.10499339096480238,
+          "p_hi": 0.10661679061301188,
+          "p_mean": 0.10574770113616254,
+          "y_rate": 0.09493401447424436,
+          "n": 4698
+        },
+        {
+          "p_lo": 0.10661679061301188,
+          "p_hi": 0.10976092869590887,
+          "p_mean": 0.1079604811796439,
+          "y_rate": 0.10621541081311196,
+          "n": 4698
+        },
+        {
+          "p_lo": 0.10976092869590887,
+          "p_hi": 0.13473762111821155,
+          "p_mean": 0.11464911120038428,
+          "y_rate": 0.13197105151128138,
+          "n": 4698
+        }
+      ],
+      "chi2": 30.784299421254765,
+      "p_value": 0.000636826850148216,
+      "degenerate": false
+    },
+    "weight_trajectory": {
+      "uniform": [
+        0.5,
+        0.5989070931302115,
+        0.692099919441344,
+        0.49203261004581594,
+        0.5355247863732849,
+        0.6170043085748999,
+        0.6580377826728709,
+        0.4551183312976505,
+        0.4474100096481064,
+        0.16951140804481607,
+        0.259897976329766,
+        0.2391362221390597,
+        0.40073944579742715,
+        0.14751736842413124,
+        0.12035941896666491,
+        0.18505267062653985,
+        0.2400231210083907,
+        0.1350639974269,
+        0.14748203955289513,
+        0.2482906357501456,
+        0.17987416852127758,
+        0.12065451593375734,
+        0.2739856494759944,
+        0.20285368819417893,
+        0.3206926590633889
+      ],
+      "markov": [
+        0.5,
+        0.4010929068697886,
+        0.30790008055865603,
+        0.5079673899541841,
+        0.4644752136267152,
+        0.3829956914251001,
+        0.341962217327129,
+        0.5448816687023494,
+        0.5525899903518936,
+        0.8304885919551839,
+        0.7401020236702339,
+        0.7608637778609403,
+        0.5992605542025728,
+        0.8524826315758688,
+        0.879640581033335,
+        0.8149473293734601,
+        0.7599768789916094,
+        0.8649360025731,
+        0.8525179604471048,
+        0.7517093642498545,
+        0.8201258314787224,
+        0.8793454840662426,
+        0.7260143505240055,
+        0.7971463118058211,
+        0.6793073409366112
+      ]
+    }
+  },
+  "robustness": {},
+  "prediction": {
+    "target": "next draw after dataset cutoff",
+    "dataset_cutoff": "2024-08-02",
+    "generated_at": "2026-11-27T03:59:26+00:00",
+    "ensemble_weights": {
+      "uniform": 0.3206926590633889,
+      "markov": 0.6793073409366112
+    },
+    "numbers": [
+      {
+        "number": 29,
+        "probability": 0.11962019832132809,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 1.156328583772838,
+        "historical_frequency": 0.16066666666666668,
+        "recent_frequency": 0.1,
+        "conditional_probability_given_last_draw": 0.1272547644493433,
+        "model_range": [
+          0.10344827586206895,
+          0.1272547644493433
+        ],
+        "model_agreement_sd": 0.011903244293637177,
+        "median_rank_across_models": 6.5,
+        "stability_sd_last20": 0.0035089271176362933,
+        "long_run_rate_ci95": [
+          0.14296589608960705,
+          0.180125802039438
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": 0.01617192245925911
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.15882091212458288,
+          "ewma": 0.1398163584521657,
+          "markov": 0.1272547644493433,
+          "gap_hazard": 0.09921613234422784,
+          "analog_knn": 0.13172413793103446
+        }
+      },
+      {
+        "number": 55,
+        "probability": 0.11569180349961752,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 1.1183541004963027,
+        "historical_frequency": 0.132,
+        "recent_frequency": 0.1,
+        "conditional_probability_given_last_draw": 0.12147182264233415,
+        "model_range": [
+          0.10344827586206895,
+          0.12147182264233415
+        ],
+        "model_agreement_sd": 0.0090117733901326,
+        "median_rank_across_models": 15.5,
+        "stability_sd_last20": 0.004255067374873256,
+        "long_run_rate_ci95": [
+          0.11582105628469055,
+          0.1500857960528269
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": 0.012243527637548563
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.13107897664071191,
+          "ewma": 0.12548993015193355,
+          "markov": 0.12147182264233415,
+          "gap_hazard": 0.10553049385785566,
+          "analog_knn": 0.09172413793103447
+        }
+      },
+      {
+        "number": 43,
+        "probability": 0.1151725877674151,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 1.1133350150850125,
+        "historical_frequency": 0.13333333333333333,
+        "recent_frequency": 0.18,
+        "conditional_probability_given_last_draw": 0.12070749153487616,
+        "model_range": [
+          0.10344827586206895,
+          0.12070749153487616
+        ],
+        "model_agreement_sd": 0.008629607836403604,
+        "median_rank_across_models": 12.5,
+        "stability_sd_last20": 0.00382432471634236,
+        "long_run_rate_ci95": [
+          0.11707820556963579,
+          0.1514884078061259
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": 0.01172431190534614
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.13236929922135707,
+          "ewma": 0.11630559510968067,
+          "markov": 0.12070749153487616,
+          "gap_hazard": 0.0983474021453697,
+          "analog_knn": 0.12172413793103447
+        }
+      },
+      {
+        "number": 3,
+        "probability": 0.1134925956700098,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 1.0970950914767614,
+        "historical_frequency": 0.14,
+        "recent_frequency": 0.16,
+        "conditional_probability_given_last_draw": 0.11823439578547797,
+        "model_range": [
+          0.10344827586206895,
+          0.11823439578547797
+        ],
+        "model_agreement_sd": 0.007393059961704508,
+        "median_rank_across_models": 3.5,
+        "stability_sd_last20": 0.004094328318886318,
+        "long_run_rate_ci95": [
+          0.12337233951828873,
+          0.15849307775705393
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": 0.010044319807940818
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.1388209121245829,
+          "ewma": 0.13870260315457877,
+          "markov": 0.11823439578547797,
+          "gap_hazard": 0.11231247360711297,
+          "analog_knn": 0.09172413793103447
+        }
+      },
+      {
+        "number": 26,
+        "probability": 0.11066617389925426,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 1.069773014359458,
+        "historical_frequency": 0.14866666666666667,
+        "recent_frequency": 0.18,
+        "conditional_probability_given_last_draw": 0.11407365498315053,
+        "model_range": [
+          0.10344827586206895,
+          0.11407365498315053
+        ],
+        "model_agreement_sd": 0.00531268956054079,
+        "median_rank_across_models": 6.0,
+        "stability_sd_last20": 0.0034744335675450004,
+        "long_run_rate_ci95": [
+          0.13157459272796848,
+          0.1675792667598838
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": 0.007217898037185305
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.14720800889877642,
+          "ewma": 0.15755021722575765,
+          "markov": 0.11407365498315053,
+          "gap_hazard": 0.11051936366506006,
+          "analog_knn": 0.12172413793103447
+        }
+      },
+      {
+        "number": 47,
+        "probability": 0.11054330021001632,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 1.068585235363491,
+        "historical_frequency": 0.10466666666666667,
+        "recent_frequency": 0.12,
+        "conditional_probability_given_last_draw": 0.11389277413315331,
+        "model_range": [
+          0.10344827586206895,
+          0.11389277413315331
+        ],
+        "model_agreement_sd": 0.00522224913554218,
+        "median_rank_across_models": 17.5,
+        "stability_sd_last20": 0.0034089055083361686,
+        "long_run_rate_ci95": [
+          0.09018848944954234,
+          0.12119323622026291
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": 0.0070950243479473395
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.1046273637374861,
+          "ewma": 0.10508437073236035,
+          "markov": 0.11389277413315331,
+          "gap_hazard": 0.10771200087426015,
+          "analog_knn": 0.15172413793103445
+        }
+      },
+      {
+        "number": 52,
+        "probability": 0.11028661922417354,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 1.0661039858336776,
+        "historical_frequency": 0.11866666666666667,
+        "recent_frequency": 0.14,
+        "conditional_probability_given_last_draw": 0.11351491720393354,
+        "model_range": [
+          0.10344827586206895,
+          0.11351491720393354
+        ],
+        "model_agreement_sd": 0.005033320670932297,
+        "median_rank_across_models": 16.5,
+        "stability_sd_last20": 0.003003690932018215,
+        "long_run_rate_ci95": [
+          0.10328252423150147,
+          0.13602671213549544
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": 0.006838343362104587
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.1181757508342603,
+          "ewma": 0.10503885690595506,
+          "markov": 0.11351491720393354,
+          "gap_hazard": 0.09989757157115597,
+          "analog_knn": 0.17172413793103444
+        }
+      },
+      {
+        "number": 24,
+        "probability": 0.10842052074064426,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 1.0480650338262278,
+        "historical_frequency": 0.116,
+        "recent_frequency": 0.12,
+        "conditional_probability_given_last_draw": 0.11076785652745628,
+        "model_range": [
+          0.10344827586206895,
+          0.11076785652745628
+        ],
+        "model_agreement_sd": 0.0036597903326936673,
+        "median_rank_across_models": 13.0,
+        "stability_sd_last20": 0.002439787007147684,
+        "long_run_rate_ci95": [
+          0.1007824484799512,
+          0.13320726329155924
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": 0.004972244878575292
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.11559510567296997,
+          "ewma": 0.11011322014941535,
+          "markov": 0.11076785652745628,
+          "gap_hazard": 0.10280285444536799,
+          "analog_knn": 0.15172413793103445
+        }
+      },
+      {
+        "number": 33,
+        "probability": 0.10842025293687868,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 1.048062445056494,
+        "historical_frequency": 0.11266666666666666,
+        "recent_frequency": 0.08,
+        "conditional_probability_given_last_draw": 0.11076746229681951,
+        "model_range": [
+          0.10344827586206895,
+          0.11076746229681951
+        ],
+        "model_agreement_sd": 0.00365959321737528,
+        "median_rank_across_models": 25.5,
+        "stability_sd_last20": 0.0032285532911848595,
+        "long_run_rate_ci95": [
+          0.09766118543131452,
+          0.12967911982630126
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": 0.004971977074809709
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.11236929922135706,
+          "ewma": 0.08968928326586952,
+          "markov": 0.11076746229681951,
+          "gap_hazard": 0.09920186129839836,
+          "analog_knn": 0.11172413793103447
+        }
+      },
+      {
+        "number": 25,
+        "probability": 0.10739954640962168,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 1.0381956152930096,
+        "historical_frequency": 0.10533333333333333,
+        "recent_frequency": 0.1,
+        "conditional_probability_given_last_draw": 0.10926489274435498,
+        "model_range": [
+          0.10344827586206895,
+          0.10926489274435498
+        ],
+        "model_agreement_sd": 0.0029083084411430163,
+        "median_rank_across_models": 19.0,
+        "stability_sd_last20": 0.0025088764443600125,
+        "long_run_rate_ci95": [
+          0.09081018276795484,
+          0.12190142476895163
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": 0.0039512705475527165
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.10527252502780868,
+          "ewma": 0.1049493258529334,
+          "markov": 0.10926489274435498,
+          "gap_hazard": 0.09921613234422784,
+          "analog_knn": 0.12172413793103447
+        }
+      },
+      {
+        "number": 36,
+        "probability": 0.10676719688691283,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 1.0320829032401573,
+        "historical_frequency": 0.104,
+        "recent_frequency": 0.04,
+        "conditional_probability_given_last_draw": 0.1083340187722925,
+        "model_range": [
+          0.10344827586206895,
+          0.1083340187722925
+        ],
+        "model_agreement_sd": 0.002442871455111774,
+        "median_rank_across_models": 34.5,
+        "stability_sd_last20": 0.004064352197030393,
+        "long_run_rate_ci95": [
+          0.08956699039342834,
+          0.12048485336303807
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": 0.003318921024843849
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.10398220244716352,
+          "ewma": 0.09151467778232124,
+          "markov": 0.1083340187722925,
+          "gap_hazard": 0.09098314834030159,
+          "analog_knn": 0.10172413793103446
+        }
+      },
+      {
+        "number": 5,
+        "probability": 0.10638269110131537,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 1.028366013979382,
+        "historical_frequency": 0.1,
+        "recent_frequency": 0.12,
+        "conditional_probability_given_last_draw": 0.10776799252404486,
+        "model_range": [
+          0.10344827586206895,
+          0.10776799252404486
+        ],
+        "model_agreement_sd": 0.002159858330987953,
+        "median_rank_across_models": 21.5,
+        "stability_sd_last20": 0.00229799451467121,
+        "long_run_rate_ci95": [
+          0.085842169381043,
+          0.11623038187274229
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": 0.002934415239246417
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.10011123470522804,
+          "ewma": 0.10329756325928872,
+          "markov": 0.10776799252404486,
+          "gap_hazard": 0.11051936366506006,
+          "analog_knn": 0.10172413793103446
+        }
+      },
+      {
+        "number": 37,
+        "probability": 0.10624289967330014,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 1.0270146968419014,
+        "historical_frequency": 0.09933333333333333,
+        "recent_frequency": 0.1,
+        "conditional_probability_given_last_draw": 0.10756220727841141,
+        "model_range": [
+          0.10344827586206895,
+          0.10756220727841141
+        ],
+        "model_agreement_sd": 0.002056965708171231,
+        "median_rank_across_models": 30.5,
+        "stability_sd_last20": 0.0028892591374433444,
+        "long_run_rate_ci95": [
+          0.08522207764224082,
+          0.11552059134819562
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": 0.0027946238112311747
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.09946607341490546,
+          "ewma": 0.09300444146715621,
+          "markov": 0.10756220727841141,
+          "gap_hazard": 0.10553049385785566,
+          "analog_knn": 0.10172413793103446
+        }
+      },
+      {
+        "number": 20,
+        "probability": 0.10611319728613161,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 1.0257609070992721,
+        "historical_frequency": 0.106,
+        "recent_frequency": 0.08,
+        "conditional_probability_given_last_draw": 0.10737127398599372,
+        "model_range": [
+          0.10344827586206895,
+          0.10737127398599372
+        ],
+        "model_agreement_sd": 0.001961499061962385,
+        "median_rank_across_models": 31.5,
+        "stability_sd_last20": 0.0024231551940901274,
+        "long_run_rate_ci95": [
+          0.0914320687321071,
+          0.12260942062653338
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": 0.0026649214240626403
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.10591768631813127,
+          "ewma": 0.08947989559735922,
+          "markov": 0.10737127398599372,
+          "gap_hazard": 0.09098314834030159,
+          "analog_knn": 0.06172413793103448
+        }
+      },
+      {
+        "number": 46,
+        "probability": 0.10573915365709716,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 1.0221451520186058,
+        "historical_frequency": 0.09933333333333333,
+        "recent_frequency": 0.06,
+        "conditional_probability_given_last_draw": 0.10682064895002881,
+        "model_range": [
+          0.10344827586206895,
+          0.10682064895002881
+        ],
+        "model_agreement_sd": 0.0016861865439799298,
+        "median_rank_across_models": 32.5,
+        "stability_sd_last20": 0.002812901356930707,
+        "long_run_rate_ci95": [
+          0.08522207764224082,
+          0.11552059134819562
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": 0.002290877795028191
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.09946607341490546,
+          "ewma": 0.09012209451092981,
+          "markov": 0.10682064895002881,
+          "gap_hazard": 0.103870370186636,
+          "analog_knn": 0.14172413793103444
+        }
+      },
+      {
+        "number": 21,
+        "probability": 0.1055161699232405,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 1.0199896425913249,
+        "historical_frequency": 0.10333333333333333,
+        "recent_frequency": 0.1,
+        "conditional_probability_given_last_draw": 0.10649239733191851,
+        "model_range": [
+          0.10344827586206895,
+          0.10649239733191851
+        ],
+        "model_agreement_sd": 0.0015220607349247794,
+        "median_rank_across_models": 20.5,
+        "stability_sd_last20": 0.002852618017195091,
+        "long_run_rate_ci95": [
+          0.0889456872416926,
+          0.11977627455430451
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": 0.002067894061171543
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.10333704115684095,
+          "ewma": 0.1226549603872643,
+          "markov": 0.10649239733191851,
+          "gap_hazard": 0.10553049385785566,
+          "analog_knn": 0.10172413793103446
+        }
+      },
+      {
+        "number": 13,
+        "probability": 0.10476822350645892,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 1.0127594938957696,
+        "historical_frequency": 0.09466666666666666,
+        "recent_frequency": 0.14,
+        "conditional_probability_given_last_draw": 0.1053913545907193,
+        "model_range": [
+          0.10344827586206895,
+          0.1053913545907193
+        ],
+        "model_agreement_sd": 0.0009715393643251746,
+        "median_rank_across_models": 17.5,
+        "stability_sd_last20": 0.002685178497345949,
+        "long_run_rate_ci95": [
+          0.08088737089861757,
+          0.11054612067061136
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": 0.0013199476443899504
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.0949499443826474,
+          "ewma": 0.08353917211545153,
+          "markov": 0.1053913545907193,
+          "gap_hazard": 0.10817888135900293,
+          "analog_knn": 0.15172413793103445
+        }
+      },
+      {
+        "number": 14,
+        "probability": 0.10457717473478656,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 1.0109126891029367,
+        "historical_frequency": 0.104,
+        "recent_frequency": 0.2,
+        "conditional_probability_given_last_draw": 0.10511011403852837,
+        "model_range": [
+          0.10344827586206895,
+          0.10511011403852837
+        ],
+        "model_agreement_sd": 0.0008309190882297077,
+        "median_rank_across_models": 16.5,
+        "stability_sd_last20": 0.002011394245633595,
+        "long_run_rate_ci95": [
+          0.08956699039342834,
+          0.12048485336303807
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": 0.0011288988727175828
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.10398220244716352,
+          "ewma": 0.14333879191657345,
+          "markov": 0.10511011403852837,
+          "gap_hazard": 0.10817888135900293,
+          "analog_knn": 0.10172413793103446
+        }
+      },
+      {
+        "number": 27,
+        "probability": 0.10415446392058167,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 1.0068264845656227,
+        "historical_frequency": 0.10466666666666667,
+        "recent_frequency": 0.12,
+        "conditional_probability_given_last_draw": 0.10448784663652731,
+        "model_range": [
+          0.10344827586206895,
+          0.10448784663652731
+        ],
+        "model_agreement_sd": 0.000519785387229181,
+        "median_rank_across_models": 25.5,
+        "stability_sd_last20": 0.003089364782733056,
+        "long_run_rate_ci95": [
+          0.09018848944954234,
+          0.12119323622026291
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": 0.000706188058512714
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.1046273637374861,
+          "ewma": 0.10535308622353244,
+          "markov": 0.10448784663652731,
+          "gap_hazard": 0.10553049385785566,
+          "analog_knn": 0.09172413793103447
+        }
+      },
+      {
+        "number": 41,
+        "probability": 0.10410693583252262,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 1.006367046381052,
+        "historical_frequency": 0.116,
+        "recent_frequency": 0.14,
+        "conditional_probability_given_last_draw": 0.10441788112136959,
+        "model_range": [
+          0.10344827586206895,
+          0.10441788112136959
+        ],
+        "model_agreement_sd": 0.00048480262965031745,
+        "median_rank_across_models": 18.5,
+        "stability_sd_last20": 0.0034504000140321797,
+        "long_run_rate_ci95": [
+          0.1007824484799512,
+          0.13320726329155924
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": 0.0006586599704536582
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.11559510567296997,
+          "ewma": 0.15698640752683818,
+          "markov": 0.10441788112136959,
+          "gap_hazard": 0.10817888135900293,
+          "analog_knn": 0.10172413793103446
+        }
+      },
+      {
+        "number": 56,
+        "probability": 0.10410145729295864,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 1.006314087165267,
+        "historical_frequency": 0.10733333333333334,
+        "recent_frequency": 0.08,
+        "conditional_probability_given_last_draw": 0.10440981623051117,
+        "model_range": [
+          0.10344827586206895,
+          0.10440981623051117
+        ],
+        "model_agreement_sd": 0.000480770184221109,
+        "median_rank_across_models": 34.0,
+        "stability_sd_last20": 0.002710330187859417,
+        "long_run_rate_ci95": [
+          0.09267641225569859,
+          0.12402484061368259
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": 0.0006531814308896831
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.10720800889877642,
+          "ewma": 0.08067208747789723,
+          "markov": 0.10440981623051117,
+          "gap_hazard": 0.0983474021453697,
+          "analog_knn": 0.11172413793103447
+        }
+      },
+      {
+        "number": 7,
+        "probability": 0.10385467513058419,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 1.0039285262623139,
+        "historical_frequency": 0.10266666666666667,
+        "recent_frequency": 0.12,
+        "conditional_probability_given_last_draw": 0.10404653123783876,
+        "model_range": [
+          0.10344827586206895,
+          0.10404653123783876
+        ],
+        "model_agreement_sd": 0.000299127687884905,
+        "median_rank_across_models": 16.5,
+        "stability_sd_last20": 0.0027968447424016976,
+        "long_run_rate_ci95": [
+          0.08832458166250491,
+          0.11906749812497645
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": 0.0004063992685152133
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.10269187986651836,
+          "ewma": 0.1118056286055294,
+          "markov": 0.10404653123783876,
+          "gap_hazard": 0.10817888135900293,
+          "analog_knn": 0.13172413793103446
+        }
+      },
+      {
+        "number": 45,
+        "probability": 0.10372831248084166,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 1.002707020648136,
+        "historical_frequency": 0.098,
+        "recent_frequency": 0.16,
+        "conditional_probability_given_last_draw": 0.10386051433189998,
+        "model_range": [
+          0.10344827586206895,
+          0.10386051433189998
+        ],
+        "model_agreement_sd": 0.00020611923491551526,
+        "median_rank_across_models": 25.0,
+        "stability_sd_last20": 0.00272104604891481,
+        "long_run_rate_ci95": [
+          0.08398252052322919,
+          0.11410038377719633
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": 0.0002800366187726853
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.09817575083426029,
+          "ewma": 0.12374893658666335,
+          "markov": 0.10386051433189998,
+          "gap_hazard": 0.10771200087426015,
+          "analog_knn": 0.10172413793103446
+        }
+      },
+      {
+        "number": 11,
+        "probability": 0.10367039784271037,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 1.0021471791462002,
+        "historical_frequency": 0.09266666666666666,
+        "recent_frequency": 0.1,
+        "conditional_probability_given_last_draw": 0.10377525890384671,
+        "model_range": [
+          0.10344827586206895,
+          0.10377525890384671
+        ],
+        "model_agreement_sd": 0.00016349152088888236,
+        "median_rank_across_models": 34.5,
+        "stability_sd_last20": 0.002701438262764337,
+        "long_run_rate_ci95": [
+          0.07903292817418611,
+          0.10841091501690364
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": 0.00022212198064140877
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.09301446051167965,
+          "ewma": 0.08417000642181784,
+          "markov": 0.10377525890384671,
+          "gap_hazard": 0.0983474021453697,
+          "analog_knn": 0.14172413793103444
+        }
+      },
+      {
+        "number": 58,
+        "probability": 0.10356657706508568,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 1.0011435782958282,
+        "historical_frequency": 0.09866666666666667,
+        "recent_frequency": 0.08,
+        "conditional_probability_given_last_draw": 0.1036224256112143,
+        "model_range": [
+          0.10344827586206895,
+          0.1036224256112143
+        ],
+        "model_agreement_sd": 8.707487457267765e-05,
+        "median_rank_across_models": 24.0,
+        "stability_sd_last20": 0.0037329541504324162,
+        "long_run_rate_ci95": [
+          0.084602194066906,
+          0.11481059260611062
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": 0.00011830120301669976
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.09882091212458288,
+          "ewma": 0.10603660563780312,
+          "markov": 0.1036224256112143,
+          "gap_hazard": 0.11051936366506006,
+          "analog_knn": 0.13172413793103446
+        }
+      },
+      {
+        "number": 30,
+        "probability": 0.10356364475619215,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 1.0011152326431907,
+        "historical_frequency": 0.09666666666666666,
+        "recent_frequency": 0.14,
+        "conditional_probability_given_last_draw": 0.10361810899527801,
+        "model_range": [
+          0.10344827586206895,
+          0.10361810899527801
+        ],
+        "model_agreement_sd": 8.491656660453151e-05,
+        "median_rank_across_models": 28.0,
+        "stability_sd_last20": 0.00212755116867936,
+        "long_run_rate_ci95": [
+          0.0827438111607889,
+          0.11267932822438798
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": 0.00011536889412317244
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.09688542825361514,
+          "ewma": 0.10122896072079986,
+          "markov": 0.10361810899527801,
+          "gap_hazard": 0.10553049385785566,
+          "analog_knn": 0.10172413793103446
+        }
+      },
+      {
+        "number": 9,
+        "probability": 0.10320710087676133,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 0.9976686418086929,
+        "historical_frequency": 0.11333333333333333,
+        "recent_frequency": 0.1,
+        "conditional_probability_given_last_draw": 0.10309324512594424,
+        "model_range": [
+          0.10309324512594424,
+          0.10344827586206895
+        ],
+        "model_agreement_sd": 0.00017751536806235452,
+        "median_rank_across_models": 24.5,
+        "stability_sd_last20": 0.0032783695419844904,
+        "long_run_rate_ci95": [
+          0.09828509058049684,
+          0.13038509605151624
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": -0.00024117498530765318
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.11301446051167965,
+          "ewma": 0.10667248485644656,
+          "markov": 0.10309324512594424,
+          "gap_hazard": 0.10220787588953115,
+          "analog_knn": 0.09172413793103447
+        }
+      },
+      {
+        "number": 48,
+        "probability": 0.1029968554853645,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 0.9956362696918568,
+        "historical_frequency": 0.102,
+        "recent_frequency": 0.06,
+        "conditional_probability_given_last_draw": 0.10278374546544163,
+        "model_range": [
+          0.10278374546544163,
+          0.10344827586206895
+        ],
+        "model_agreement_sd": 0.00033226519831366236,
+        "median_rank_across_models": 26.5,
+        "stability_sd_last20": 0.003126427904177642,
+        "long_run_rate_ci95": [
+          0.0877036753507104,
+          0.11835852237926911
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": -0.00045142037670446895
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.10204671857619578,
+          "ewma": 0.1168685922339366,
+          "markov": 0.10278374546544163,
+          "gap_hazard": 0.09820432406816337,
+          "analog_knn": 0.16172413793103446
+        }
+      },
+      {
+        "number": 17,
+        "probability": 0.10287345110975404,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 0.9944433607276224,
+        "historical_frequency": 0.10266666666666667,
+        "recent_frequency": 0.06,
+        "conditional_probability_given_last_draw": 0.10260208339854815,
+        "model_range": [
+          0.10260208339854815,
+          0.10344827586206895
+        ],
+        "model_agreement_sd": 0.00042309623176040034,
+        "median_rank_across_models": 26.0,
+        "stability_sd_last20": 0.002762030812150758,
+        "long_run_rate_ci95": [
+          0.08832458166250491,
+          0.11906749812497645
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": -0.0005748247523149249
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.10269187986651836,
+          "ewma": 0.09484877662804805,
+          "markov": 0.10260208339854815,
+          "gap_hazard": 0.11058189792860507,
+          "analog_knn": 0.08172413793103447
+        }
+      },
+      {
+        "number": 32,
+        "probability": 0.10267799977917996,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 0.9925539978654063,
+        "historical_frequency": 0.09533333333333334,
+        "recent_frequency": 0.02,
+        "conditional_probability_given_last_draw": 0.10231436189342706,
+        "model_range": [
+          0.10231436189342706,
+          0.10344827586206895
+        ],
+        "model_agreement_sd": 0.0005669569843209446,
+        "median_rank_across_models": 49.0,
+        "stability_sd_last20": 0.001763151664648236,
+        "long_run_rate_ci95": [
+          0.08150596513968268,
+          0.11125740909558618
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": -0.000770276082889011
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.09559510567296997,
+          "ewma": 0.07931020513221158,
+          "markov": 0.10231436189342706,
+          "gap_hazard": 0.08446485937511242,
+          "analog_knn": 0.07172413793103447
+        }
+      },
+      {
+        "number": 1,
+        "probability": 0.10235196380390402,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 0.9894023167710722,
+        "historical_frequency": 0.09866666666666667,
+        "recent_frequency": 0.06,
+        "conditional_probability_given_last_draw": 0.10183440833540074,
+        "model_range": [
+          0.10183440833540074,
+          0.10344827586206895
+        ],
+        "model_agreement_sd": 0.000806933763334107,
+        "median_rank_across_models": 33.5,
+        "stability_sd_last20": 0.0036775380531829088,
+        "long_run_rate_ci95": [
+          0.084602194066906,
+          0.11481059260611062
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": -0.0010963120581649393
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.09882091212458288,
+          "ewma": 0.09262677352986863,
+          "markov": 0.10183440833540074,
+          "gap_hazard": 0.1102559961910036,
+          "analog_knn": 0.07172413793103447
+        }
+      },
+      {
+        "number": 51,
+        "probability": 0.10223893177180005,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 0.9883096737940671,
+        "historical_frequency": 0.10266666666666667,
+        "recent_frequency": 0.16,
+        "conditional_probability_given_last_draw": 0.10166801526809172,
+        "model_range": [
+          0.10166801526809172,
+          0.10344827586206895
+        ],
+        "model_agreement_sd": 0.0008901302969886171,
+        "median_rank_across_models": 31.0,
+        "stability_sd_last20": 0.0023995817555989025,
+        "long_run_rate_ci95": [
+          0.08832458166250491,
+          0.11906749812497645
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": -0.0012093440902689165
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.10269187986651836,
+          "ewma": 0.11763435193063156,
+          "markov": 0.10166801526809172,
+          "gap_hazard": 0.10482519249672083,
+          "analog_knn": 0.09172413793103447
+        }
+      },
+      {
+        "number": 57,
+        "probability": 0.10207745594979206,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 0.9867487408479899,
+        "historical_frequency": 0.094,
+        "recent_frequency": 0.1,
+        "conditional_probability_given_last_draw": 0.10143030869217666,
+        "model_range": [
+          0.10143030869217666,
+          0.10344827586206895
+        ],
+        "model_agreement_sd": 0.001008983584946145,
+        "median_rank_across_models": 37.0,
+        "stability_sd_last20": 0.0023603882931958436,
+        "long_run_rate_ci95": [
+          0.08026899858212642,
+          0.10983461025862139
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": -0.0013708199122769197
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.09430478309232482,
+          "ewma": 0.11363966428186341,
+          "markov": 0.10143030869217666,
+          "gap_hazard": 0.09921613234422784,
+          "analog_knn": 0.10172413793103446
+        }
+      },
+      {
+        "number": 23,
+        "probability": 0.1019865020507573,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 0.9858695198239872,
+        "historical_frequency": 0.10066666666666667,
+        "recent_frequency": 0.08,
+        "conditional_probability_given_last_draw": 0.10129641657361166,
+        "model_range": [
+          0.10129641657361166,
+          0.10344827586206895
+        ],
+        "model_agreement_sd": 0.001075929644228646,
+        "median_rank_across_models": 31.5,
+        "stability_sd_last20": 0.0032193762762383316,
+        "long_run_rate_ci95": [
+          0.08646246744569037,
+          0.11693996601844404
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": -0.0014617738113116804
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.10075639599555061,
+          "ewma": 0.08311579461372727,
+          "markov": 0.10129641657361166,
+          "gap_hazard": 0.09071753977706634,
+          "analog_knn": 0.11172413793103447
+        }
+      },
+      {
+        "number": 54,
+        "probability": 0.10187398400719061,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 0.9847818454028425,
+        "historical_frequency": 0.09533333333333334,
+        "recent_frequency": 0.14,
+        "conditional_probability_given_last_draw": 0.10113078014252062,
+        "model_range": [
+          0.10113078014252062,
+          0.10344827586206895
+        ],
+        "model_agreement_sd": 0.0011587478597741632,
+        "median_rank_across_models": 39.5,
+        "stability_sd_last20": 0.002625484264226083,
+        "long_run_rate_ci95": [
+          0.08150596513968268,
+          0.11125740909558618
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": -0.0015742918548783615
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.09559510567296997,
+          "ewma": 0.10743650053885725,
+          "markov": 0.10113078014252062,
+          "gap_hazard": 0.0983474021453697,
+          "analog_knn": 0.09172413793103447
+        }
+      },
+      {
+        "number": 35,
+        "probability": 0.10175952884352749,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 0.9836754454874324,
+        "historical_frequency": 0.098,
+        "recent_frequency": 0.08,
+        "conditional_probability_given_last_draw": 0.10096229210070835,
+        "model_range": [
+          0.10096229210070835,
+          0.10344827586206895
+        ],
+        "model_agreement_sd": 0.0012429918806802984,
+        "median_rank_across_models": 35.5,
+        "stability_sd_last20": 0.002950710133115301,
+        "long_run_rate_ci95": [
+          0.08398252052322919,
+          0.11410038377719633
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": -0.0016887470185414713
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.09817575083426029,
+          "ewma": 0.12124111917218076,
+          "markov": 0.10096229210070835,
+          "gap_hazard": 0.11276560260226229,
+          "analog_knn": 0.08172413793103447
+        }
+      },
+      {
+        "number": 10,
+        "probability": 0.10173159497493803,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 0.9834054180910676,
+        "historical_frequency": 0.09866666666666667,
+        "recent_frequency": 0.06,
+        "conditional_probability_given_last_draw": 0.1009211709955677,
+        "model_range": [
+          0.1009211709955677,
+          0.10344827586206895
+        ],
+        "model_agreement_sd": 0.001263552433250624,
+        "median_rank_across_models": 35.5,
+        "stability_sd_last20": 0.002728645945914716,
+        "long_run_rate_ci95": [
+          0.084602194066906,
+          0.11481059260611062
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": -0.001716680887130942
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.09882091212458288,
+          "ewma": 0.09689068883294635,
+          "markov": 0.1009211709955677,
+          "gap_hazard": 0.11051936366506006,
+          "analog_knn": 0.07172413793103447
+        }
+      },
+      {
+        "number": 19,
+        "probability": 0.10159030021325768,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 0.9820395687281577,
+        "historical_frequency": 0.10466666666666667,
+        "recent_frequency": 0.1,
+        "conditional_probability_given_last_draw": 0.10071317271089508,
+        "model_range": [
+          0.10071317271089508,
+          0.10344827586206895
+        ],
+        "model_agreement_sd": 0.0013675515755869339,
+        "median_rank_across_models": 14.0,
+        "stability_sd_last20": 0.0032822044288801505,
+        "long_run_rate_ci95": [
+          0.09018848944954234,
+          0.12119323622026291
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": -0.0018579756488112755
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.1046273637374861,
+          "ewma": 0.11776967516416147,
+          "markov": 0.10071317271089508,
+          "gap_hazard": 0.11231247360711297,
+          "analog_knn": 0.12172413793103447
+        }
+      },
+      {
+        "number": 22,
+        "probability": 0.10157758890963703,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 0.981916692793158,
+        "historical_frequency": 0.08466666666666667,
+        "recent_frequency": 0.04,
+        "conditional_probability_given_last_draw": 0.10069446055683072,
+        "model_range": [
+          0.10069446055683072,
+          0.10344827586206895
+        ],
+        "model_agreement_sd": 0.0013769076526191151,
+        "median_rank_across_models": 38.5,
+        "stability_sd_last20": 0.002926463131653426,
+        "long_run_rate_ci95": [
+          0.0716363378166201,
+          0.09984890544621206
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": -0.0018706869524319338
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.08527252502780869,
+          "ewma": 0.08579687467868737,
+          "markov": 0.10069446055683072,
+          "gap_hazard": 0.10370024449491382,
+          "analog_knn": 0.09172413793103447
+        }
+      },
+      {
+        "number": 18,
+        "probability": 0.10141469874100142,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 0.9803420878296805,
+        "historical_frequency": 0.1,
+        "recent_frequency": 0.02,
+        "conditional_probability_given_last_draw": 0.10045467193860232,
+        "model_range": [
+          0.10045467193860232,
+          0.10344827586206895
+        ],
+        "model_agreement_sd": 0.001496801961733317,
+        "median_rank_across_models": 30.0,
+        "stability_sd_last20": 0.003019742225973362,
+        "long_run_rate_ci95": [
+          0.085842169381043,
+          0.11623038187274229
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": -0.002033577121067535
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.10011123470522804,
+          "ewma": 0.07718029633750483,
+          "markov": 0.10045467193860232,
+          "gap_hazard": 0.10497022396363802,
+          "analog_knn": 0.10172413793103446
+        }
+      },
+      {
+        "number": 15,
+        "probability": 0.10100727197281059,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 0.9764036290705024,
+        "historical_frequency": 0.10133333333333333,
+        "recent_frequency": 0.16,
+        "conditional_probability_given_last_draw": 0.09985490399316972,
+        "model_range": [
+          0.09985490399316972,
+          0.10344827586206895
+        ],
+        "model_agreement_sd": 0.0017966859344496142,
+        "median_rank_across_models": 18.0,
+        "stability_sd_last20": 0.003653448409204642,
+        "long_run_rate_ci95": [
+          0.08708297002843195,
+          0.11764934559409522
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": -0.002441003889258365
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.1014015572858732,
+          "ewma": 0.10852931529362753,
+          "markov": 0.09985490399316972,
+          "gap_hazard": 0.10817888135900293,
+          "analog_knn": 0.11172413793103447
+        }
+      },
+      {
+        "number": 40,
+        "probability": 0.1009964007649502,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 0.9762985407278519,
+        "historical_frequency": 0.1,
+        "recent_frequency": 0.02,
+        "conditional_probability_given_last_draw": 0.09983890062149203,
+        "model_range": [
+          0.09983890062149203,
+          0.10344827586206895
+        ],
+        "model_agreement_sd": 0.0018046876202884587,
+        "median_rank_across_models": 41.0,
+        "stability_sd_last20": 0.0029524630926921116,
+        "long_run_rate_ci95": [
+          0.085842169381043,
+          0.11623038187274229
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": -0.0024518750971187562
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.10011123470522804,
+          "ewma": 0.0826694748423612,
+          "markov": 0.09983890062149203,
+          "gap_hazard": 0.09098314834030159,
+          "analog_knn": 0.11172413793103447
+        }
+      },
+      {
+        "number": 31,
+        "probability": 0.10028809683982215,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 0.9694516027849475,
+        "historical_frequency": 0.10066666666666667,
+        "recent_frequency": 0.14,
+        "conditional_probability_given_last_draw": 0.09879621510575558,
+        "model_range": [
+          0.09879621510575558,
+          0.10344827586206895
+        ],
+        "model_agreement_sd": 0.0023260303781566863,
+        "median_rank_across_models": 30.5,
+        "stability_sd_last20": 0.0037161412610157538,
+        "long_run_rate_ci95": [
+          0.08646246744569037,
+          0.11693996601844404
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": -0.0031601790222468068
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.10075639599555061,
+          "ewma": 0.10971016824563574,
+          "markov": 0.09879621510575558,
+          "gap_hazard": 0.11051936366506006,
+          "analog_knn": 0.08172413793103447
+        }
+      },
+      {
+        "number": 6,
+        "probability": 0.09947635447239125,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 0.9616047598997821,
+        "historical_frequency": 0.09666666666666666,
+        "recent_frequency": 0.1,
+        "conditional_probability_given_last_draw": 0.0976012591285219,
+        "model_range": [
+          0.0976012591285219,
+          0.10344827586206895
+        ],
+        "model_agreement_sd": 0.0029235083667735265,
+        "median_rank_across_models": 35.5,
+        "stability_sd_last20": 0.00410206176468988,
+        "long_run_rate_ci95": [
+          0.0827438111607889,
+          0.11267932822438798
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": -0.003971921389677728
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.09688542825361514,
+          "ewma": 0.10386566577921733,
+          "markov": 0.0976012591285219,
+          "gap_hazard": 0.1102559961910036,
+          "analog_knn": 0.07172413793103447
+        }
+      },
+      {
+        "number": 49,
+        "probability": 0.09940788956095287,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 0.9609429324225444,
+        "historical_frequency": 0.10333333333333333,
+        "recent_frequency": 0.14,
+        "conditional_probability_given_last_draw": 0.09750047277260826,
+        "model_range": [
+          0.09750047277260826,
+          0.10344827586206895
+        ],
+        "model_agreement_sd": 0.002973901544730345,
+        "median_rank_across_models": 36.5,
+        "stability_sd_last20": 0.0033784187750720202,
+        "long_run_rate_ci95": [
+          0.0889456872416926,
+          0.11977627455430451
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": -0.004040386301116112
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.10333704115684095,
+          "ewma": 0.10501962862835112,
+          "markov": 0.09750047277260826,
+          "gap_hazard": 0.10280285444536799,
+          "analog_knn": 0.09172413793103447
+        }
+      },
+      {
+        "number": 12,
+        "probability": 0.09935184838356209,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 0.9604012010411003,
+        "historical_frequency": 0.09533333333333334,
+        "recent_frequency": 0.14,
+        "conditional_probability_given_last_draw": 0.09741797524311961,
+        "model_range": [
+          0.09741797524311961,
+          0.10344827586206895
+        ],
+        "model_agreement_sd": 0.0030151503094746693,
+        "median_rank_across_models": 28.0,
+        "stability_sd_last20": 0.0032355221351725093,
+        "long_run_rate_ci95": [
+          0.08150596513968268,
+          0.11125740909558618
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": -0.004096427478506885
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.09559510567296997,
+          "ewma": 0.09323205671626487,
+          "markov": 0.09741797524311961,
+          "gap_hazard": 0.10817888135900293,
+          "analog_knn": 0.11172413793103447
+        }
+      },
+      {
+        "number": 44,
+        "probability": 0.0993206793712392,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 0.9600999005886456,
+        "historical_frequency": 0.088,
+        "recent_frequency": 0.1,
+        "conditional_probability_given_last_draw": 0.09737209172259133,
+        "model_range": [
+          0.09737209172259133,
+          0.10344827586206895
+        ],
+        "model_agreement_sd": 0.003038092069738811,
+        "median_rank_across_models": 48.5,
+        "stability_sd_last20": 0.0031034374010274982,
+        "long_run_rate_ci95": [
+          0.07471399407419702,
+          0.1034206671670583
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": -0.004127596490829764
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.08849833147942159,
+          "ewma": 0.07562199366635569,
+          "markov": 0.09737209172259133,
+          "gap_hazard": 0.0983474021453697,
+          "analog_knn": 0.08172413793103447
+        }
+      },
+      {
+        "number": 38,
+        "probability": 0.09905345415596178,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 0.9575167235076306,
+        "historical_frequency": 0.10466666666666667,
+        "recent_frequency": 0.12,
+        "conditional_probability_given_last_draw": 0.09697871276262164,
+        "model_range": [
+          0.09697871276262164,
+          0.10344827586206895
+        ],
+        "model_agreement_sd": 0.0032347815497236546,
+        "median_rank_across_models": 37.5,
+        "stability_sd_last20": 0.003330969041816244,
+        "long_run_rate_ci95": [
+          0.09018848944954234,
+          0.12119323622026291
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": -0.0043948217061071815
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.1046273637374861,
+          "ewma": 0.10333146596724387,
+          "markov": 0.09697871276262164,
+          "gap_hazard": 0.09920186129839836,
+          "analog_knn": 0.09172413793103447
+        }
+      },
+      {
+        "number": 28,
+        "probability": 0.09894207520950649,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 0.9564400603585627,
+        "historical_frequency": 0.10066666666666667,
+        "recent_frequency": 0.08,
+        "conditional_probability_given_last_draw": 0.09681475318240905,
+        "model_range": [
+          0.09681475318240905,
+          0.10344827586206895
+        ],
+        "model_agreement_sd": 0.0033167613398299503,
+        "median_rank_across_models": 46.5,
+        "stability_sd_last20": 0.002292997503298051,
+        "long_run_rate_ci95": [
+          0.08646246744569037,
+          0.11693996601844404
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": -0.00450620065256248
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.10075639599555061,
+          "ewma": 0.08938350181204692,
+          "markov": 0.09681475318240905,
+          "gap_hazard": 0.09646484032385412,
+          "analog_knn": 0.07172413793103447
+        }
+      },
+      {
+        "number": 4,
+        "probability": 0.09884040644279285,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 0.9554572622803309,
+        "historical_frequency": 0.09066666666666667,
+        "recent_frequency": 0.08,
+        "conditional_probability_given_last_draw": 0.09666508783862893,
+        "model_range": [
+          0.09666508783862893,
+          0.10344827586206895
+        ],
+        "model_agreement_sd": 0.0033915940117200116,
+        "median_rank_across_models": 39.0,
+        "stability_sd_last20": 0.0031636452377493142,
+        "long_run_rate_ci95": [
+          0.07718054080763995,
+          0.10627365340604382
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": -0.004607869419276119
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.0910789766407119,
+          "ewma": 0.0960466543556252,
+          "markov": 0.09666508783862893,
+          "gap_hazard": 0.10280285444536799,
+          "analog_knn": 0.08172413793103447
+        }
+      },
+      {
+        "number": 16,
+        "probability": 0.09854758416737008,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 0.9526266469512441,
+        "historical_frequency": 0.10133333333333333,
+        "recent_frequency": 0.14,
+        "conditional_probability_given_last_draw": 0.09623402776055141,
+        "model_range": [
+          0.09623402776055141,
+          0.10344827586206895
+        ],
+        "model_agreement_sd": 0.0036071240507587685,
+        "median_rank_across_models": 38.0,
+        "stability_sd_last20": 0.0029370312571160794,
+        "long_run_rate_ci95": [
+          0.08708297002843195,
+          0.11764934559409522
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": -0.004900691694698883
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.1014015572858732,
+          "ewma": 0.10362461700190471,
+          "markov": 0.09623402776055141,
+          "gap_hazard": 0.0983474021453697,
+          "analog_knn": 0.07172413793103447
+        }
+      },
+      {
+        "number": 50,
+        "probability": 0.09796935957642078,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 0.9470371425720675,
+        "historical_frequency": 0.09,
+        "recent_frequency": 0.08,
+        "conditional_probability_given_last_draw": 0.0953828304363004,
+        "model_range": [
+          0.0953828304363004,
+          0.10344827586206895
+        ],
+        "model_agreement_sd": 0.004032722712884275,
+        "median_rank_across_models": 50.5,
+        "stability_sd_last20": 0.0022156141307562343,
+        "long_run_rate_ci95": [
+          0.07656354554107063,
+          0.10556076554009358
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": -0.005478916285648196
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.09043381535038933,
+          "ewma": 0.08358213480908558,
+          "markov": 0.0953828304363004,
+          "gap_hazard": 0.09646484032385412,
+          "analog_knn": 0.08172413793103447
+        }
+      },
+      {
+        "number": 8,
+        "probability": 0.09794909960810444,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 0.9468412962116762,
+        "historical_frequency": 0.08,
+        "recent_frequency": 0.1,
+        "conditional_probability_given_last_draw": 0.09535300598557622,
+        "model_range": [
+          0.09535300598557622,
+          0.10344827586206895
+        ],
+        "model_agreement_sd": 0.004047634938246364,
+        "median_rank_across_models": 45.0,
+        "stability_sd_last20": 0.002646165230600294,
+        "long_run_rate_ci95": [
+          0.06733853171111774,
+          0.0948375226543499
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": -0.005499176253964533
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.08075639599555061,
+          "ewma": 0.08794677753530157,
+          "markov": 0.09535300598557622,
+          "gap_hazard": 0.11231247360711297,
+          "analog_knn": 0.08172413793103447
+        }
+      },
+      {
+        "number": 2,
+        "probability": 0.0976882725282272,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 0.944319967772863,
+        "historical_frequency": 0.09666666666666666,
+        "recent_frequency": 0.14,
+        "conditional_probability_given_last_draw": 0.09496904564221,
+        "model_range": [
+          0.09496904564221,
+          0.10344827586206895
+        ],
+        "model_agreement_sd": 0.004239615109929477,
+        "median_rank_across_models": 28.5,
+        "stability_sd_last20": 0.003465013530611958,
+        "long_run_rate_ci95": [
+          0.0827438111607889,
+          0.11267932822438798
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": -0.0057600033338417525
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.09688542825361514,
+          "ewma": 0.12645112139675488,
+          "markov": 0.09496904564221,
+          "gap_hazard": 0.10220787588953115,
+          "analog_knn": 0.11172413793103447
+        }
+      },
+      {
+        "number": 53,
+        "probability": 0.09701245384474455,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 0.9377870538325307,
+        "historical_frequency": 0.088,
+        "recent_frequency": 0.06,
+        "conditional_probability_given_last_draw": 0.09397418125203445,
+        "model_range": [
+          0.09397418125203445,
+          0.10344827586206895
+        ],
+        "model_agreement_sd": 0.004737047305017249,
+        "median_rank_across_models": 53.5,
+        "stability_sd_last20": 0.0030565681934395846,
+        "long_run_rate_ci95": [
+          0.07471399407419702,
+          0.1034206671670583
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": -0.006435822017324424
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.08849833147942159,
+          "ewma": 0.07733218870663708,
+          "markov": 0.09397418125203445,
+          "gap_hazard": 0.09397151108477496,
+          "analog_knn": 0.11172413793103447
+        }
+      },
+      {
+        "number": 34,
+        "probability": 0.09673574002470356,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 0.9351121535721344,
+        "historical_frequency": 0.09066666666666667,
+        "recent_frequency": 0.06,
+        "conditional_probability_given_last_draw": 0.09356683423343833,
+        "model_range": [
+          0.09356683423343833,
+          0.10344827586206895
+        ],
+        "model_agreement_sd": 0.004940720814315312,
+        "median_rank_across_models": 48.5,
+        "stability_sd_last20": 0.00371250962720796,
+        "long_run_rate_ci95": [
+          0.07718054080763995,
+          0.10627365340604382
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": -0.006712535837365415
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.0910789766407119,
+          "ewma": 0.0884039460597589,
+          "markov": 0.09356683423343833,
+          "gap_hazard": 0.10497022396363802,
+          "analog_knn": 0.07172413793103447
+        }
+      },
+      {
+        "number": 39,
+        "probability": 0.0956473240546257,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 0.9245907991947151,
+        "historical_frequency": 0.094,
+        "recent_frequency": 0.16,
+        "conditional_probability_given_last_draw": 0.09196459044114076,
+        "model_range": [
+          0.09196459044114076,
+          0.10344827586206895
+        ],
+        "model_agreement_sd": 0.005741842710464094,
+        "median_rank_across_models": 31.5,
+        "stability_sd_last20": 0.0030396866038157147,
+        "long_run_rate_ci95": [
+          0.08026899858212642,
+          0.10983461025862139
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": -0.0078009518074432654
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.09430478309232482,
+          "ewma": 0.11300386833467731,
+          "markov": 0.09196459044114076,
+          "gap_hazard": 0.10771200087426015,
+          "analog_knn": 0.10172413793103446
+        }
+      },
+      {
+        "number": 42,
+        "probability": 0.09484096273526954,
+        "uniform_probability": 0.10344827586206896,
+        "lift_vs_uniform": 0.9167959731076055,
+        "historical_frequency": 0.088,
+        "recent_frequency": 0.04,
+        "conditional_probability_given_last_draw": 0.09077755583874066,
+        "model_range": [
+          0.09077755583874066,
+          0.10344827586206895
+        ],
+        "model_agreement_sd": 0.006335360011664147,
+        "median_rank_across_models": 52.5,
+        "stability_sd_last20": 0.0026455713821665052,
+        "long_run_rate_ci95": [
+          0.07471399407419702,
+          0.1034206671670583
+        ],
+        "ensemble_contribution": {
+          "uniform": -4.450504674005497e-18,
+          "markov": -0.008607313126799429
+        },
+        "per_model_probability": {
+          "uniform": 0.10344827586206895,
+          "frequency": 0.08849833147942159,
+          "ewma": 0.06152054568020284,
+          "markov": 0.09077755583874066,
+          "gap_hazard": 0.11231247360711297,
+          "analog_knn": 0.07172413793103447
+        }
+      }
+    ],
+    "combinations": [
+      {
+        "numbers": [
+          3,
+          26,
+          29,
+          43,
+          47,
+          55
+        ],
+        "probability": 4.7352970736152706e-08,
+        "uniform_probability": 2.4706390490727755e-08,
+        "lift_vs_uniform": 1.9166284429093012
+      },
+      {
+        "numbers": [
+          3,
+          26,
+          29,
+          43,
+          52,
+          55
+        ],
+        "probability": 4.723164438581613e-08,
+        "uniform_probability": 2.4706390490727755e-08,
+        "lift_vs_uniform": 1.9117177154445948
+      },
+      {
+        "numbers": [
+          3,
+          29,
+          43,
+          47,
+          52,
+          55
+        ],
+        "probability": 4.7173764028080724e-08,
+        "uniform_probability": 2.4706390490727755e-08,
+        "lift_vs_uniform": 1.9093749872440862
+      },
+      {
+        "numbers": [
+          3,
+          24,
+          26,
+          29,
+          43,
+          55
+        ],
+        "probability": 4.635137439176039e-08,
+        "uniform_probability": 2.4706390490727755e-08,
+        "lift_vs_uniform": 1.876088472298531
+      },
+      {
+        "numbers": [
+          3,
+          26,
+          29,
+          33,
+          43,
+          55
+        ],
+        "probability": 4.6351248288994786e-08,
+        "uniform_probability": 2.4706390490727755e-08,
+        "lift_vs_uniform": 1.8760833682439484
+      },
+      {
+        "numbers": [
+          3,
+          24,
+          29,
+          43,
+          47,
+          55
+        ],
+        "probability": 4.6294572767209695e-08,
+        "uniform_probability": 2.4706390490727755e-08,
+        "lift_vs_uniform": 1.87378940620986
+      },
+      {
+        "numbers": [
+          3,
+          29,
+          33,
+          43,
+          47,
+          55
+        ],
+        "probability": 4.629444681897746e-08,
+        "uniform_probability": 2.4706390490727755e-08,
+        "lift_vs_uniform": 1.8737843084100712
+      },
+      {
+        "numbers": [
+          3,
+          24,
+          29,
+          43,
+          52,
+          55
+        ],
+        "probability": 4.6175958212158165e-08,
+        "uniform_probability": 2.4706390490727755e-08,
+        "lift_vs_uniform": 1.8689884396301388
+      },
+      {
+        "numbers": [
+          3,
+          29,
+          33,
+          43,
+          52,
+          55
+        ],
+        "probability": 4.617583258662686e-08,
+        "uniform_probability": 2.4706390490727755e-08,
+        "lift_vs_uniform": 1.8689833548917851
+      },
+      {
+        "numbers": [
+          26,
+          29,
+          43,
+          47,
+          52,
+          55
+        ],
+        "probability": 4.5876892040344556e-08,
+        "uniform_probability": 2.4706390490727755e-08,
+        "lift_vs_uniform": 1.8568836292602933
+      }
+    ],
+    "match_distribution_top_combination": {
+      "ticket": [
+        3,
+        26,
+        29,
+        43,
+        47,
+        55
+      ],
+      "model_pmf": [
+        0.4662,
+        0.4042,
+        0.1134,
+        0.0154,
+        0.0008,
+        0.0,
+        0.0
+      ],
+      "fair_pmf": [
+        0.5029855449332901,
+        0.3852655237786902,
+        0.10032956348403392,
+        0.01092022459690165,
+        0.0004914101068605743,
+        7.708393833107048e-06,
+        2.4706390490727716e-08
+      ],
+      "model_p_3plus": 0.0162,
+      "fair_p_3plus": 0.011419367803985822
+    },
+    "max_lift_number": 1.156328583772838,
+    "min_lift_number": 0.9167959731076055,
+    "max_combination_lift": 1.9166284429093012,
+    "marginal_entropy": 13.605302822250907,
+    "probability_semantics": "probabilities are out-of-sample-weighted ensemble estimates under a conditional-Bernoulli joint law; their calibration is reported in Report D"
+  },
+  "promotion": {
+    "promoted": false,
+    "reason": "dataset 'SYNTHETIC-biased' is not official; registry untouched"
+  },
+  "resources": [
+    {
+      "stage": "analysis",
+      "elapsed_s": 0.99,
+      "rss_mb": 125.9,
+      "cpu_percent_process": 124.1,
+      "cpu_percent_system": 12.6,
+      "mem_available_gb": 1.21
+    },
+    {
+      "stage": "tuning",
+      "elapsed_s": 1.06,
+      "rss_mb": 133.5,
+      "cpu_percent_process": 109.8,
+      "cpu_percent_system": 27.9,
+      "mem_available_gb": 1.19
+    },
+    {
+      "stage": "backtest",
+      "elapsed_s": 1.55,
+      "rss_mb": 138.9,
+      "cpu_percent_process": 127.2,
+      "cpu_percent_system": 16.8,
+      "mem_available_gb": 1.2
+    },
+    {
+      "stage": "ensemble",
+      "elapsed_s": 1.97,
+      "rss_mb": 141.5,
+      "cpu_percent_process": 101.9,
+      "cpu_percent_system": 16.0,
+      "mem_available_gb": 1.18
+    },
+    {
+      "stage": "robustness",
+      "elapsed_s": 1.97,
+      "rss_mb": 141.5,
+      "cpu_percent_process": 0.0,
+      "cpu_percent_system": 0.0,
+      "mem_available_gb": 1.18
+    },
+    {
+      "stage": "prediction",
+      "elapsed_s": 2.08,
+      "rss_mb": 141.6,
+      "cpu_percent_process": 97.5,
+      "cpu_percent_system": 9.5,
+      "mem_available_gb": 1.17
+    }
+  ],
+  "experiment_dir": "C:\\Users\\IT-SysDev\\Desktop\\lotto\\experiments\\20261127T035924Z-quick-9ca015-d6967a"
+}

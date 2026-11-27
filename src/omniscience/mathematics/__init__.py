@@ -1,0 +1,1 @@
+"""OMNISCIENCE mathematics package."""

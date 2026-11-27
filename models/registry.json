@@ -1,0 +1,149 @@
+{
+  "champion": {
+    "version": "20261127T040753Z-standard-d6dc09-906863",
+    "promoted_at": "2026-11-27T04:08:30+00:00",
+    "description": {
+      "experiment": "20261127T040753Z-standard-d6dc09-906863",
+      "ensemble_eligible": [
+        "uniform"
+      ],
+      "specs": {
+        "uniform": {
+          "class": "uniform"
+        }
+      },
+      "ensemble_params": {
+        "learning_rate": 1.0,
+        "share": 0.01,
+        "uniform_prior": 0.5,
+        "min_tuning_gain": 0.0
+      },
+      "data_fingerprint": "90686332a898a9ee",
+      "dataset_label": "official"
+    },
+    "beats_uniform": false,
+    "vs_uniform": {
+      "stat": -80.25136728948404,
+      "p_value": 1.0,
+      "mean": -5.298742474601235e-15,
+      "se": 6.602681865204271e-17,
+      "n": 820
+    }
+  },
+  "history": [
+    {
+      "version": "20261127T040753Z-standard-d6dc09-906863",
+      "evaluated_at": "2026-11-27T04:08:30+00:00",
+      "vs_uniform": {
+        "stat": -80.25136728948404,
+        "p_value": 1.0,
+        "mean": -5.298742474601235e-15,
+        "se": 6.602681865204271e-17,
+        "n": 820
+      },
+      "alpha": 0.05,
+      "vs_champion": null,
+      "reason": "first registered configuration (does NOT beat uniform; registered as reference only)",
+      "promoted": true,
+      "description": {
+        "experiment": "20261127T040753Z-standard-d6dc09-906863",
+        "ensemble_eligible": [
+          "uniform"
+        ],
+        "specs": {
+          "uniform": {
+            "class": "uniform"
+          }
+        },
+        "ensemble_params": {
+          "learning_rate": 1.0,
+          "share": 0.01,
+          "uniform_prior": 0.5,
+          "min_tuning_gain": 0.0
+        },
+        "data_fingerprint": "90686332a898a9ee",
+        "dataset_label": "official"
+      }
+    },
+    {
+      "version": "20261127T040931Z-standard-d6dc09-906863",
+      "evaluated_at": "2026-11-27T04:10:05+00:00",
+      "vs_uniform": {
+        "stat": -80.25136728948404,
+        "p_value": 1.0,
+        "mean": -5.298742474601235e-15,
+        "se": 6.602681865204271e-17,
+        "n": 820
+      },
+      "alpha": 0.05,
+      "vs_champion": {
+        "stat": 0.0,
+        "p_value": 0.5,
+        "mean": 0.0,
+        "se": 3.492151478847891e-152,
+        "n": 820
+      },
+      "reason": "not significantly better than both champion and uniform; champion retained",
+      "promoted": false,
+      "description": {
+        "experiment": "20261127T040931Z-standard-d6dc09-906863",
+        "ensemble_eligible": [
+          "uniform"
+        ],
+        "specs": {
+          "uniform": {
+            "class": "uniform"
+          }
+        },
+        "ensemble_params": {
+          "learning_rate": 1.0,
+          "share": 0.01,
+          "uniform_prior": 0.5,
+          "min_tuning_gain": 0.0
+        },
+        "data_fingerprint": "90686332a898a9ee",
+        "dataset_label": "official"
+      }
+    },
+    {
+      "version": "20261127T041044Z-deep-d6dc09-906863",
+      "evaluated_at": "2026-11-27T04:22:01+00:00",
+      "vs_uniform": {
+        "stat": -80.25136728948404,
+        "p_value": 1.0,
+        "mean": -5.298742474601235e-15,
+        "se": 6.602681865204271e-17,
+        "n": 820
+      },
+      "alpha": 0.05,
+      "vs_champion": {
+        "stat": 0.0,
+        "p_value": 0.5,
+        "mean": 0.0,
+        "se": 3.492151478847891e-152,
+        "n": 820
+      },
+      "reason": "not significantly better than both champion and uniform; champion retained",
+      "promoted": false,
+      "description": {
+        "experiment": "20261127T041044Z-deep-d6dc09-906863",
+        "ensemble_eligible": [
+          "uniform"
+        ],
+        "specs": {
+          "uniform": {
+            "class": "uniform"
+          }
+        },
+        "ensemble_params": {
+          "learning_rate": 1.0,
+          "share": 0.01,
+          "uniform_prior": 0.5,
+          "min_tuning_gain": 0.0
+        },
+        "data_fingerprint": "90686332a898a9ee",
+        "dataset_label": "official"
+      }
+    }
+  ]
+}

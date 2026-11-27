@@ -1,0 +1,139 @@
+# OMNISCIENCE — models, search spaces, ensemble and execution modes.
+# Every model is a hypothesis about the draw process; all are judged out-of-sample
+# against the uniform fair-draw baseline.
+
+models:
+  uniform:
+    class: uniform
+  frequency:
+    class: frequency
+    params: {alpha: auto}            # empirical-Bayes (James-Stein) shrinkage
+    search: {alpha: [auto, 50, 200, 1000, 5000]}
+  window:
+    class: window
+    params: {window: 100, alpha: auto}
+    search: {window: [25, 50, 100, 200, 400], alpha: [auto, 50, 200]}
+  ewma:
+    class: ewma
+    params: {half_life: 100, alpha: auto}
+    search: {half_life: [10, 25, 50, 100, 200, 400], alpha: [auto, 50, 200]}
+  anti_frequency:
+    class: anti_frequency
+    params: {window: 100, strength: 0.5}
+    search: {window: [25, 50, 100, 200], strength: [0.25, 0.5, 1.0]}
+  markov:
+    class: markov
+    params: {lag: 1, alpha: 200}
+    search: {lag: [1, 2, 3, 4, 5, 7], alpha: [50, 200, 1000]}
+  gap_hazard:
+    class: gap_hazard
+    params: {max_gap: 40, beta: 300}
+    search: {max_gap: [20, 40, 60], beta: [50, 300, 1500]}
+  spectral:
+    class: spectral
+    refit_every: 25
+    params: {amplitude_shrink: 0.5, n_grid: 400}
+    search: {amplitude_shrink: [0.25, 0.5, 1.0]}
+  analog_knn:
+    class: analog_knn
+    params: {embed: 2, neighbors: 50, alpha: 50, lag_decay: 0.7}
+    search: {embed: [1, 2, 3, 5], neighbors: [25, 50, 100, 200], alpha: [20, 50, 200]}
+  logistic:
+    class: logistic
+    refit_every: 25
+    params: {l2: 10, min_history: 30}
+    search: {l2: [1, 10, 100, 1000]}
+  gbm:
+    class: gbm
+    refit_every: 50
+    params: {max_iter: 150, learning_rate: 0.05, max_leaf_nodes: 15, min_samples_leaf: 200, l2: 1.0}
+    search: {learning_rate: [0.02, 0.05], max_leaf_nodes: [7, 15, 31]}
+  mlp:
+    class: mlp
+    refit_every: 50
+    params: {hidden: [32, 16], l2: 0.01, lr: 0.001, max_iter: 40}
+    search: {l2: [0.001, 0.01, 0.1]}
+
+ensemble:
+  learning_rate: 1.0       # Bayesian update rate on the log score
+  share: 0.01              # fixed-share mixing back toward the prior each draw
+  uniform_prior: 0.5       # prior weight of the fair-draw baseline
+  min_tuning_gain: 0.0     # experts must beat uniform on the tuning segment to be eligible
+
+promotion:
+  alpha: 0.05
+
+modes:
+  quick:
+    models: [uniform, frequency, ewma, markov, gap_hazard, analog_knn]
+    warmup: 150
+    refit_every: 25
+    mc_simulations: 99
+    nonlinear_surrogates: 19
+    expensive_nonlinear: false
+    tuning: false
+    set_loglik: false
+    combinations: 10
+    match_samples: 5000
+  standard:
+    models: [uniform, frequency, window, ewma, anti_frequency, markov, gap_hazard, spectral, analog_knn, logistic]
+    warmup: 200
+    refit_every: 10
+    mc_simulations: 499
+    nonlinear_surrogates: 99
+    expensive_nonlinear: true
+    nonlinear_surrogates_expensive: 19
+    tuning: true
+    max_trials: 12
+    patience: 6
+    power_analysis: true
+    power_trials: 100
+    combinations: 20
+  deep:
+    models: [uniform, frequency, window, ewma, anti_frequency, markov, gap_hazard, spectral, analog_knn, logistic, gbm, mlp]
+    warmup: 200
+    refit_every: 5
+    mc_simulations: 1999
+    nonlinear_surrogates: 499
+    expensive_nonlinear: true
+    nonlinear_surrogates_expensive: 99
+    tuning: true
+    max_trials: 40
+    patience: 12
+    permutation_trials: 50
+    permutation_models: 3
+    null_trials: 50
+    power_analysis: true
+    power_trials: 500
+    seed_trials: 3
+    combinations: 50
+    match_samples: 50000
+  extended:                # 24-40+ hour research configuration (checkpointed, resumable, adaptive stopping)
+    models: [uniform, frequency, window, ewma, anti_frequency, markov, gap_hazard, spectral, analog_knn, logistic, gbm, mlp]
+    warmup: 200
+    refit_every: 1
+    mc_simulations: 9999
+    nonlinear_surrogates: 999
+    expensive_nonlinear: true
+    nonlinear_surrogates_expensive: 199
+    tuning: true
+    max_trials: 200
+    patience: 40
+    tuning_hours_per_model: 3
+    permutation_trials: 200
+    permutation_models: 4
+    null_trials: 200
+    power_analysis: true
+    power_trials: 2000
+    seed_trials: 5
+    combinations: 100
+    match_samples: 200000
+  live:                    # run after each new official draw; reuses cached backtests
+    models: [uniform, frequency, window, ewma, markov, gap_hazard, analog_knn, logistic]
+    warmup: 200
+    refit_every: 10
+    mc_simulations: 199
+    nonlinear_surrogates: 49
+    expensive_nonlinear: false
+    tuning: false
+    combinations: 20

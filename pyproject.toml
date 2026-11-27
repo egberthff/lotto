@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "omniscience"
+version = "2.0.0"
+description = "Nonlinear number analysis and validated probabilistic prediction for Philippine Ultra Lotto 6/58"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "scipy>=1.11", "pandas>=2.1", "pyyaml>=6", "scikit-learn>=1.4",
+                "openpyxl>=3.1", "psutil>=5.9", "tzdata"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.scripts]
+omniscience = "omniscience.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+omniscience = ["ui/static/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = ["slow: longer integration tests"]
